@@ -2,6 +2,10 @@
 data/raw/*.zip
 data/fars/*.csv
 fars_accident_cache.parquet
+lit/*.pdf
+lit/.doxc
+data/weather/nohaa*csv.gz
+data/weather/nohaa*txt
 
 # Python
 __pycache__/
