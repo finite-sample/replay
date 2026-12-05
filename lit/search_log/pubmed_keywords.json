@@ -1,0 +1,780 @@
+{
+ "run_date": "2026-12-04",
+ "request": {
+  "term": "\"Fatality Analysis Reporting System\"[tiab] AND (holiday OR \"control days\" OR \"control intervals\" OR \"case-crossover\" OR \"same day of the week\" OR \"comparison days\" OR anniversary OR release OR broadcast OR deadline OR eclipse)"
+ },
+ "records": [
+  {
+   "uid": "42606861",
+   "pubdate": "2026 Aug 3",
+   "epubdate": "2026 Aug 3",
+   "source": "JAMA Netw Open",
+   "authors": [
+    {
+     "name": "Patel VR",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Worsham CM",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Liu M",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Jena AB",
+     "authtype": "Author",
+     "clusterid": ""
+    }
+   ],
+   "lastauthor": "Jena AB",
+   "title": "Smartphones, Online Music Streaming, and Traffic Fatalities.",
+   "sorttitle": "smartphones online music streaming and traffic fatalities",
+   "volume": "9",
+   "issue": "8",
+   "pages": "e2629282",
+   "lang": [
+    "eng"
+   ],
+   "nlmuniqueid": "101729235",
+   "issn": "",
+   "essn": "2574-3805",
+   "pubtype": [
+    "Journal Article"
+   ],
+   "recordstatus": "PubMed - indexed for MEDLINE",
+   "pubstatus": "3",
+   "articleids": [
+    {
+     "idtype": "pubmed",
+     "idtypen": 1,
+     "value": "42606861"
+    },
+    {
+     "idtype": "pmc",
+     "idtypen": 8,
+     "value": "PMC13483183"
+    },
+    {
+     "idtype": "pmcid",
+     "idtypen": 5,
+     "value": "pmc-id: PMC13483183;"
+    },
+    {
+     "idtype": "doi",
+     "idtypen": 3,
+     "value": "10.1001/jamanetworkopen.2026.29282"
+    },
+    {
+     "idtype": "pii",
+     "idtypen": 4,
+     "value": "2852896"
+    }
+   ],
+   "history": [
+    {
+     "pubstatus": "medline",
+     "date": "2026/08/17 17:46"
+    },
+    {
+     "pubstatus": "pubmed",
+     "date": "2026/08/17 17:45"
+    },
+    {
+     "pubstatus": "entrez",
+     "date": "2026/08/17 11:35"
+    },
+    {
+     "pubstatus": "pmc-release",
+     "date": "2026/08/17 00:00"
+    }
+   ],
+   "references": [
+    {
+     "refsource": "doi: 10.1001/jamanetworkopen.2026.29214",
+     "reftype": "Comment in",
+     "pmid": "",
+     "note": ""
+    }
+   ],
+   "attributes": [
+    "Has Abstract"
+   ],
+   "pmcrefcount": 42,
+   "fulljournalname": "JAMA network open",
+   "elocationid": "doi: 10.1001/jamanetworkopen.2026.29282",
+   "doctype": "citation",
+   "srccontriblist": [],
+   "booktitle": "",
+   "medium": "",
+   "edition": "",
+   "publisherlocation": "",
+   "publishername": "",
+   "srcdate": "",
+   "reportnumber": "",
+   "availablefromurl": "",
+   "locationlabel": "",
+   "doccontriblist": [],
+   "docdate": "",
+   "bookname": "",
+   "chapter": "",
+   "sortpubdate": "2026/08/03 00:00",
+   "sortfirstauthor": "Patel VR",
+   "vernaculartitle": ""
+  },
+  {
+   "uid": "33251097",
+   "pubdate": "2020 Dec",
+   "epubdate": "2020 Nov 10",
+   "source": "Prev Med Rep",
+   "authors": [
+    {
+     "name": "Ratnapradipa KL",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Zhu M",
+     "authtype": "Author",
+     "clusterid": ""
+    }
+   ],
+   "lastauthor": "Zhu M",
+   "title": "Increased motor vehicle fatalities Tuesday through Thursday during the US Thanksgiving holiday (1980-2018).",
+   "sorttitle": "increased motor vehicle fatalities tuesday through thursday during the us thanksgiving holiday 1980 2018",
+   "volume": "20",
+   "issue": "",
+   "pages": "101245",
+   "lang": [
+    "eng"
+   ],
+   "nlmuniqueid": "101643766",
+   "issn": "2211-3355",
+   "essn": "2211-3355",
+   "pubtype": [
+    "Journal Article"
+   ],
+   "recordstatus": "PubMed",
+   "pubstatus": "258",
+   "articleids": [
+    {
+     "idtype": "pubmed",
+     "idtypen": 1,
+     "value": "33251097"
+    },
+    {
+     "idtype": "pmc",
+     "idtypen": 8,
+     "value": "PMC7677117"
+    },
+    {
+     "idtype": "pmcid",
+     "idtypen": 5,
+     "value": "pmc-id: PMC7677117;"
+    },
+    {
+     "idtype": "doi",
+     "idtypen": 3,
+     "value": "10.1016/j.pmedr.2020.101245"
+    },
+    {
+     "idtype": "pii",
+     "idtypen": 4,
+     "value": "S2211-3355(20)30203-5"
+    }
+   ],
+   "history": [
+    {
+     "pubstatus": "received",
+     "date": "2020/06/17 00:00"
+    },
+    {
+     "pubstatus": "revised",
+     "date": "2020/09/01 00:00"
+    },
+    {
+     "pubstatus": "accepted",
+     "date": "2020/11/01 00:00"
+    },
+    {
+     "pubstatus": "entrez",
+     "date": "2020/11/30 05:54"
+    },
+    {
+     "pubstatus": "pubmed",
+     "date": "2020/12/01 06:00"
+    },
+    {
+     "pubstatus": "medline",
+     "date": "2020/12/01 06:01"
+    },
+    {
+     "pubstatus": "pmc-release",
+     "date": "2020/11/10 00:00"
+    }
+   ],
+   "references": [],
+   "attributes": [
+    "Has Abstract"
+   ],
+   "pmcrefcount": 16,
+   "fulljournalname": "Preventive medicine reports",
+   "elocationid": "doi: 10.1016/j.pmedr.2020.101245",
+   "doctype": "citation",
+   "srccontriblist": [],
+   "booktitle": "",
+   "medium": "",
+   "edition": "",
+   "publisherlocation": "",
+   "publishername": "",
+   "srcdate": "",
+   "reportnumber": "",
+   "availablefromurl": "",
+   "locationlabel": "",
+   "doccontriblist": [],
+   "docdate": "",
+   "bookname": "",
+   "chapter": "",
+   "sortpubdate": "2020/11/10 00:00",
+   "sortfirstauthor": "Ratnapradipa KL",
+   "vernaculartitle": ""
+  },
+  {
+   "uid": "31900213",
+   "pubdate": "2020 Jan 3",
+   "epubdate": "2020 Jan 3",
+   "source": "BMC Res Notes",
+   "authors": [
+    {
+     "name": "Tang Y",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Ratnapradipa KL",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Xiang H",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Zhu M",
+     "authtype": "Author",
+     "clusterid": ""
+    }
+   ],
+   "lastauthor": "Zhu M",
+   "title": "Motor vehicle fatalities during Memorial Day weekends, 1981-2016.",
+   "sorttitle": "motor vehicle fatalities during memorial day weekends 1981 2016",
+   "volume": "13",
+   "issue": "1",
+   "pages": "7",
+   "lang": [
+    "eng"
+   ],
+   "nlmuniqueid": "101462768",
+   "issn": "",
+   "essn": "1756-0500",
+   "pubtype": [
+    "Journal Article"
+   ],
+   "recordstatus": "PubMed - indexed for MEDLINE",
+   "pubstatus": "3",
+   "articleids": [
+    {
+     "idtype": "pubmed",
+     "idtypen": 1,
+     "value": "31900213"
+    },
+    {
+     "idtype": "pmc",
+     "idtypen": 8,
+     "value": "PMC6942355"
+    },
+    {
+     "idtype": "pmcid",
+     "idtypen": 5,
+     "value": "pmc-id: PMC6942355;"
+    },
+    {
+     "idtype": "doi",
+     "idtypen": 3,
+     "value": "10.1186/s13104-019-4881-0"
+    },
+    {
+     "idtype": "pii",
+     "idtypen": 4,
+     "value": "10.1186/s13104-019-4881-0"
+    }
+   ],
+   "history": [
+    {
+     "pubstatus": "received",
+     "date": "2019/10/24 00:00"
+    },
+    {
+     "pubstatus": "accepted",
+     "date": "2019/12/26 00:00"
+    },
+    {
+     "pubstatus": "entrez",
+     "date": "2020/01/05 06:00"
+    },
+    {
+     "pubstatus": "pubmed",
+     "date": "2020/01/05 06:00"
+    },
+    {
+     "pubstatus": "medline",
+     "date": "2020/09/25 06:00"
+    },
+    {
+     "pubstatus": "pmc-release",
+     "date": "2020/01/03 00:00"
+    }
+   ],
+   "references": [],
+   "attributes": [
+    "Has Abstract"
+   ],
+   "pmcrefcount": 18,
+   "fulljournalname": "BMC research notes",
+   "elocationid": "doi: 10.1186/s13104-019-4881-0",
+   "doctype": "citation",
+   "srccontriblist": [],
+   "booktitle": "",
+   "medium": "",
+   "edition": "",
+   "publisherlocation": "",
+   "publishername": "",
+   "srcdate": "",
+   "reportnumber": "",
+   "availablefromurl": "",
+   "locationlabel": "",
+   "doccontriblist": [],
+   "docdate": "",
+   "bookname": "",
+   "chapter": "",
+   "sortpubdate": "2020/01/03 00:00",
+   "sortfirstauthor": "Tang Y",
+   "vernaculartitle": ""
+  },
+  {
+   "uid": "29776521",
+   "pubdate": "2018 Jun",
+   "epubdate": "2018 Apr 17",
+   "source": "J Safety Res",
+   "authors": [
+    {
+     "name": "Weast R",
+     "authtype": "Author",
+     "clusterid": ""
+    }
+   ],
+   "lastauthor": "Weast R",
+   "title": "Temporal factors in motor-vehicle crash deaths: Ten years later.",
+   "sorttitle": "temporal factors in motor vehicle crash deaths ten years later",
+   "volume": "65",
+   "issue": "",
+   "pages": "125-131",
+   "lang": [
+    "eng"
+   ],
+   "nlmuniqueid": "1264241",
+   "issn": "0022-4375",
+   "essn": "1879-1247",
+   "pubtype": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "recordstatus": "PubMed - indexed for MEDLINE",
+   "pubstatus": "256",
+   "articleids": [
+    {
+     "idtype": "pubmed",
+     "idtypen": 1,
+     "value": "29776521"
+    },
+    {
+     "idtype": "doi",
+     "idtypen": 3,
+     "value": "10.1016/j.jsr.2018.02.011"
+    },
+    {
+     "idtype": "pii",
+     "idtypen": 4,
+     "value": "S0022-4375(17)30408-5"
+    }
+   ],
+   "history": [
+    {
+     "pubstatus": "received",
+     "date": "2017/06/20 00:00"
+    },
+    {
+     "pubstatus": "revised",
+     "date": "2017/12/22 00:00"
+    },
+    {
+     "pubstatus": "accepted",
+     "date": "2018/02/19 00:00"
+    },
+    {
+     "pubstatus": "entrez",
+     "date": "2018/05/20 06:00"
+    },
+    {
+     "pubstatus": "pubmed",
+     "date": "2018/05/20 06:00"
+    },
+    {
+     "pubstatus": "medline",
+     "date": "2019/10/08 06:00"
+    }
+   ],
+   "references": [],
+   "attributes": [
+    "Has Abstract"
+   ],
+   "pmcrefcount": "",
+   "fulljournalname": "Journal of safety research",
+   "elocationid": "doi: 10.1016/j.jsr.2018.02.011",
+   "doctype": "citation",
+   "srccontriblist": [],
+   "booktitle": "",
+   "medium": "",
+   "edition": "",
+   "publisherlocation": "",
+   "publishername": "",
+   "srcdate": "",
+   "reportnumber": "",
+   "availablefromurl": "",
+   "locationlabel": "",
+   "doccontriblist": [],
+   "docdate": "",
+   "bookname": "",
+   "chapter": "",
+   "sortpubdate": "2018/06/01 00:00",
+   "sortfirstauthor": "Weast R",
+   "vernaculartitle": ""
+  },
+  {
+   "uid": "25356673",
+   "pubdate": "2014 Oct 31",
+   "epubdate": "",
+   "source": "MMWR Suppl",
+   "authors": [
+    {
+     "name": "Johnson NB",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Hayes LD",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Brown K",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Hoo EC",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Ethier KA",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Centers for Disease Control and Prevention (CDC)",
+     "authtype": "CollectiveName",
+     "clusterid": ""
+    }
+   ],
+   "lastauthor": "Ethier KA",
+   "title": "CDC National Health Report: leading causes of morbidity and mortality and associated behavioral risk and protective factors--United States, 2005-2013.",
+   "sorttitle": "cdc national health report leading causes of morbidity and mortality and associated behavioral risk and protective factors united states 2005 2013",
+   "volume": "63",
+   "issue": "4",
+   "pages": "3-27",
+   "lang": [
+    "eng"
+   ],
+   "nlmuniqueid": "101677337",
+   "issn": "",
+   "essn": "2380-8942",
+   "pubtype": [
+    "Journal Article"
+   ],
+   "recordstatus": "PubMed - indexed for MEDLINE",
+   "pubstatus": "4",
+   "articleids": [
+    {
+     "idtype": "pubmed",
+     "idtypen": 1,
+     "value": "25356673"
+    },
+    {
+     "idtype": "pii",
+     "idtypen": 4,
+     "value": "su6304a2"
+    }
+   ],
+   "history": [
+    {
+     "pubstatus": "entrez",
+     "date": "2014/10/31 06:00"
+    },
+    {
+     "pubstatus": "pubmed",
+     "date": "2014/10/31 06:00"
+    },
+    {
+     "pubstatus": "medline",
+     "date": "2014/12/23 06:00"
+    }
+   ],
+   "references": [],
+   "attributes": [
+    "Has Abstract"
+   ],
+   "pmcrefcount": "",
+   "fulljournalname": "MMWR supplements",
+   "elocationid": "",
+   "doctype": "citation",
+   "srccontriblist": [],
+   "booktitle": "",
+   "medium": "",
+   "edition": "",
+   "publisherlocation": "",
+   "publishername": "",
+   "srcdate": "",
+   "reportnumber": "",
+   "availablefromurl": "",
+   "locationlabel": "",
+   "doccontriblist": [],
+   "docdate": "",
+   "bookname": "",
+   "chapter": "",
+   "sortpubdate": "2014/10/31 00:00",
+   "sortfirstauthor": "Johnson NB",
+   "vernaculartitle": ""
+  },
+  {
+   "uid": "21059188",
+   "pubdate": "2011 Mar",
+   "epubdate": "2010 Nov 9",
+   "source": "Addiction",
+   "authors": [
+    {
+     "name": "Phillips DP",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Brewer KM",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Wadensweiler P",
+     "authtype": "Author",
+     "clusterid": ""
+    }
+   ],
+   "lastauthor": "Wadensweiler P",
+   "title": "Alcohol as a risk factor for sudden infant death syndrome (SIDS).",
+   "sorttitle": "alcohol as a risk factor for sudden infant death syndrome sids",
+   "volume": "106",
+   "issue": "3",
+   "pages": "516-25",
+   "lang": [
+    "eng"
+   ],
+   "nlmuniqueid": "9304118",
+   "issn": "0965-2140",
+   "essn": "1360-0443",
+   "pubtype": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "recordstatus": "PubMed - indexed for MEDLINE",
+   "pubstatus": "256",
+   "articleids": [
+    {
+     "idtype": "pubmed",
+     "idtypen": 1,
+     "value": "21059188"
+    },
+    {
+     "idtype": "doi",
+     "idtypen": 3,
+     "value": "10.1111/j.1360-0443.2010.03199.x"
+    }
+   ],
+   "history": [
+    {
+     "pubstatus": "entrez",
+     "date": "2010/11/10 06:00"
+    },
+    {
+     "pubstatus": "pubmed",
+     "date": "2010/11/10 06:00"
+    },
+    {
+     "pubstatus": "medline",
+     "date": "2011/05/26 06:00"
+    }
+   ],
+   "references": [
+    {
+     "refsource": "Addiction. 2011 Mar;106(3):526-7. doi: 10.1111/j.1360-0443.2010.03329.x.",
+     "reftype": "Comment in",
+     "pmid": 21299670,
+     "note": ""
+    }
+   ],
+   "attributes": [
+    "Has Abstract"
+   ],
+   "pmcrefcount": "",
+   "fulljournalname": "Addiction (Abingdon, England)",
+   "elocationid": "doi: 10.1111/j.1360-0443.2010.03199.x",
+   "doctype": "citation",
+   "srccontriblist": [],
+   "booktitle": "",
+   "medium": "",
+   "edition": "",
+   "publisherlocation": "",
+   "publishername": "",
+   "srcdate": "",
+   "reportnumber": "",
+   "availablefromurl": "",
+   "locationlabel": "",
+   "doccontriblist": [],
+   "docdate": "",
+   "bookname": "",
+   "chapter": "",
+   "sortpubdate": "2011/03/01 00:00",
+   "sortfirstauthor": "Phillips DP",
+   "vernaculartitle": ""
+  },
+  {
+   "uid": "15691984",
+   "pubdate": "2005 Feb",
+   "epubdate": "",
+   "source": "Inj Prev",
+   "authors": [
+    {
+     "name": "Farmer CM",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Williams AF",
+     "authtype": "Author",
+     "clusterid": ""
+    }
+   ],
+   "lastauthor": "Williams AF",
+   "title": "Temporal factors in motor vehicle crash deaths.",
+   "sorttitle": "temporal factors in motor vehicle crash deaths",
+   "volume": "11",
+   "issue": "1",
+   "pages": "18-23",
+   "lang": [
+    "eng"
+   ],
+   "nlmuniqueid": "9510056",
+   "issn": "1353-8047",
+   "essn": "",
+   "pubtype": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "recordstatus": "PubMed - indexed for MEDLINE",
+   "pubstatus": "4",
+   "articleids": [
+    {
+     "idtype": "pubmed",
+     "idtypen": 1,
+     "value": "15691984"
+    },
+    {
+     "idtype": "pmc",
+     "idtypen": 8,
+     "value": "PMC1730185"
+    },
+    {
+     "idtype": "pmcid",
+     "idtypen": 5,
+     "value": "pmc-id: PMC1730185;"
+    },
+    {
+     "idtype": "doi",
+     "idtypen": 3,
+     "value": "10.1136/ip.2004.005439"
+    },
+    {
+     "idtype": "pii",
+     "idtypen": 4,
+     "value": "11/1/18"
+    }
+   ],
+   "history": [
+    {
+     "pubstatus": "pubmed",
+     "date": "2005/02/05 09:00"
+    },
+    {
+     "pubstatus": "medline",
+     "date": "2005/04/01 09:00"
+    },
+    {
+     "pubstatus": "entrez",
+     "date": "2005/02/05 09:00"
+    },
+    {
+     "pubstatus": "pmc-release",
+     "date": "2008/02/01 00:00"
+    }
+   ],
+   "references": [],
+   "attributes": [
+    "Has Abstract"
+   ],
+   "pmcrefcount": 1,
+   "fulljournalname": "Injury prevention : journal of the International Society for Child and Adolescent Injury Prevention",
+   "elocationid": "",
+   "doctype": "citation",
+   "srccontriblist": [],
+   "booktitle": "",
+   "medium": "",
+   "edition": "",
+   "publisherlocation": "",
+   "publishername": "",
+   "srcdate": "",
+   "reportnumber": "",
+   "availablefromurl": "",
+   "locationlabel": "",
+   "doccontriblist": [],
+   "docdate": "",
+   "bookname": "",
+   "chapter": "",
+   "sortpubdate": "2005/02/01 00:00",
+   "sortfirstauthor": "Farmer CM",
+   "vernaculartitle": ""
+  }
+ ]
+}

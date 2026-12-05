@@ -1,0 +1,44 @@
+key: super_bowl_saenz_2025
+event: Super Bowl
+citation: >-
+  Saenz C. High Stakes and Higher BACs: Regression Discontinuity Evidence of Fatal Crashes from the Super Bowl. SSRN working paper 5290147 (2025).
+doi: 10.2139/ssrn.5290147
+versions:
+  - id: ssrn_2025
+    file: saenz_2025_ssrn.pdf
+    citation: SSRN working paper
+critiques: []
+
+design:
+  outcome:
+    value: null
+    status: unchecked
+  population:
+    value: null
+    status: unchecked
+  years:
+    value: null
+    status: unchecked
+  n_events:
+    value: null
+    status: unchecked
+  event_window:
+    value: null
+    status: unchecked
+  control_windows:
+    value: null
+    status: unchecked
+  estimator:
+    value: null
+    status: unchecked
+  inference:
+    value: null
+    status: unchecked
+
+result:
+  estimate:
+    value: null
+    status: unchecked
+  claim:
+    value: null
+    status: unchecked

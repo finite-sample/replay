@@ -1,0 +1,47 @@
+key: super_bowl_redelmeier_2003
+event: Super Bowl Sunday, after the telecast
+citation: >-
+  Redelmeier DA, Stewart CL. Driving Fatalities on Super Bowl Sunday. New England Journal of Medicine 2003;348(4):368-369.
+doi: 10.1056/nejm200301233480423
+versions:
+  - id: nejm_2003
+    file: redelmeier_stewart_2003_nejm.pdf
+    citation: NEJM correspondence
+  - id: chance_2005
+    file: redelmeier_stewart_2005_chance.pdf
+    citation: CHANCE 2005, extended version
+critiques: []
+
+design:
+  outcome:
+    value: null
+    status: unchecked
+  population:
+    value: null
+    status: unchecked
+  years:
+    value: null
+    status: unchecked
+  n_events:
+    value: null
+    status: unchecked
+  event_window:
+    value: null
+    status: unchecked
+  control_windows:
+    value: null
+    status: unchecked
+  estimator:
+    value: null
+    status: unchecked
+  inference:
+    value: null
+    status: unchecked
+
+result:
+  estimate:
+    value: null
+    status: unchecked
+  claim:
+    value: null
+    status: unchecked

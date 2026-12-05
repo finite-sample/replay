@@ -1,0 +1,3432 @@
+{
+ "run_date": "2026-12-04",
+ "request": {
+  "filter": "title_and_abstract.search:\"Fatality Analysis Reporting System\" AND (holiday OR \"control days\" OR \"control intervals\" OR \"case-crossover\" OR \"same day of the week\" OR \"comparison days\" OR anniversary OR release OR broadcast OR deadline OR eclipse)"
+ },
+ "records": [
+  {
+   "id": "https://openalex.org/W2788842379",
+   "doi": "https://doi.org/10.1136/bmj.k661",
+   "display_name": "“High holidays” are linked to increased risk of fatal traffic crashes",
+   "publication_year": 2018,
+   "primary_location": {
+    "id": "doi:10.1136/bmj.k661",
+    "doi": "https://doi.org/10.1136/bmj.k661",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1136/bmj.k661",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4393917726",
+     "display_name": "BMJ",
+     "issn_l": "1756-1833",
+     "issn": [
+      "1756-1833",
+      "0959-8138"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-a",
+      "doyens",
+      "jufo-2",
+      "ki-jl-3",
+      "medline",
+      "norway-1",
+      "norway-2",
+      "poland-200",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310319945",
+     "host_organization_name": "BMJ",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319945"
+     ],
+     "host_organization_lineage_names": [
+      "BMJ"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "BMJ",
+    "raw_type": "journal-article"
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5111648865",
+      "display_name": "Zosia Kmietowicz",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4391767969",
+       "display_name": "BMJ Group (United Kingdom)",
+       "ror": "https://ror.org/05m5x8198",
+       "country_code": "GB",
+       "type": "company",
+       "lineage": [
+        "https://openalex.org/I4391767969",
+        "https://openalex.org/I83240208"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": true,
+     "contributor_roles": [],
+     "raw_author_name": "Zosia Kmietowicz",
+     "raw_affiliation_strings": [
+      "BMJ"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "BMJ",
+       "institution_ids": [
+        "https://openalex.org/I4391767969"
+       ]
+      }
+     ]
+    }
+   ],
+   "type": "other"
+  },
+  {
+   "id": "https://openalex.org/W3103055225",
+   "doi": "https://doi.org/10.1016/j.pmedr.2020.101245",
+   "display_name": "Increased motor vehicle fatalities Tuesday through Thursday during the US Thanksgiving holiday (1980–2018)",
+   "publication_year": 2020,
+   "primary_location": {
+    "id": "doi:10.1016/j.pmedr.2020.101245",
+    "doi": "https://doi.org/10.1016/j.pmedr.2020.101245",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1016/j.pmedr.2020.101245",
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2211335520302035/pdf",
+    "source": {
+     "id": "https://openalex.org/S2736416831",
+     "display_name": "Preventive Medicine Reports",
+     "issn_l": "2211-3355",
+     "issn": [
+      "2211-3355"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "doaj",
+      "dongbi-b",
+      "jufo-1",
+      "ki-jl-1",
+      "norway-1",
+      "poland-70",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by-nc-nd",
+    "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Preventive Medicine Reports",
+    "raw_type": "journal-article"
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5055401583",
+      "display_name": "Kendra L. Ratnapradipa",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-0265-2400",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-0265-2400"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I59130452",
+       "display_name": "University of Nebraska Medical Center",
+       "ror": "https://ror.org/00thqtb16",
+       "country_code": "US",
+       "type": "healthcare",
+       "lineage": [
+        "https://openalex.org/I59130452"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [
+      {
+       "id": "https://openalex.org/contributor-roles/conceptualization",
+       "display_name": "Conceptualization"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/formal-analysis",
+       "display_name": "Formal analysis"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/methodology",
+       "display_name": "Methodology"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/writing-original-draft",
+       "display_name": "Writing – original draft"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/writing-review-editing",
+       "display_name": "Writing – review & editing"
+      }
+     ],
+     "raw_author_name": "Kendra L. Ratnapradipa",
+     "raw_affiliation_strings": [
+      "Department of Epidemiology, University of Nebraska Medical Center, 984395 Nebraska Medical Center, MCPH 3025, Omaha, NB 68198-4395, USA"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Epidemiology, University of Nebraska Medical Center, 984395 Nebraska Medical Center, MCPH 3025, Omaha, NB 68198-4395, USA",
+       "institution_ids": [
+        "https://openalex.org/I59130452"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5077328967",
+      "display_name": "Motao Zhu",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0001-5639-4801",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-5639-4801"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4405283103",
+       "display_name": "Abigail Wexner Research Institute",
+       "ror": "https://ror.org/010dtsm51",
+       "country_code": "US",
+       "type": "nonprofit",
+       "lineage": [
+        "https://openalex.org/I1314135232",
+        "https://openalex.org/I4405283103"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I52357470",
+       "display_name": "The Ohio State University",
+       "ror": "https://ror.org/00rs6vg23",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I52357470"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": true,
+     "contributor_roles": [
+      {
+       "id": "https://openalex.org/contributor-roles/conceptualization",
+       "display_name": "Conceptualization"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/funding-acquisition",
+       "display_name": "Funding acquisition"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/writing-review-editing",
+       "display_name": "Writing – review & editing"
+      }
+     ],
+     "raw_author_name": "Motao Zhu",
+     "raw_affiliation_strings": [
+      "Center for Injury Research and Policy, Abigail Wexner Research Institute at Nationwide Children's Hospital, 700 Children's Drive, Columbus, OH 43205, USA",
+      "Department of Pediatrics, The Ohio State University, Columbus, OH, USA",
+      "Division of Epidemiology, The Ohio State University, Columbus, OH, USA"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Center for Injury Research and Policy, Abigail Wexner Research Institute at Nationwide Children's Hospital, 700 Children's Drive, Columbus, OH 43205, USA",
+       "institution_ids": [
+        "https://openalex.org/I4405283103"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Department of Pediatrics, The Ohio State University, Columbus, OH, USA",
+       "institution_ids": [
+        "https://openalex.org/I52357470"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Division of Epidemiology, The Ohio State University, Columbus, OH, USA",
+       "institution_ids": [
+        "https://openalex.org/I52357470"
+       ]
+      }
+     ]
+    }
+   ],
+   "type": "article"
+  },
+  {
+   "id": "https://openalex.org/W7223911418",
+   "doi": "https://doi.org/10.5281/zenodo.23691181",
+   "display_name": "No excess in fatal traffic crashes around the 8 April 2024 total solar eclipse: a replication of the 2017 design in FARS 2024 against a pre-specified benchmark, with an analysis plan committed after partial outcome inspection",
+   "publication_year": 2026,
+   "primary_location": {
+    "id": "doi:10.5281/zenodo.23691181",
+    "doi": "https://doi.org/10.5281/zenodo.23691181",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.5281/zenodo.23691181",
+    "pdf_url": "https://zenodo.org/records/23758098/files/us-eclipse.pdf",
+    "source": {
+     "id": "https://openalex.org/S4306400562",
+     "display_name": "Zenodo (CERN European Organization for Nuclear Research)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I67311998",
+     "host_organization_name": "European Organization for Nuclear Research",
+     "host_organization_lineage": [
+      "https://openalex.org/I67311998"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": null,
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "Preprint"
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5117244185",
+      "display_name": "Keisuke Watanabe",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0001-6374-3918",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-6374-3918"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": true,
+     "contributor_roles": [],
+     "raw_author_name": "Watanabe, Keisuke",
+     "raw_affiliation_strings": [
+      "Glasp Inc"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Glasp Inc",
+       "institution_ids": []
+      }
+     ]
+    }
+   ],
+   "type": "preprint"
+  },
+  {
+   "id": "https://openalex.org/W2163455843",
+   "doi": "https://doi.org/10.1061/9780784413623.355",
+   "display_name": "Analysis of Uncertainty Associated with Response Time in Work Zone Traffic Accidents",
+   "publication_year": 2014,
+   "primary_location": {
+    "id": "doi:10.1061/9780784413623.355",
+    "doi": "https://doi.org/10.1061/9780784413623.355",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1061/9780784413623.355",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4363605042",
+     "display_name": "COTA International Conference of Transportation Professionals (CICTP)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/P4310315747",
+     "host_organization_name": "American Society of Civil Engineers",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310315747"
+     ],
+     "host_organization_lineage_names": [
+      "American Society of Civil Engineers"
+     ],
+     "type": "conference"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "CICTP 2014",
+    "raw_type": "proceedings-article"
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5010700873",
+      "display_name": "Shan Xue",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I21193070",
+       "display_name": "Beijing Jiaotong University",
+       "ror": "https://ror.org/01yj56c84",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I21193070"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Shan Xue",
+     "raw_affiliation_strings": [
+      "MOE Key Laboratory for Urban Transportation Complex Systems Theory and Technology, Beijing Jiaotong University, Beijing 100044, China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "MOE Key Laboratory for Urban Transportation Complex Systems Theory and Technology, Beijing Jiaotong University, Beijing 100044, China",
+       "institution_ids": [
+        "https://openalex.org/I21193070"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5052215113",
+      "display_name": "Jinxian Weng",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-5930-0687",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-5930-0687"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I21193070",
+       "display_name": "Beijing Jiaotong University",
+       "ror": "https://ror.org/01yj56c84",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I21193070"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Jinxian Weng",
+     "raw_affiliation_strings": [
+      "MOE Key Laboratory for Urban Transportation Complex Systems Theory and Technology, Beijing Jiaotong University, Beijing 100044, China",
+      "MOE Key Laboratory for Urban Transportation Complex Systems Theory and Technology, Beijing Jiaotong University, Beijing 100044, China. E-mail:"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "MOE Key Laboratory for Urban Transportation Complex Systems Theory and Technology, Beijing Jiaotong University, Beijing 100044, China",
+       "institution_ids": [
+        "https://openalex.org/I21193070"
+       ]
+      },
+      {
+       "raw_affiliation_string": "MOE Key Laboratory for Urban Transportation Complex Systems Theory and Technology, Beijing Jiaotong University, Beijing 100044, China. E-mail:",
+       "institution_ids": [
+        "https://openalex.org/I21193070"
+       ]
+      }
+     ]
+    }
+   ],
+   "type": "conference-paper"
+  },
+  {
+   "id": "https://openalex.org/W2003928773",
+   "doi": "https://doi.org/10.1080/15389588.2012.708886",
+   "display_name": "Uncertainty Analysis of Accident Notification Time and Emergency Medical Service Response Time in Work Zone Traffic Accidents",
+   "publication_year": 2013,
+   "primary_location": {
+    "id": "doi:10.1080/15389588.2012.708886",
+    "doi": "https://doi.org/10.1080/15389588.2012.708886",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1080/15389588.2012.708886",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S196493665",
+     "display_name": "Traffic Injury Prevention",
+     "issn_l": "1538-9588",
+     "issn": [
+      "1538-9588",
+      "1538-957X"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-d",
+      "jufo-1",
+      "ki-jl-1",
+      "medline",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-2",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320547",
+     "host_organization_name": "Taylor & Francis",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320547",
+      "https://openalex.org/P4310320449"
+     ],
+     "host_organization_lineage_names": [
+      "Taylor & Francis",
+      "Informa"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Traffic Injury Prevention",
+    "raw_type": "journal-article"
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5073775434",
+      "display_name": "Qiang Meng",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-4507-8947",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-4507-8947"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I165932596",
+       "display_name": "National University of Singapore",
+       "ror": "https://ror.org/01tgyzw49",
+       "country_code": "SG",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I165932596"
+       ]
+      }
+     ],
+     "countries": [
+      "SG"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Qiang Meng",
+     "raw_affiliation_strings": [
+      "Department of Civil and Environmental Engineering, National University of Singapore, Singapore",
+      "‡Department of Civil & Environmental Engineering, National University of Singapore, Singapore"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Civil and Environmental Engineering, National University of Singapore, Singapore",
+       "institution_ids": [
+        "https://openalex.org/I165932596"
+       ]
+      },
+      {
+       "raw_affiliation_string": "‡Department of Civil & Environmental Engineering, National University of Singapore, Singapore",
+       "institution_ids": [
+        "https://openalex.org/I165932596"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5052215113",
+      "display_name": "Jinxian Weng",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-5930-0687",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-5930-0687"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I21193070",
+       "display_name": "Beijing Jiaotong University",
+       "ror": "https://ror.org/01yj56c84",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I21193070"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Jinxian Weng",
+     "raw_affiliation_strings": [
+      "MOE Key Laboratory for Urban Transportation Complex Systems Theory and Technology, Beijing Jiaotong University, Beijing, China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "MOE Key Laboratory for Urban Transportation Complex Systems Theory and Technology, Beijing Jiaotong University, Beijing, China",
+       "institution_ids": [
+        "https://openalex.org/I21193070"
+       ]
+      }
+     ]
+    }
+   ],
+   "type": "article"
+  },
+  {
+   "id": "https://openalex.org/W4212899079",
+   "doi": "https://doi.org/10.1016/s0196-0644(98)70057-5",
+   "display_name": "NHTSA Announcement",
+   "publication_year": 1998,
+   "primary_location": {
+    "id": "doi:10.1016/s0196-0644(98)70057-5",
+    "doi": "https://doi.org/10.1016/s0196-0644(98)70057-5",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1016/s0196-0644(98)70057-5",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S116012647",
+     "display_name": "Annals of Emergency Medicine",
+     "issn_l": "0196-0644",
+     "issn": [
+      "0196-0644",
+      "1085-8717",
+      "1097-6760"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-b",
+      "doyens",
+      "jufo-2",
+      "ki-jl-2",
+      "medline",
+      "norway-1",
+      "poland-140",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Annals of Emergency Medicine",
+    "raw_type": "journal-article"
+   },
+   "authorships": [],
+   "type": "article"
+  },
+  {
+   "id": "https://openalex.org/W7233689674",
+   "doi": null,
+   "display_name": "Traffic Safety Facts 2021 Data: Children",
+   "publication_year": 2023,
+   "primary_location": {
+    "id": "pmh:oai:dot.stacks:dot:79825",
+    "doi": null,
+    "is_oa": false,
+    "landing_page_url": "https://rosap.ntl.bts.gov/view/dot/79825",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S7407051159",
+     "display_name": "ROSA P",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": null,
+     "host_organization_name": null,
+     "host_organization_lineage": [],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "Brief"
+   },
+   "authorships": [],
+   "type": "other"
+  },
+  {
+   "id": "https://openalex.org/W1586501649",
+   "doi": null,
+   "display_name": "MOTORCYCLIST FATALITIES IN 2000",
+   "publication_year": 2001,
+   "primary_location": {
+    "id": "mag:1586501649",
+    "doi": null,
+    "is_oa": false,
+    "landing_page_url": "http://trid.trb.org/view.aspx?id=645957",
+    "pdf_url": null,
+    "source": null,
+    "license": null,
+    "license_id": null,
+    "version": null,
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": null
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": null,
+      "display_name": "Umesh Shankar",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": true,
+     "contributor_roles": [],
+     "raw_author_name": "Umesh Shankar",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    }
+   ],
+   "type": "article"
+  },
+  {
+   "id": "https://openalex.org/W2082509943",
+   "doi": "https://doi.org/10.1136/ip.2004.005439",
+   "display_name": "Temporal factors in motor vehicle crash deaths",
+   "publication_year": 2005,
+   "primary_location": {
+    "id": "doi:10.1136/ip.2004.005439",
+    "doi": "https://doi.org/10.1136/ip.2004.005439",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1136/ip.2004.005439",
+    "pdf_url": "https://injuryprevention.bmj.com/content/injuryprev/11/1/18.full.pdf",
+    "source": {
+     "id": "https://openalex.org/S81674035",
+     "display_name": "Injury Prevention",
+     "issn_l": "1353-8047",
+     "issn": [
+      "1353-8047",
+      "1475-5785"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-c",
+      "jufo-1",
+      "ki-jl-1",
+      "medline",
+      "norway-1",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310319945",
+     "host_organization_name": "BMJ",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319945"
+     ],
+     "host_organization_lineage_names": [
+      "BMJ"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Injury Prevention",
+    "raw_type": "journal-article"
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5038841621",
+      "display_name": "Charles M. Farmer",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I1296818125",
+       "display_name": "Insurance Institute for Highway Safety",
+       "ror": "https://ror.org/05tdnf273",
+       "country_code": "US",
+       "type": "nonprofit",
+       "lineage": [
+        "https://openalex.org/I1296818125"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": true,
+     "contributor_roles": [],
+     "raw_author_name": "C M Farmer",
+     "raw_affiliation_strings": [
+      "Insurance Institute for Highway Safety, Arlington, Virginia, USA. cfarmer@iihs.org",
+      "1005 North Glebe Road, Arlington, VA 22201–4751, USA"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Insurance Institute for Highway Safety, Arlington, Virginia, USA. cfarmer@iihs.org",
+       "institution_ids": [
+        "https://openalex.org/I1296818125"
+       ]
+      },
+      {
+       "raw_affiliation_string": "1005 North Glebe Road, Arlington, VA 22201–4751, USA",
+       "institution_ids": []
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5104353906",
+      "display_name": "Allan F. Williams",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I1296818125",
+       "display_name": "Insurance Institute for Highway Safety",
+       "ror": "https://ror.org/05tdnf273",
+       "country_code": "US",
+       "type": "nonprofit",
+       "lineage": [
+        "https://openalex.org/I1296818125"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "A F Williams",
+     "raw_affiliation_strings": [
+      "Insurance Institute for Highway Safety, Arlington, Virginia, USA"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Insurance Institute for Highway Safety, Arlington, Virginia, USA",
+       "institution_ids": [
+        "https://openalex.org/I1296818125"
+       ]
+      }
+     ]
+    }
+   ],
+   "type": "article"
+  },
+  {
+   "id": "https://openalex.org/W7209295587",
+   "doi": null,
+   "display_name": "Motor vehicle traffic crash fatality counts and estimates of people injured for 2007",
+   "publication_year": 2009,
+   "primary_location": {
+    "id": "pmh:oai:dot.stacks:dot:6321",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "https://rosap.ntl.bts.gov/view/dot/6321",
+    "pdf_url": "https://rosap.ntl.bts.gov/view/dot/6321/dot_6321_DS1.pdf",
+    "source": {
+     "id": "https://openalex.org/S7407051159",
+     "display_name": "ROSA P",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": null,
+     "host_organization_name": null,
+     "host_organization_lineage": [],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "Presentations"
+   },
+   "authorships": [],
+   "type": "article"
+  },
+  {
+   "id": "https://openalex.org/W2608341197",
+   "doi": "https://doi.org/10.24846/v23i1y201405",
+   "display_name": "A Pragmatic Approach for Refined Feature Selection for the Prediction of Road Accident Severity",
+   "publication_year": 2014,
+   "primary_location": {
+    "id": "doi:10.24846/v23i1y201405",
+    "doi": "https://doi.org/10.24846/v23i1y201405",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.24846/v23i1y201405",
+    "pdf_url": "https://sic.ici.ro/wp-content/uploads/2014/03/SIC_2014-1-Art5.pdf",
+    "source": {
+     "id": "https://openalex.org/S187412440",
+     "display_name": "Studies in Informatics and Control",
+     "issn_l": "1220-1766",
+     "issn": [
+      "1220-1766",
+      "1841-429X"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-c",
+      "jufo-1",
+      "norway-1",
+      "poland-40",
+      "russia-white-list-1"
+     ],
+     "host_organization": "https://openalex.org/I4210114681",
+     "host_organization_name": "National Institute for Research and Development in Informatics - ICI Bucharest",
+     "host_organization_lineage": [
+      "https://openalex.org/I4210114681"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Studies in Informatics and Control",
+    "raw_type": "journal-article"
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5088958906",
+      "display_name": "R. Geetha Ramani",
+      "type": null,
+      "orcid": "https://orcid.org/0009-0005-7918-0546",
+      "observed_orcids": [
+       "https://orcid.org/0009-0005-7918-0546",
+       "https://orcid.org/0000-0002-6253-7669"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I33585257",
+       "display_name": "Anna University, Chennai",
+       "ror": "https://ror.org/01qhf1r47",
+       "country_code": "IN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I33585257"
+       ]
+      }
+     ],
+     "countries": [
+      "IN"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "R. GEETHA RAMANI",
+     "raw_affiliation_strings": [
+      "Anna University (CEG Campus), Guindy, Chennai, Tamilnadu, 600 025, India,"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Anna University (CEG Campus), Guindy, Chennai, Tamilnadu, 600 025, India,",
+       "institution_ids": [
+        "https://openalex.org/I33585257"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": null,
+      "display_name": "Shanthi SELVARAJ",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4405261689",
+       "display_name": "Rathinam Technical Campus",
+       "ror": "https://ror.org/05pkr3e32",
+       "country_code": "IN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4405260880",
+        "https://openalex.org/I4405261689"
+       ]
+      }
+     ],
+     "countries": [
+      "IN"
+     ],
+     "is_corresponding": true,
+     "contributor_roles": [],
+     "raw_author_name": "Shanthi SELVARAJ",
+     "raw_affiliation_strings": [
+      "Rathinam Technical Campus, Coimbatore, Tamilnadu, 641 021, India,"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Rathinam Technical Campus, Coimbatore, Tamilnadu, 641 021, India,",
+       "institution_ids": [
+        "https://openalex.org/I4405261689"
+       ]
+      }
+     ]
+    }
+   ],
+   "type": "article"
+  },
+  {
+   "id": "https://openalex.org/W7219092852",
+   "doi": "https://doi.org/10.5281/zenodo.23112859",
+   "display_name": "guadarf/SchoolStartTimes_PermanentDST: v1.0.1 — School start times and permanent DST: code and data",
+   "publication_year": 2026,
+   "primary_location": {
+    "id": "doi:10.5281/zenodo.23112859",
+    "doi": "https://doi.org/10.5281/zenodo.23112859",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.5281/zenodo.23112859",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306400562",
+     "display_name": "Zenodo (CERN European Organization for Nuclear Research)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I67311998",
+     "host_organization_name": "European Organization for Nuclear Research",
+     "host_organization_lineage": [
+      "https://openalex.org/I67311998"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": null,
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "Software"
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5156765294",
+      "display_name": "guadarf",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": true,
+     "contributor_roles": [],
+     "raw_author_name": "guadarf",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    }
+   ],
+   "type": "software"
+  },
+  {
+   "id": "https://openalex.org/W1505009650",
+   "doi": null,
+   "display_name": "Recent Trends in Fatal Motorcycle Crashes: An Update",
+   "publication_year": 2006,
+   "primary_location": {
+    "id": "mag:1505009650",
+    "doi": null,
+    "is_oa": false,
+    "landing_page_url": "https://trid.trb.org/view/786824",
+    "pdf_url": null,
+    "source": null,
+    "license": null,
+    "license_id": null,
+    "version": null,
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": null
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": null,
+      "display_name": "Umesh Shankar",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Umesh Shankar",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5042321084",
+      "display_name": "Cherian V Varghese",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0001-6907-0451",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-6907-0451"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Cherian Varghese",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    }
+   ],
+   "type": "article"
+  },
+  {
+   "id": "https://openalex.org/W2801083991",
+   "doi": "https://doi.org/10.1016/j.jsr.2018.02.011",
+   "display_name": "Temporal factors in motor-vehicle crash deaths: Ten years later",
+   "publication_year": 2018,
+   "primary_location": {
+    "id": "doi:10.1016/j.jsr.2018.02.011",
+    "doi": "https://doi.org/10.1016/j.jsr.2018.02.011",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1016/j.jsr.2018.02.011",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S84525459",
+     "display_name": "Journal of Safety Research",
+     "issn_l": "0022-4375",
+     "issn": [
+      "0022-4375",
+      "1879-1247"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "abdc-a",
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-b",
+      "doyens",
+      "jufo-2",
+      "ki-jl-1",
+      "medline",
+      "norway-1",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Journal of Safety Research",
+    "raw_type": "journal-article"
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5045791134",
+      "display_name": "Rebecca A. Weast",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0001-8272-5010",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-8272-5010"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I1296818125",
+       "display_name": "Insurance Institute for Highway Safety",
+       "ror": "https://ror.org/05tdnf273",
+       "country_code": "US",
+       "type": "nonprofit",
+       "lineage": [
+        "https://openalex.org/I1296818125"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": true,
+     "contributor_roles": [],
+     "raw_author_name": "Rebecca Weast",
+     "raw_affiliation_strings": [
+      "Insurance Institute for Highway Safety, 1005 N Glebe Rd, Suite 800, Arlington, VA 22201, United States. Electronic address: rweast@iihs.org",
+      "Insurance Institute for Highway Safety, 1005 N Glebe Rd, Suite 800, Arlington, VA 22201, United States"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Insurance Institute for Highway Safety, 1005 N Glebe Rd, Suite 800, Arlington, VA 22201, United States. Electronic address: rweast@iihs.org",
+       "institution_ids": [
+        "https://openalex.org/I1296818125"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Insurance Institute for Highway Safety, 1005 N Glebe Rd, Suite 800, Arlington, VA 22201, United States",
+       "institution_ids": [
+        "https://openalex.org/I1296818125"
+       ]
+      }
+     ]
+    }
+   ],
+   "type": "article"
+  },
+  {
+   "id": "https://openalex.org/W7131182493",
+   "doi": "https://doi.org/10.1001/jamanetworkopen.2026.29282",
+   "display_name": "Smartphones, Online Music Streaming, and Traffic Fatalities",
+   "publication_year": 2026,
+   "primary_location": {
+    "id": "doi:10.1001/jamanetworkopen.2026.29282",
+    "doi": "https://doi.org/10.1001/jamanetworkopen.2026.29282",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1001/jamanetworkopen.2026.29282",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4210217848",
+     "display_name": "JAMA Network Open",
+     "issn_l": "2574-3805",
+     "issn": [
+      "2574-3805"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "doaj",
+      "dongbi-b",
+      "doyens",
+      "jufo-1",
+      "ki-jl-2",
+      "medline",
+      "norway-1",
+      "oarl",
+      "poland-20",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320259",
+     "host_organization_name": "American Medical Association",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320259"
+     ],
+     "host_organization_lineage_names": [
+      "American Medical Association"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by-nc-nd",
+    "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "JAMA Network Open",
+    "raw_type": "journal-article"
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5048651567",
+      "display_name": "Vishal R. Patel",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0001-6447-7412",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-6447-7412"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I1283280774",
+       "display_name": "Brigham and Women's Hospital",
+       "ror": "https://ror.org/04b6nzv94",
+       "country_code": "US",
+       "type": "healthcare",
+       "lineage": [
+        "https://openalex.org/I121934306",
+        "https://openalex.org/I1283280774",
+        "https://openalex.org/I48633490"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I136199984",
+       "display_name": "Harvard University",
+       "ror": "https://ror.org/03vek6s52",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I136199984"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Vishal R. Patel",
+     "raw_affiliation_strings": [
+      "Brigham and Women’s Hospital, Boston, Massachusetts",
+      "Department of Health Care Policy, Harvard Medical School, Boston, Massachusetts"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Brigham and Women’s Hospital, Boston, Massachusetts",
+       "institution_ids": [
+        "https://openalex.org/I1283280774"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Department of Health Care Policy, Harvard Medical School, Boston, Massachusetts",
+       "institution_ids": [
+        "https://openalex.org/I136199984"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5041669786",
+      "display_name": "Christopher M. Worsham",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-1611-6871",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-1611-6871"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I136199984",
+       "display_name": "Harvard University",
+       "ror": "https://ror.org/03vek6s52",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I136199984"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4210087915",
+       "display_name": "Massachusetts General Hospital",
+       "ror": "https://ror.org/002pd6e78",
+       "country_code": "US",
+       "type": "healthcare",
+       "lineage": [
+        "https://openalex.org/I4210087915",
+        "https://openalex.org/I48633490"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Christopher M. Worsham",
+     "raw_affiliation_strings": [
+      "Department of Health Care Policy, Harvard Medical School, Boston, Massachusetts",
+      "Massachusetts General Hospital, Boston"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Health Care Policy, Harvard Medical School, Boston, Massachusetts",
+       "institution_ids": [
+        "https://openalex.org/I136199984"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Massachusetts General Hospital, Boston",
+       "institution_ids": [
+        "https://openalex.org/I4210087915"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5147341961",
+      "display_name": "Michael Liu",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I1283280774",
+       "display_name": "Brigham and Women's Hospital",
+       "ror": "https://ror.org/04b6nzv94",
+       "country_code": "US",
+       "type": "healthcare",
+       "lineage": [
+        "https://openalex.org/I121934306",
+        "https://openalex.org/I1283280774",
+        "https://openalex.org/I48633490"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I136199984",
+       "display_name": "Harvard University",
+       "ror": "https://ror.org/03vek6s52",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I136199984"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Michael Liu",
+     "raw_affiliation_strings": [
+      "Brigham and Women’s Hospital, Boston, Massachusetts",
+      "Department of Health Care Policy, Harvard Medical School, Boston, Massachusetts"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Brigham and Women’s Hospital, Boston, Massachusetts",
+       "institution_ids": [
+        "https://openalex.org/I1283280774"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Department of Health Care Policy, Harvard Medical School, Boston, Massachusetts",
+       "institution_ids": [
+        "https://openalex.org/I136199984"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5053124245",
+      "display_name": "Anupam Bapu Jena",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-9734-5122",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-9734-5122"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I1321305853",
+       "display_name": "National Bureau of Economic Research",
+       "ror": "https://ror.org/04grmx538",
+       "country_code": "US",
+       "type": "nonprofit",
+       "lineage": [
+        "https://openalex.org/I1321305853"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I136199984",
+       "display_name": "Harvard University",
+       "ror": "https://ror.org/03vek6s52",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I136199984"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4210087915",
+       "display_name": "Massachusetts General Hospital",
+       "ror": "https://ror.org/002pd6e78",
+       "country_code": "US",
+       "type": "healthcare",
+       "lineage": [
+        "https://openalex.org/I4210087915",
+        "https://openalex.org/I48633490"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": true,
+     "contributor_roles": [],
+     "raw_author_name": "Anupam B. Jena",
+     "raw_affiliation_strings": [
+      "Department of Health Care Policy, Harvard Medical School, Boston, Massachusetts",
+      "Massachusetts General Hospital, Boston",
+      "National Bureau of Economic Research, Cambridge, Massachusetts"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Health Care Policy, Harvard Medical School, Boston, Massachusetts",
+       "institution_ids": [
+        "https://openalex.org/I136199984"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Massachusetts General Hospital, Boston",
+       "institution_ids": [
+        "https://openalex.org/I4210087915"
+       ]
+      },
+      {
+       "raw_affiliation_string": "National Bureau of Economic Research, Cambridge, Massachusetts",
+       "institution_ids": [
+        "https://openalex.org/I1321305853"
+       ]
+      }
+     ]
+    }
+   ],
+   "type": "article"
+  },
+  {
+   "id": "https://openalex.org/W7224119497",
+   "doi": "https://doi.org/10.5281/zenodo.23733738",
+   "display_name": "Fatal crashes by county and type: trucks, motorcycles, pedestrians and bicyclists, NHTSA FARS 2019 to 2024",
+   "publication_year": 2026,
+   "primary_location": {
+    "id": "doi:10.5281/zenodo.23733738",
+    "doi": "https://doi.org/10.5281/zenodo.23733738",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.5281/zenodo.23733738",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306400562",
+     "display_name": "Zenodo (CERN European Organization for Nuclear Research)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I67311998",
+     "host_organization_name": "European Organization for Nuclear Research",
+     "host_organization_lineage": [
+      "https://openalex.org/I67311998"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": null,
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "Dataset"
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5159816466",
+      "display_name": "Probative Growth",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": true,
+     "contributor_roles": [],
+     "raw_author_name": "Probative Growth",
+     "raw_affiliation_strings": [
+      "Probative Growth"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Probative Growth",
+       "institution_ids": []
+      }
+     ]
+    }
+   ],
+   "type": "dataset"
+  },
+  {
+   "id": "https://openalex.org/W823991113",
+   "doi": null,
+   "display_name": "Analysis of Alcohol-Impaired Young Drivers in Fatal Crashes",
+   "publication_year": 2011,
+   "primary_location": {
+    "id": "mag:823991113",
+    "doi": null,
+    "is_oa": false,
+    "landing_page_url": "https://www.amazon.com/Analysis-Alcohol-Impaired-Drivers-Crashes-Technical/dp/1493527894",
+    "pdf_url": null,
+    "source": null,
+    "license": null,
+    "license_id": null,
+    "version": null,
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": null
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5090260463",
+      "display_name": "Timothy M Pickrell",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Timothy M Pickrell",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5050549116",
+      "display_name": "Marc Starnes",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Marc Starnes",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    }
+   ],
+   "type": "book"
+  },
+  {
+   "id": "https://openalex.org/W2013314792",
+   "doi": "https://doi.org/10.1016/j.sbspro.2014.12.186",
+   "display_name": "Foundational Methodology for Creating Supplemental, FHWA-specific, Roadside Element Data Set, toward Using Big Data Techniques",
+   "publication_year": 2014,
+   "primary_location": {
+    "id": "doi:10.1016/j.sbspro.2014.12.186",
+    "doi": "https://doi.org/10.1016/j.sbspro.2014.12.186",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1016/j.sbspro.2014.12.186",
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S1877042814062879/pdf",
+    "source": {
+     "id": "https://openalex.org/S104917558",
+     "display_name": "Procedia - Social and Behavioral Sciences",
+     "issn_l": "1877-0428",
+     "issn": [
+      "1877-0428"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-scientific",
+      "jufo-1"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "conference"
+    },
+    "license": "cc-by-nc-nd",
+    "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Procedia - Social and Behavioral Sciences",
+    "raw_type": "journal-article"
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5112046533",
+      "display_name": "Ana María Eigen",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I1322910049",
+       "display_name": "Federal Highway Administration",
+       "ror": "https://ror.org/0473rr271",
+       "country_code": "US",
+       "type": "government",
+       "lineage": [
+        "https://openalex.org/I1282462722",
+        "https://openalex.org/I1322910049"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": true,
+     "contributor_roles": [],
+     "raw_author_name": "Ana María Eigen",
+     "raw_affiliation_strings": [
+      "Federal Highway Administration, 6300 Georgetown Pike, McLean, VA 22101, United States of America"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Federal Highway Administration, 6300 Georgetown Pike, McLean, VA 22101, United States of America",
+       "institution_ids": [
+        "https://openalex.org/I1322910049"
+       ]
+      }
+     ]
+    }
+   ],
+   "type": "conference-paper"
+  },
+  {
+   "id": "https://openalex.org/W7225143697",
+   "doi": "https://doi.org/10.5281/zenodo.23932869",
+   "display_name": "Fatal motor vehicle crashes by U.S. place and road, 2020-2024 (derived from NHTSA FARS)",
+   "publication_year": 2026,
+   "primary_location": {
+    "id": "doi:10.5281/zenodo.23932869",
+    "doi": "https://doi.org/10.5281/zenodo.23932869",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.5281/zenodo.23932869",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306400562",
+     "display_name": "Zenodo (CERN European Organization for Nuclear Research)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I67311998",
+     "host_organization_name": "European Organization for Nuclear Research",
+     "host_organization_lineage": [
+      "https://openalex.org/I67311998"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": null,
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "Dataset"
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5160516736",
+      "display_name": "Ask Legal Matters (asklegalmatters.com)",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": true,
+     "contributor_roles": [],
+     "raw_author_name": "Ask Legal Matters (asklegalmatters.com)",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    }
+   ],
+   "type": "dataset"
+  },
+  {
+   "id": "https://openalex.org/W7241996404",
+   "doi": "https://doi.org/10.63125/d43ab985",
+   "display_name": "Reproducible Integration of U.S. Public Safety Datasets: A Data Quality Benchmark",
+   "publication_year": 2026,
+   "primary_location": {
+    "id": "doi:10.63125/d43ab985",
+    "doi": "https://doi.org/10.63125/d43ab985",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.63125/d43ab985",
+    "pdf_url": "https://rast-journal.org/index.php/RAST/article/download/175/174",
+    "source": null,
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Review of Applied Science and Technology",
+    "raw_type": "journal-article"
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5117235684",
+      "display_name": "Jannatul Umma Asia",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I177898655",
+       "display_name": "Lamar University",
+       "ror": "https://ror.org/008ms5s18",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I177898655"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": true,
+     "contributor_roles": [],
+     "raw_author_name": "Jannatul Umma Asia",
+     "raw_affiliation_strings": [
+      "M.S. in Management Information Systems, Lamar University, Beaumont, Texas, USA"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "M.S. in Management Information Systems, Lamar University, Beaumont, Texas, USA",
+       "institution_ids": [
+        "https://openalex.org/I177898655"
+       ]
+      }
+     ]
+    }
+   ],
+   "type": "article"
+  },
+  {
+   "id": "https://openalex.org/W356666618",
+   "doi": null,
+   "display_name": "Evaluating Crash Avoidance Countermeasures Using Data from FMCSA/NHTSA's Large Truck Crash Causation Study",
+   "publication_year": 2009,
+   "primary_location": {
+    "id": "mag:356666618",
+    "doi": null,
+    "is_oa": false,
+    "landing_page_url": "http://www-nrd.nhtsa.dot.gov/pdf/esv/esv21/09-0460.pdf",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306523701",
+     "display_name": "PROCEEDINGS OF THE 21ST (ESV) INTERNATIONAL TECHNICAL CONFERENCE ON THE ENHANCED SAFETY OF VEHICLES, HELD JUNE 2009, STUTTGART, GERMANY",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": null,
+     "host_organization_name": null,
+     "host_organization_lineage": [],
+     "host_organization_lineage_names": [],
+     "type": "conference"
+    },
+    "license": null,
+    "license_id": null,
+    "version": null,
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": "PROCEEDINGS OF THE 21ST (ESV) INTERNATIONAL TECHNICAL CONFERENCE ON THE ENHANCED SAFETY OF VEHICLES, HELD JUNE 2009, STUTTGART, GERMANY",
+    "raw_type": null
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5014680160",
+      "display_name": "Kristin Kingsley",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": true,
+     "contributor_roles": [],
+     "raw_author_name": "Kristin Kingsley",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    }
+   ],
+   "type": "conference-paper"
+  },
+  {
+   "id": "https://openalex.org/W3005813890",
+   "doi": "https://doi.org/10.4271/2020-01-1216",
+   "display_name": "Evaluation of Laminated Side Window Glazing Coding and Rollover Ejection Mitigation Performance Using NASS-CDS",
+   "publication_year": 2020,
+   "primary_location": {
+    "id": "doi:10.4271/2020-01-1216",
+    "doi": "https://doi.org/10.4271/2020-01-1216",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.4271/2020-01-1216",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4210202285",
+     "display_name": "SAE technical papers on CD-ROM/SAE technical paper series",
+     "issn_l": "0148-7191",
+     "issn": [
+      "0148-7191",
+      "1083-4958",
+      "2688-3627"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-scientific",
+      "jufo-1",
+      "norway-1",
+      "poland-40"
+     ],
+     "host_organization": "https://openalex.org/P4322614468",
+     "host_organization_name": "SAE International",
+     "host_organization_lineage": [
+      "https://openalex.org/P4322614468"
+     ],
+     "host_organization_lineage_names": [
+      "SAE International"
+     ],
+     "type": "conference"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "SAE Technical Paper Series",
+    "raw_type": "proceedings-article"
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5059936001",
+      "display_name": "Chantal S. Parenteau",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I13383945",
+       "display_name": "Exponent (United States)",
+       "ror": "https://ror.org/04wzb3z02",
+       "country_code": "US",
+       "type": "company",
+       "lineage": [
+        "https://openalex.org/I13383945"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Chantal Parenteau",
+     "raw_affiliation_strings": [
+      "Exponent Inc"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Exponent Inc",
+       "institution_ids": [
+        "https://openalex.org/I13383945"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5015108551",
+      "display_name": "Janine Smedley",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I13383945",
+       "display_name": "Exponent (United States)",
+       "ror": "https://ror.org/04wzb3z02",
+       "country_code": "US",
+       "type": "company",
+       "lineage": [
+        "https://openalex.org/I13383945"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Janine Smedley",
+     "raw_affiliation_strings": [
+      "Exponent Inc"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Exponent Inc",
+       "institution_ids": [
+        "https://openalex.org/I13383945"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5023353809",
+      "display_name": "Ian C. Campbell",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-4640-2692",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-4640-2692"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I13383945",
+       "display_name": "Exponent (United States)",
+       "ror": "https://ror.org/04wzb3z02",
+       "country_code": "US",
+       "type": "company",
+       "lineage": [
+        "https://openalex.org/I13383945"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Ian C. Campbell",
+     "raw_affiliation_strings": [
+      "Exponent Inc"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Exponent Inc",
+       "institution_ids": [
+        "https://openalex.org/I13383945"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5077434036",
+      "display_name": "Michael R. Carhart",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I13383945",
+       "display_name": "Exponent (United States)",
+       "ror": "https://ror.org/04wzb3z02",
+       "country_code": "US",
+       "type": "company",
+       "lineage": [
+        "https://openalex.org/I13383945"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Michael Carhart",
+     "raw_affiliation_strings": [
+      "Exponent Inc"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Exponent Inc",
+       "institution_ids": [
+        "https://openalex.org/I13383945"
+       ]
+      }
+     ]
+    }
+   ],
+   "type": "conference-paper"
+  },
+  {
+   "id": "https://openalex.org/W2127907394",
+   "doi": "https://doi.org/10.1093/aje/kwu251",
+   "display_name": "Re: \"Trends in Alcohol and Other Drugs Detected in Fatally Injured Drivers in the United States, 1999-2010\"",
+   "publication_year": 2014,
+   "primary_location": {
+    "id": "doi:10.1093/aje/kwu251",
+    "doi": "https://doi.org/10.1093/aje/kwu251",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1093/aje/kwu251",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S170967050",
+     "display_name": "American Journal of Epidemiology",
+     "issn_l": "0002-9262",
+     "issn": [
+      "0002-9262",
+      "1476-6256"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-b",
+      "doyens",
+      "jufo-2",
+      "ki-jl-2",
+      "medline",
+      "norway-2",
+      "poland-140",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310311648",
+     "host_organization_name": "Oxford University Press",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310311648",
+      "https://openalex.org/P4310311647"
+     ],
+     "host_organization_lineage_names": [
+      "Oxford University Press",
+      "University of Oxford"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "American Journal of Epidemiology",
+    "raw_type": "journal-article"
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5042056203",
+      "display_name": "Rebecca L. Hartman",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-1960-3296",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-1960-3296"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I1299303238",
+       "display_name": "National Institutes of Health",
+       "ror": "https://ror.org/01cwqze88",
+       "country_code": "US",
+       "type": "government",
+       "lineage": [
+        "https://openalex.org/I1299022934",
+        "https://openalex.org/I1299303238"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I1327069482",
+       "display_name": "National Institute on Drug Abuse",
+       "ror": "https://ror.org/00fq5cm18",
+       "country_code": "US",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I1299022934",
+        "https://openalex.org/I1299303238",
+        "https://openalex.org/I1327069482"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Rebecca L. Hartman",
+     "raw_affiliation_strings": [
+      "Chemistry and Drug Metabolism, Intramural Research Program, National Institute on Drug Abuse, National Institutes of Health, Baltimore, MD"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Chemistry and Drug Metabolism, Intramural Research Program, National Institute on Drug Abuse, National Institutes of Health, Baltimore, MD",
+       "institution_ids": [
+        "https://openalex.org/I1299303238",
+        "https://openalex.org/I1327069482"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5000016116",
+      "display_name": "Marilyn Ann Huestis",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-2137-4645",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-2137-4645"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I1299303238",
+       "display_name": "National Institutes of Health",
+       "ror": "https://ror.org/01cwqze88",
+       "country_code": "US",
+       "type": "government",
+       "lineage": [
+        "https://openalex.org/I1299022934",
+        "https://openalex.org/I1299303238"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I1327069482",
+       "display_name": "National Institute on Drug Abuse",
+       "ror": "https://ror.org/00fq5cm18",
+       "country_code": "US",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I1299022934",
+        "https://openalex.org/I1299303238",
+        "https://openalex.org/I1327069482"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Marilyn A. Huestis",
+     "raw_affiliation_strings": [
+      "Chemistry and Drug Metabolism, Intramural Research Program, National Institute on Drug Abuse, National Institutes of Health, Baltimore, MD"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Chemistry and Drug Metabolism, Intramural Research Program, National Institute on Drug Abuse, National Institutes of Health, Baltimore, MD",
+       "institution_ids": [
+        "https://openalex.org/I1299303238",
+        "https://openalex.org/I1327069482"
+       ]
+      }
+     ]
+    }
+   ],
+   "type": "letter"
+  },
+  {
+   "id": "https://openalex.org/W1599942542",
+   "doi": null,
+   "display_name": "CDC National Health Report: leading causes of morbidity and mortality and associated behavioral risk and protective factors--United States, 2005-2013.",
+   "publication_year": 2014,
+   "primary_location": {
+    "id": "pmid:25356673",
+    "doi": null,
+    "is_oa": false,
+    "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/25356673",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306525036",
+     "display_name": "PubMed",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I1299303238",
+     "host_organization_name": "National Institutes of Health",
+     "host_organization_lineage": [
+      "https://openalex.org/I1299303238"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "MMWR supplements",
+    "raw_type": "Journal Article"
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5073370350",
+      "display_name": "Nicole Blair Johnson",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Nicole Blair Johnson",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5001400224",
+      "display_name": "Locola Hayes",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-3901-0842",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-3901-0842"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Locola D Hayes",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": null,
+      "display_name": "Kathryn Brown",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Kathryn Brown",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5022957244",
+      "display_name": "Elizabeth Hoo",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Elizabeth C Hoo",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5021082234",
+      "display_name": "Kathleen A. Ethier",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-3236-8603",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-3236-8603"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Kathleen A Ethier",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    }
+   ],
+   "type": "article"
+  },
+  {
+   "id": "https://openalex.org/W2011936931",
+   "doi": "https://doi.org/10.1176/pn.37.5.0013",
+   "display_name": "CDC to Build System To Track Violent Deaths",
+   "publication_year": 2002,
+   "primary_location": {
+    "id": "doi:10.1176/pn.37.5.0013",
+    "doi": "https://doi.org/10.1176/pn.37.5.0013",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1176/pn.37.5.0013",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4210208841",
+     "display_name": "Psychiatric News",
+     "issn_l": "0033-2704",
+     "issn": [
+      "0033-2704",
+      "1559-1255"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/P4320800570",
+     "host_organization_name": "American Psychiatric Association Publishing",
+     "host_organization_lineage": [
+      "https://openalex.org/P4320800570",
+      "https://openalex.org/P4310316602"
+     ],
+     "host_organization_lineage_names": [
+      "American Psychiatric Association Publishing",
+      "American Psychiatric Association"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Psychiatric News",
+    "raw_type": "journal-article"
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5033702441",
+      "display_name": "Eve Kupersanin",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": true,
+     "contributor_roles": [],
+     "raw_author_name": "Eve Kupersanin",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    }
+   ],
+   "type": "article"
+  },
+  {
+   "id": "https://openalex.org/W3002814104",
+   "doi": "https://doi.org/10.1111/anae.14992",
+   "display_name": "Fasten your seatbelts: innovation in regional anaesthesia is a bumpy ride",
+   "publication_year": 2020,
+   "primary_location": {
+    "id": "doi:10.1111/anae.14992",
+    "doi": "https://doi.org/10.1111/anae.14992",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1111/anae.14992",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S7689096",
+     "display_name": "Anaesthesia",
+     "issn_l": "0003-2409",
+     "issn": [
+      "0003-2409",
+      "1365-2044"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-a",
+      "doyens",
+      "jufo-2",
+      "ki-jl-1",
+      "medline",
+      "norway-1",
+      "poland-140",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320595",
+     "host_organization_name": "Wiley",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320595"
+     ],
+     "host_organization_lineage_names": [
+      "Wiley"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Anaesthesia",
+    "raw_type": "journal-article"
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5089901215",
+      "display_name": "Edward R. Mariano",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-2735-248X",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-2735-248X"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I204866599",
+       "display_name": "VA Palo Alto Health Care System",
+       "ror": "https://ror.org/00nr17z89",
+       "country_code": "US",
+       "type": "healthcare",
+       "lineage": [
+        "https://openalex.org/I1322918889",
+        "https://openalex.org/I204866599",
+        "https://openalex.org/I2799886695",
+        "https://openalex.org/I4210125474"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4210137306",
+       "display_name": "Stanford Medicine",
+       "ror": "https://ror.org/03mtd9a03",
+       "country_code": "US",
+       "type": "healthcare",
+       "lineage": [
+        "https://openalex.org/I4210137306",
+        "https://openalex.org/I97018004"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I97018004",
+       "display_name": "Stanford University",
+       "ror": "https://ror.org/00f54p054",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I97018004"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": true,
+     "contributor_roles": [],
+     "raw_author_name": "E. R. Mariano",
+     "raw_affiliation_strings": [
+      "Anesthesiology and Peri-operative Care Service, Veterans Affairs Palo Alto Health Care System, Palo Alto, CA, USA",
+      "Department of Anesthesiology, Peri-operative and Pain Medicine, Stanford University School of Medicine, Stanford, CA, USA"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Anesthesiology and Peri-operative Care Service, Veterans Affairs Palo Alto Health Care System, Palo Alto, CA, USA",
+       "institution_ids": [
+        "https://openalex.org/I204866599"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Department of Anesthesiology, Peri-operative and Pain Medicine, Stanford University School of Medicine, Stanford, CA, USA",
+       "institution_ids": [
+        "https://openalex.org/I4210137306",
+        "https://openalex.org/I97018004"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5025657772",
+      "display_name": "Kariem El‐Boghdadly",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-9912-717X",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-9912-717X"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I183935753",
+       "display_name": "King's College London",
+       "ror": "https://ror.org/0220mzb33",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I124357947",
+        "https://openalex.org/I183935753"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I200166805",
+       "display_name": "Guy's and St Thomas' NHS Foundation Trust",
+       "ror": "https://ror.org/00j161312",
+       "country_code": "GB",
+       "type": "healthcare",
+       "lineage": [
+        "https://openalex.org/I200166805"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "K. El‐Boghdadly",
+     "raw_affiliation_strings": [
+      "Department of Anaesthesia Guy's and St Thomas’ NHS Foundation Trust London UK",
+      "King's College London UK"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Anaesthesia Guy's and St Thomas’ NHS Foundation Trust London UK",
+       "institution_ids": [
+        "https://openalex.org/I200166805"
+       ]
+      },
+      {
+       "raw_affiliation_string": "King's College London UK",
+       "institution_ids": [
+        "https://openalex.org/I183935753"
+       ]
+      }
+     ]
+    }
+   ],
+   "type": "editorial"
+  },
+  {
+   "id": "https://openalex.org/W2470094079",
+   "doi": "https://doi.org/10.1111/add.13435",
+   "display_name": "Risk for involvement in road traffic crash during acute cannabis intoxication",
+   "publication_year": 2016,
+   "primary_location": {
+    "id": "doi:10.1111/add.13435",
+    "doi": "https://doi.org/10.1111/add.13435",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1111/add.13435",
+    "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/add.13435",
+    "source": {
+     "id": "https://openalex.org/S70513841",
+     "display_name": "Addiction",
+     "issn_l": "0965-2140",
+     "issn": [
+      "0965-2140",
+      "1360-0443"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-a",
+      "doyens",
+      "erih-plus",
+      "jufo-3",
+      "ki-jl-2",
+      "medline",
+      "norway-2",
+      "poland-140",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320595",
+     "host_organization_name": "Wiley",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320595"
+     ],
+     "host_organization_lineage_names": [
+      "Wiley"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Addiction",
+    "raw_type": "journal-article"
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5009689583",
+      "display_name": "Hallvard Gjerde",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-1465-3128",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-1465-3128"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I1333353642",
+       "display_name": "Norwegian Institute of Public Health",
+       "ror": "https://ror.org/046nvst19",
+       "country_code": "NO",
+       "type": "government",
+       "lineage": [
+        "https://openalex.org/I1333353642",
+        "https://openalex.org/I4210149801",
+        "https://openalex.org/I4210163359"
+       ]
+      }
+     ],
+     "countries": [
+      "NO"
+     ],
+     "is_corresponding": true,
+     "contributor_roles": [],
+     "raw_author_name": "Hallvard Gjerde",
+     "raw_affiliation_strings": [
+      "Norwegian Institute of Public Health, Nydalen, Oslo, Norway"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0003-1465-3128",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Norwegian Institute of Public Health, Nydalen, Oslo, Norway",
+       "institution_ids": [
+        "https://openalex.org/I1333353642"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5062686223",
+      "display_name": "Jørg Gustav Mørland",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0001-7350-8778",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-7350-8778"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I1333353642",
+       "display_name": "Norwegian Institute of Public Health",
+       "ror": "https://ror.org/046nvst19",
+       "country_code": "NO",
+       "type": "government",
+       "lineage": [
+        "https://openalex.org/I1333353642",
+        "https://openalex.org/I4210149801",
+        "https://openalex.org/I4210163359"
+       ]
+      }
+     ],
+     "countries": [
+      "NO"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Jørg Mørland",
+     "raw_affiliation_strings": [
+      "Norwegian Institute of Public Health, Nydalen, Oslo, Norway"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Norwegian Institute of Public Health, Nydalen, Oslo, Norway",
+       "institution_ids": [
+        "https://openalex.org/I1333353642"
+       ]
+      }
+     ]
+    }
+   ],
+   "type": "letter"
+  },
+  {
+   "id": "https://openalex.org/W1797492669",
+   "doi": "https://doi.org/10.1016/j.annemergmed.2015.06.012",
+   "display_name": "Commentary: Road Traffic Injury: We’ve Come a Long Way, But Not Far Enough",
+   "publication_year": 2015,
+   "primary_location": {
+    "id": "doi:10.1016/j.annemergmed.2015.06.012",
+    "doi": "https://doi.org/10.1016/j.annemergmed.2015.06.012",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1016/j.annemergmed.2015.06.012",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S116012647",
+     "display_name": "Annals of Emergency Medicine",
+     "issn_l": "0196-0644",
+     "issn": [
+      "0196-0644",
+      "1085-8717",
+      "1097-6760"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-b",
+      "doyens",
+      "jufo-2",
+      "ki-jl-2",
+      "medline",
+      "norway-1",
+      "poland-140",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Annals of Emergency Medicine",
+    "raw_type": "journal-article"
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5009970424",
+      "display_name": "Christopher A. Kahn",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I36258959",
+       "display_name": "University of California San Diego",
+       "ror": "https://ror.org/0168r3w48",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I36258959"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": true,
+     "contributor_roles": [],
+     "raw_author_name": "Christopher A. Kahn",
+     "raw_affiliation_strings": [
+      "Department of Emergency Medicine, University of California, San Diego, San Diego, CA"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Emergency Medicine, University of California, San Diego, San Diego, CA",
+       "institution_ids": [
+        "https://openalex.org/I36258959"
+       ]
+      }
+     ]
+    }
+   ],
+   "type": "editorial"
+  },
+  {
+   "id": "https://openalex.org/W2123560914",
+   "doi": "https://doi.org/10.1093/epirev/mxg002",
+   "display_name": "Matched Cohort Methods for Injury Research",
+   "publication_year": 2003,
+   "primary_location": {
+    "id": "doi:10.1093/epirev/mxg002",
+    "doi": "https://doi.org/10.1093/epirev/mxg002",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1093/epirev/mxg002",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S136459416",
+     "display_name": "Epidemiologic Reviews",
+     "issn_l": "0193-936X",
+     "issn": [
+      "0193-936X",
+      "1478-6729"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-d",
+      "doyens",
+      "jufo-2",
+      "ki-jl-1",
+      "medline",
+      "norway-1",
+      "poland-200",
+      "russia-white-list-1"
+     ],
+     "host_organization": "https://openalex.org/P4310311648",
+     "host_organization_name": "Oxford University Press",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310311648",
+      "https://openalex.org/P4310311647"
+     ],
+     "host_organization_lineage_names": [
+      "Oxford University Press",
+      "University of Oxford"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Epidemiologic Reviews",
+    "raw_type": "journal-article"
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5110086895",
+      "display_name": "Peter Cummings",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I201448701",
+       "display_name": "University of Washington",
+       "ror": "https://ror.org/00cvxb145",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I201448701"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4210126198",
+       "display_name": "Harborview Injury Prevention and Research Center",
+       "ror": "https://ror.org/0394z0v14",
+       "country_code": "US",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I201448701",
+        "https://openalex.org/I2801852214",
+        "https://openalex.org/I2802336062",
+        "https://openalex.org/I4210126198"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": true,
+     "contributor_roles": [],
+     "raw_author_name": "P. Cummings",
+     "raw_affiliation_strings": [
+      "Harborview Injury Prevention and Research Center, Department of Epidemiology, School of Public Health and Community Medicine, University of Washington, Seattle, WA, USA. peterc@u.washington.edu",
+      "Harborview Injury Prevention and Research Center, Department of Epidemiology, School of Public Health and Community Medicine, University of Washington, Seattle, WA, USA"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Harborview Injury Prevention and Research Center, Department of Epidemiology, School of Public Health and Community Medicine, University of Washington, Seattle, WA, USA. peterc@u.washington.edu",
+       "institution_ids": [
+        "https://openalex.org/I201448701",
+        "https://openalex.org/I4210126198"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Harborview Injury Prevention and Research Center, Department of Epidemiology, School of Public Health and Community Medicine, University of Washington, Seattle, WA, USA",
+       "institution_ids": [
+        "https://openalex.org/I201448701",
+        "https://openalex.org/I4210126198"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5108085409",
+      "display_name": "Barbara McKnight",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I201448701",
+       "display_name": "University of Washington",
+       "ror": "https://ror.org/00cvxb145",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I201448701"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Barbara McKnight",
+     "raw_affiliation_strings": [
+      "University of Washington"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "University of Washington",
+       "institution_ids": [
+        "https://openalex.org/I201448701"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5005273634",
+      "display_name": "Sander Greenland",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-4364-3279",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-4364-3279"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I161318765",
+       "display_name": "University of California, Los Angeles",
+       "ror": "https://ror.org/046rm7j60",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I161318765"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Sander Greenland",
+     "raw_affiliation_strings": [
+      "University of California at Los Angeles**"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "University of California at Los Angeles**",
+       "institution_ids": [
+        "https://openalex.org/I161318765"
+       ]
+      }
+     ]
+    }
+   ],
+   "type": "article"
+  },
+  {
+   "id": "https://openalex.org/W4256544002",
+   "doi": "https://doi.org/10.1067/men.2001.113973",
+   "display_name": "From the Feds: research, programs, and products",
+   "publication_year": 2001,
+   "primary_location": {
+    "id": "doi:10.1067/men.2001.113973",
+    "doi": "https://doi.org/10.1067/men.2001.113973",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1067/men.2001.113973",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S88041965",
+     "display_name": "Journal of Emergency Nursing",
+     "issn_l": "0099-1767",
+     "issn": [
+      "0099-1767",
+      "1527-2966"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-b",
+      "doyens",
+      "jufo-1",
+      "ki-jl-1",
+      "medline",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-2",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Journal of Emergency Nursing",
+    "raw_type": "journal-article"
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5057689918",
+      "display_name": "Laurie Flaherty",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I1338365311",
+       "display_name": "National Highway Traffic Safety Administration",
+       "ror": "https://ror.org/04gcfqs37",
+       "country_code": "US",
+       "type": "government",
+       "lineage": [
+        "https://openalex.org/I1282462722",
+        "https://openalex.org/I1338365311"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I2799487757",
+       "display_name": "Suburban Hospital",
+       "ror": "https://ror.org/00jtwsb29",
+       "country_code": "US",
+       "type": "healthcare",
+       "lineage": [
+        "https://openalex.org/I2799487757",
+        "https://openalex.org/I2799853436"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": true,
+     "contributor_roles": [],
+     "raw_author_name": "Laurie Flaherty",
+     "raw_affiliation_strings": [
+      "Laurie Flaherty, Mid-Maryland Chapter, is Emergency Nurse at Suburban Hospital, Bethesda, Md, and a Contract Employee of the National Highway Traffic Safety Administration in Washington, DC",
+      "Washington, DC"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Laurie Flaherty, Mid-Maryland Chapter, is Emergency Nurse at Suburban Hospital, Bethesda, Md, and a Contract Employee of the National Highway Traffic Safety Administration in Washington, DC",
+       "institution_ids": [
+        "https://openalex.org/I1338365311",
+        "https://openalex.org/I2799487757"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Washington, DC",
+       "institution_ids": []
+      }
+     ]
+    }
+   ],
+   "type": "article"
+  }
+ ]
+}

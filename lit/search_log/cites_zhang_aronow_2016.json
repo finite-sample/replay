@@ -1,0 +1,509 @@
+{
+ "run_date": "2026-12-04",
+ "request": {
+  "filter": "cites:W2470878753"
+ },
+ "records": [
+  {
+   "id": "https://openalex.org/W3118058097",
+   "doi": "https://doi.org/10.3390/ijerph18010280",
+   "display_name": "Evaluating the Effects of Holidays on Road Crash Injuries in the United Kingdom",
+   "publication_year": 2021,
+   "primary_location": {
+    "id": "doi:10.3390/ijerph18010280",
+    "doi": "https://doi.org/10.3390/ijerph18010280",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.3390/ijerph18010280",
+    "pdf_url": "https://www.mdpi.com/1660-4601/18/1/280/pdf?version=1609495775",
+    "source": {
+     "id": "https://openalex.org/S15239247",
+     "display_name": "International Journal of Environmental Research and Public Health",
+     "issn_l": "1660-4601",
+     "issn": [
+      "1660-4601",
+      "1661-7827"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "erih-plus",
+      "medline",
+      "norway-1",
+      "poland-20",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310310987",
+     "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310310987"
+     ],
+     "host_organization_lineage_names": [
+      "Multidisciplinary Digital Publishing Institute"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "International Journal of Environmental Research and Public Health",
+    "raw_type": "journal-article"
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5019015403",
+      "display_name": "Bayu Satria Wiratama",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0001-9965-778X",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-9965-778X"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I165230279",
+       "display_name": "Universitas Gadjah Mada",
+       "ror": "https://ror.org/03ke6d638",
+       "country_code": "ID",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I165230279"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I47519274",
+       "display_name": "Taipei Medical University",
+       "ror": "https://ror.org/05031qk94",
+       "country_code": "TW",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I47519274"
+       ]
+      }
+     ],
+     "countries": [
+      "ID",
+      "TW"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Bayu Satria Wiratama",
+     "raw_affiliation_strings": [
+      "Department of Biostatistics, Epidemiology, and Population Health, Faculty of Medicine, Public Health and Nursing, Universitas Gadjah Mada, Yogyakarta City 55281, Indonesia",
+      "Graduate Institute of Injury Prevention and Control, College of Public Health, Taipei Medical University, Taipei 110, Taiwan"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0001-9965-778X",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Biostatistics, Epidemiology, and Population Health, Faculty of Medicine, Public Health and Nursing, Universitas Gadjah Mada, Yogyakarta City 55281, Indonesia",
+       "institution_ids": [
+        "https://openalex.org/I165230279"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Graduate Institute of Injury Prevention and Control, College of Public Health, Taipei Medical University, Taipei 110, Taiwan",
+       "institution_ids": [
+        "https://openalex.org/I47519274"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5002152884",
+      "display_name": "Ping‐Ling Chen",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-2724-1739",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-2724-1739"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I47519274",
+       "display_name": "Taipei Medical University",
+       "ror": "https://ror.org/05031qk94",
+       "country_code": "TW",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I47519274"
+       ]
+      }
+     ],
+     "countries": [
+      "TW"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Ping-Ling Chen",
+     "raw_affiliation_strings": [
+      "Graduate Institute of Injury Prevention and Control, College of Public Health, Taipei Medical University, Taipei 110, Taiwan"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Graduate Institute of Injury Prevention and Control, College of Public Health, Taipei Medical University, Taipei 110, Taiwan",
+       "institution_ids": [
+        "https://openalex.org/I47519274"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5053192323",
+      "display_name": "Liang-Hao Chen",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-4685-7291",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-4685-7291"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4210142271",
+       "display_name": "Wan Fang Hospital",
+       "ror": "https://ror.org/058y0nn10",
+       "country_code": "TW",
+       "type": "healthcare",
+       "lineage": [
+        "https://openalex.org/I4210142271"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I47519274",
+       "display_name": "Taipei Medical University",
+       "ror": "https://ror.org/05031qk94",
+       "country_code": "TW",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I47519274"
+       ]
+      }
+     ],
+     "countries": [
+      "TW"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Liang-Hao Chen",
+     "raw_affiliation_strings": [
+      "Department of Emergency Medicine, WanFang Hospital, Taipei Medical University, Taipei 116, Taiwan",
+      "Graduate Institute of Injury Prevention and Control, College of Public Health, Taipei Medical University, Taipei 110, Taiwan"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0002-4685-7291",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Emergency Medicine, WanFang Hospital, Taipei Medical University, Taipei 116, Taiwan",
+       "institution_ids": [
+        "https://openalex.org/I4210142271",
+        "https://openalex.org/I47519274"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Graduate Institute of Injury Prevention and Control, College of Public Health, Taipei Medical University, Taipei 110, Taiwan",
+       "institution_ids": [
+        "https://openalex.org/I47519274"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5103203875",
+      "display_name": "Wafaa Shoukry Saleh",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0001-6552-2318",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-6552-2318"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I106778892",
+       "display_name": "Princess Nourah bint Abdulrahman University",
+       "ror": "https://ror.org/05b0cyh02",
+       "country_code": "SA",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I106778892"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I251738",
+       "display_name": "Edinburgh Napier University",
+       "ror": "https://ror.org/03zjvnn91",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I251738"
+       ]
+      }
+     ],
+     "countries": [
+      "GB",
+      "SA"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Wafaa Saleh",
+     "raw_affiliation_strings": [
+      "Department of Engineering, Princess Nora Bint Abdul Rahman University, Riyadh 11564, Saudi Arabia",
+      "Transport Research Institute, Edinburgh Napier University, Scotland EH11 4DY, UK"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Engineering, Princess Nora Bint Abdul Rahman University, Riyadh 11564, Saudi Arabia",
+       "institution_ids": [
+        "https://openalex.org/I106778892"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Transport Research Institute, Edinburgh Napier University, Scotland EH11 4DY, UK",
+       "institution_ids": [
+        "https://openalex.org/I251738"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5035470856",
+      "display_name": "Shang-Ku Chen",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4210158385",
+       "display_name": "Taipei Medical University-Shuang Ho Hospital",
+       "ror": "https://ror.org/04k9dce70",
+       "country_code": "TW",
+       "type": "healthcare",
+       "lineage": [
+        "https://openalex.org/I4210158385"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I47519274",
+       "display_name": "Taipei Medical University",
+       "ror": "https://ror.org/05031qk94",
+       "country_code": "TW",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I47519274"
+       ]
+      }
+     ],
+     "countries": [
+      "TW"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Shang-Ku Chen",
+     "raw_affiliation_strings": [
+      "Department of Emergency Medicine, Shuang Ho Hospital, Taipei Medical University, Taipei 235, Taiwan",
+      "Graduate Institute of Injury Prevention and Control, College of Public Health, Taipei Medical University, Taipei 110, Taiwan"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Emergency Medicine, Shuang Ho Hospital, Taipei Medical University, Taipei 235, Taiwan",
+       "institution_ids": [
+        "https://openalex.org/I4210158385",
+        "https://openalex.org/I47519274"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Graduate Institute of Injury Prevention and Control, College of Public Health, Taipei Medical University, Taipei 110, Taiwan",
+       "institution_ids": [
+        "https://openalex.org/I47519274"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5057255224",
+      "display_name": "Hui-Tsai Chen",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4210121532",
+       "display_name": "Ministry of Health and Welfare",
+       "ror": "https://ror.org/024w0ge69",
+       "country_code": "TW",
+       "type": "government",
+       "lineage": [
+        "https://openalex.org/I4210121532",
+        "https://openalex.org/I4405257903"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I47519274",
+       "display_name": "Taipei Medical University",
+       "ror": "https://ror.org/05031qk94",
+       "country_code": "TW",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I47519274"
+       ]
+      }
+     ],
+     "countries": [
+      "TW"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Hui-Tsai Chen",
+     "raw_affiliation_strings": [
+      "Department of Emergency Medicine, Keelung Hospital, Ministry of Health and Welfare, Keelung 201, Taiwan",
+      "Graduate Institute of Injury Prevention and Control, College of Public Health, Taipei Medical University, Taipei 110, Taiwan"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Emergency Medicine, Keelung Hospital, Ministry of Health and Welfare, Keelung 201, Taiwan",
+       "institution_ids": [
+        "https://openalex.org/I4210121532"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Graduate Institute of Injury Prevention and Control, College of Public Health, Taipei Medical University, Taipei 110, Taiwan",
+       "institution_ids": [
+        "https://openalex.org/I47519274"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5035734409",
+      "display_name": "Hui-An Lin",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-0661-173X",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-0661-173X"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I2802331550",
+       "display_name": "Taipei Medical University Hospital",
+       "ror": "https://ror.org/03k0md330",
+       "country_code": "TW",
+       "type": "healthcare",
+       "lineage": [
+        "https://openalex.org/I2802331550"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I47519274",
+       "display_name": "Taipei Medical University",
+       "ror": "https://ror.org/05031qk94",
+       "country_code": "TW",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I47519274"
+       ]
+      }
+     ],
+     "countries": [
+      "TW"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Hui-An Lin",
+     "raw_affiliation_strings": [
+      "Department of Emergency Medicine, Taipei Medical University Hospital, Taipei 110, Taiwan",
+      "Graduate Institute of Injury Prevention and Control, College of Public Health, Taipei Medical University, Taipei 110, Taiwan"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Emergency Medicine, Taipei Medical University Hospital, Taipei 110, Taiwan",
+       "institution_ids": [
+        "https://openalex.org/I2802331550"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Graduate Institute of Injury Prevention and Control, College of Public Health, Taipei Medical University, Taipei 110, Taiwan",
+       "institution_ids": [
+        "https://openalex.org/I47519274"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5068944473",
+      "display_name": "Chih‐Wei Pai",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-3143-2685",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-3143-2685"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I47519274",
+       "display_name": "Taipei Medical University",
+       "ror": "https://ror.org/05031qk94",
+       "country_code": "TW",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I47519274"
+       ]
+      }
+     ],
+     "countries": [
+      "TW"
+     ],
+     "is_corresponding": true,
+     "contributor_roles": [],
+     "raw_author_name": "Chih-Wei Pai",
+     "raw_affiliation_strings": [
+      "Graduate Institute of Injury Prevention and Control, College of Public Health, Taipei Medical University, Taipei 110, Taiwan"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Graduate Institute of Injury Prevention and Control, College of Public Health, Taipei Medical University, Taipei 110, Taiwan",
+       "institution_ids": [
+        "https://openalex.org/I47519274"
+       ]
+      }
+     ]
+    }
+   ],
+   "type": "article"
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+key: marathon_redelmeier_2007
+event: marathon days with road closures
+citation: >-
+  Redelmeier DA, Greenwald JA. Competing risks of mortality with marathons: retrospective
+  analysis. BMJ 2007;335(7633):1275-1277.
+doi: 10.1136/bmj.39384.551539.25
+versions:
+  - id: bmj_2007
+    file: redelmeier_greenwald_2007_bmj.html
+    citation: BMJ Christmas issue 2007; PMC2151171
+critiques: []
+
+design:
+  outcome:
+    value: motor vehicle deaths in the counties of the marathon route
+    status: confirmed
+    version: bmj_2007
+    source: Statistical analysis
+    quote: "Our primary analysis identified the number of motor vehicle deaths during each marathon compared with the number during the same hours one week before and one week after for the counties involving the marathon route"
+    note: The outcome is local, not national, unlike the other studies in the frame.
+  population:
+    value: all road users in marathon-route counties, 26 US marathons
+    status: confirmed
+    version: bmj_2007
+    source: Methods, marathon identification
+    quote: "We randomly selected 26 marathons to provide a diverse national sample and followed each for up to 30 years."
+  years:
+    value: 1975-2004
+    status: confirmed
+    version: bmj_2007
+    source: Abstract
+    quote: "were on public roads in the United States, 1975-2004"
+  n_events:
+    value: 750
+    status: confirmed
+    version: bmj_2007
+    source: Results
+    quote: "The 26 marathons over the 30 years provided results for 2250 separate days of observation (750 marathon days and 1500 control days)."
+    note: 750 days but only 26 places, so place-level shocks repeat across years.
+  event_window:
+    value: hours of road closure on marathon day
+    status: confirmed
+    version: bmj_2007
+    source: Methods, crash fatalities
+    quote: "In all analyses we distinguished counties in the state that were inside and outside the marathon course and hours that were inside and outside the general interval of related road closures."
+  control_windows:
+    value: same hours and counties one week before and one week after
+    status: confirmed
+    version: bmj_2007
+    source: Methods, crash fatalities
+    quote: "compared the number observed during a marathon with the number expected based on the same day one week before and one week after"
+  estimator:
+    value: observed minus expected deaths, expected from the mean of the two control days
+    status: confirmed
+    version: bmj_2007
+    source: Abstract
+    quote: "Because of road closure, an estimated 46 motor vehicle fatalities were prevented, equivalent to a relative risk reduction of 35% (95% confidence interval 17% to 49%)."
+  inference:
+    value: binomial tests, stated as not adjusted for clustering
+    status: confirmed
+    version: bmj_2007
+    source: Statistical analysis
+    quote: "Summary statistics were based on binomial tests and not adjusted for clustering."
+
+result:
+  estimate:
+    value: "46 motor vehicle deaths prevented; relative risk reduction 35% (95% CI 17%-49%)"
+    status: confirmed
+    version: bmj_2007
+    source: Abstract
+    quote: "Because of road closure, an estimated 46 motor vehicle fatalities were prevented, equivalent to a relative risk reduction of 35% (95% confidence interval 17% to 49%)."
+  claim:
+    value: road closures for marathons prevent more crash deaths than the race causes cardiac deaths
+    status: confirmed
+    version: bmj_2007
+    source: Abstract
+    quote: "Organised marathons are not associated with an increase in sudden deaths from a societal perspective, contrary to anecdotal impressions fostered by news media."

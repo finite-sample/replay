@@ -1,0 +1,79 @@
+key: cannabis_420_staples_2018
+event: April 20 cannabis celebration ("4/20")
+citation: >-
+  Staples JA, Redelmeier DA. The April 20 Cannabis Celebration and Fatal Traffic Crashes in
+  the United States. JAMA Internal Medicine 2018;178(4):569-572.
+doi: 10.1001/jamainternmed.2017.8298
+versions:
+  - id: jama_im_2018
+    file: staples_redelmeier_2018_jama_im.html
+    citation: JAMA Internal Medicine, research letter; PMC5876802 author copy
+critiques:
+  - "Harper and Palayew 2019 (Injury Prevention 10.1136/injuryprev-2018-043068): wider control windows and every day of the year"
+  - "Aydelotte, Mardock and Teixeira 2018 (JAMA Internal Medicine 10.1001/jamainternmed.2018.5856), letter"
+  - "Replies by the authors: JAMA IM 2019 (10.1001/jamainternmed.2018.8094); Injury Prevention 2019 (10.1136/injuryprev-2019-043262)"
+
+design:
+  outcome:
+    value: drivers involved in fatal crashes
+    status: confirmed
+    version: jama_im_2018
+    source: Methods
+    quote: "The primary analysis compared the number of drivers involved in fatal traffic crashes between 4:20 pm and 11:59 pm on April 20 each year"
+  population:
+    value: drivers, United States
+    status: confirmed
+    version: jama_im_2018
+    source: Methods
+    quote: "FARS includes data on all crashes involving a motor vehicle traveling on public roadways in which at least 1 participant died within 30 days of the event."
+  years:
+    value: 1992-2016
+    status: confirmed
+    version: jama_im_2018
+    source: Methods
+    quote: "thereby reflecting 25 consecutive years (January 1992 to December 2016)"
+  n_events:
+    value: 25
+    status: confirmed
+    version: jama_im_2018
+    source: Methods
+    quote: "thereby reflecting 25 consecutive years (January 1992 to December 2016)"
+  event_window:
+    value: April 20, 4:20 pm to 11:59 pm local time, each year
+    status: confirmed
+    version: jama_im_2018
+    source: Methods
+    quote: "between 4:20 pm and 11:59 pm on April 20 each year"
+    note: The 4:20 pm start is the hypothesis's own clock time; earlier hours are reported as a placebo.
+  control_windows:
+    value: same hours on April 13 and April 27
+    status: confirmed
+    version: jama_im_2018
+    source: Methods
+    quote: "during the same time intervals on control days 1 week earlier and 1 week later (ie, April 13 and April 27)"
+  estimator:
+    value: ratio of event-window count to mean control-window count
+    status: confirmed
+    version: jama_im_2018
+    source: Results
+    quote: "corresponding to 7.1 and 6.4 drivers in fatal crashes per hour, respectively"
+  inference:
+    value: exact binomial test against an expected 1:2 split, which treats drivers as independent
+    status: confirmed
+    version: jama_im_2018
+    source: Methods
+    quote: "We tested for differences between case and control dates using exact binomial tests"
+
+result:
+  estimate:
+    value: "relative risk 1.12 (95% CI 1.05-1.19); 1369 vs 2453 drivers"
+    status: confirmed
+    version: jama_im_2018
+    source: Results
+    quote: "The risk of a fatal crash was significantly higher on April 20 (relative risk, 1.12; 95% CI, 1.05-1.19; P = .001)."
+  claim:
+    value: cannabis use at 4/20 celebrations raised fatal crash risk; relevant to marijuana liberalization
+    status: confirmed
+    version: jama_im_2018
+    source: Discussion
+    quote: "Policy makers may wish to consider these risks when liberalizing marijuana laws, paying particular attention to regulatory and enforcement strategies to curtail drugged driving."

@@ -1,0 +1,84 @@
+key: album_release_patel_2026
+event: release days of the ten most-streamed albums
+citation: >-
+  Patel VR, Worsham CM, Liu M, Jena AB. Smartphones, Online Music Streaming, and Traffic
+  Fatalities. NBER Working Paper 34866 (2026); JAMA Network Open 2026.
+doi: 10.1001/jamanetworkopen.2026.29282
+versions:
+  - id: nber_w34866
+    file: patel_2026_nber_w34866.pdf
+    citation: NBER Working Paper 34866; the copy replay analyzed (w34866.pdf at the repo root)
+critiques:
+  - "replay (this repository): the effect belongs to the ten albums, not to releases that size"
+  - "Commentary: Redelmeier and Zipursky 2026, Driving Under the Influence of Pop Music (JAMA Network Open 10.1001/jamanetworkopen.2026.29214)"
+  - "Related, not FARS: Gonzalez 2026, album releases and fatalities in Chile (Traffic Injury Prevention 10.1080/15389588.2026.2670553)"
+post_publication_note: >-
+  replay has already analyzed this study's later years and other albums, so it cannot be
+  part of a confirmatory test on unseen data.
+
+design:
+  outcome:
+    value: national daily traffic deaths
+    status: confirmed
+    version: nber_w34866
+    source: Exposure, Outcome, and Variables
+    quote: "The primary outcome was the number of nationwide traffic fatalities on album release days and on each of the 10 days before and after each album release day."
+  population:
+    value: all road users, United States
+    status: confirmed
+    version: nber_w34866
+    source: Data Sources
+    quote: "We used the Fatality Analysis Reporting System23 (FARS) to obtain population-based data on all fatal crashes occurring on public roads in the U.S."
+  years:
+    value: 2017-2022
+    status: confirmed
+    version: nber_w34866
+    source: Exposure, Outcome, and Variables
+    quote: "we identified the 10 albums with the highest number of streams within a single day between 2017 and 2022"
+  n_events:
+    value: 10
+    status: confirmed
+    version: nber_w34866
+    source: Exposure, Outcome, and Variables
+    quote: "we identified the 10 albums with the highest number of streams within a single day between 2017 and 2022"
+  event_window:
+    value: release day
+    status: confirmed
+    version: nber_w34866
+    source: Statistical Analyses
+    quote: "We examined the number of traffic fatalities during the dates of album releases compared with the 10 days before and after the releases"
+  control_windows:
+    value: the 10 days before and the 10 days after each release
+    status: confirmed
+    version: nber_w34866
+    source: Statistical Analyses
+    quote: "The 10-day window 6 was selected because it includes the same weekday one week before and after the release, as well as the weekends immediately before and after"
+    note: The "6" is a superscript citation in the text layer. Days after the release are used as controls.
+  estimator:
+    value: OLS at the album-day level with holiday, day-of-week, week-of-year and year fixed effects
+    status: confirmed
+    version: nber_w34866
+    source: Statistical Analyses
+    quote: "We used multivariable linear regression at the album-day level to estimate national daily counts of traffic fatalities"
+  inference:
+    value: null
+    status: not_reported
+    note: >-
+      The paper reports 95% CIs for the regression without saying how the standard errors
+      were computed. replay reproduces the estimate with errors clustered by album, which is
+      our choice, not the paper's statement. The secondary Friday comparison uses exact
+      binomial methods.
+
+result:
+  estimate:
+    value: "18.2 additional deaths per release day (95% CI 4.8-31.7), 15.1%"
+    status: confirmed
+    version: nber_w34866
+    source: Results
+    quote: "18.2 fatalities (95% CI 4.8-31.7, p = 0.01) or a relative increase of 15.1% on album release days"
+  claim:
+    value: smartphone streaming distracts drivers
+    status: confirmed
+    version: nber_w34866
+    source: Introduction
+    quote: "hypothesizing that the release of popular new music would be temporally associated with an increase in fatalities from motor vehicle collisions because of the smartphone-enabled distraction it may cause"

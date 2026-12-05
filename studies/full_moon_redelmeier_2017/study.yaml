@@ -1,0 +1,80 @@
+key: full_moon_redelmeier_2017
+event: full moon nights
+citation: >-
+  Redelmeier DA, Shafir E. The full moon and motorcycle related mortality: population based
+  double control study. BMJ 2017;359:j5367.
+doi: 10.1136/bmj.j5367
+versions:
+  - id: bmj_2017
+    file: redelmeier_shafir_2017_bmj.xml
+    citation: BMJ Christmas issue 2017; PMC5721903 open-access XML
+critiques:
+  - "Smith 2022, Full Moons and Forking Paths (Significance 10.1111/1740-9713.01672)"
+  - "Later version by the authors: The Lunacy of Motorcycle Mortality (CHANCE 2018, 10.1080/09332480.2018.1549814)"
+
+design:
+  outcome:
+    value: motorcyclists in fatal crashes, counted per night
+    status: confirmed
+    version: bmj_2017
+    source: Abstract
+    quote: "13 029 motorcyclists were in fatal crashes during 1482 relevant nights."
+    note: >-
+      The abstract calls the outcome "motorcycle fatalities" and then reports the per-night
+      counts as "fatal crashes"; the unit has to be settled before re-running.
+  population:
+    value: motorcyclists, United States
+    status: confirmed
+    version: bmj_2017
+    source: Abstract
+    quote: "Participants 13 029 motorcycle fatalities throughout the United States, 1975 to 2014 (40 years)."
+  years:
+    value: 1975-2014
+    status: confirmed
+    version: bmj_2017
+    source: Abstract
+    quote: "1975 to 2014 (40 years)"
+  n_events:
+    value: 494
+    status: confirmed
+    version: bmj_2017
+    source: Abstract
+    quote: "4494 fatal crashes occurred on the 494 nights with a full moon (9.10/night)"
+  event_window:
+    value: full-moon night, 4 pm to 8 am
+    status: confirmed
+    version: bmj_2017
+    source: Methods, definitions
+    quote: "We defined nighttime as the interval between 4 pm and 8 am (16 hours) to include all hours when the full moon might be visible over the continental US"
+  control_windows:
+    value: same hours one week before and one week after
+    status: confirmed
+    version: bmj_2017
+    source: Methods, control nights
+    quote: "We defined controls as the exact night one week before and one week after the full moon"
+  estimator:
+    value: ratio of mean event-night to mean control-night count; conditional odds ratio as a secondary
+    status: confirmed
+    version: bmj_2017
+    source: Statistical analysis
+    quote: "For the primary analysis we used a binomial test to evaluate the average number of fatal motorcycle crashes on full moon nights compared with control nights."
+  inference:
+    value: binomial test with exact confidence intervals, which treats each crash as independent
+    status: confirmed
+    version: bmj_2017
+    source: Statistical analysis
+    quote: "All P values were two tailed, with relative risk estimates calculated using exact 95% confidence intervals."
+
+result:
+  estimate:
+    value: "relative risk 1.05 (95% CI 1.02-1.09); 9.10 vs 8.64 per night; conditional OR 1.26 (1.17-1.37)"
+    status: confirmed
+    version: bmj_2017
+    source: Abstract
+    quote: "Comparisons yielded a relative risk of 1.05 associated with the full moon (95% confidence interval 1.02 to 1.09, P=0.005), a conditional odds ratio of 1.26 (95% confidence interval 1.17 to 1.37"
+  claim:
+    value: the full moon distracts riders
+    status: confirmed
+    version: bmj_2017
+    source: Abstract
+    quote: "An awareness of the risk might encourage motorcyclists to ride with extra care during a full moon and, more generally, to appreciate the power of seemingly minor distractions at all times."
