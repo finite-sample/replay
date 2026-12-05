@@ -1,0 +1,79 @@
+key: solar_eclipse_redelmeier_2024
+event: 2017 total solar eclipse
+citation: >-
+  Redelmeier DA, Staples JA. Fatal Traffic Risks With a Total Solar Eclipse in the US.
+  JAMA Internal Medicine 2024;184(5):574-576.
+doi: 10.1001/jamainternmed.2023.5234
+versions:
+  - id: jama_im_2024
+    file: redelmeier_staples_2024_jama_im.html
+    citation: JAMA Internal Medicine, research letter; PMC10964155 author copy
+critiques:
+  - "Watanabe 2026 (Zenodo 10.5281/zenodo.23691181): the published design applied unchanged to the 8 April 2024 eclipse"
+
+design:
+  outcome:
+    value: individuals involved in fatal crashes (not deaths)
+    status: confirmed
+    version: jama_im_2024
+    source: Results
+    quote: "A total of 741 individuals were involved in fatal crashes over the 3-day eclipse exposure interval (10.3 per hour)"
+    note: The count includes survivors of fatal crashes, so it is larger than the death count.
+  population:
+    value: all road users, United States
+    status: confirmed
+    version: jama_im_2024
+    source: Methods
+    quote: "a registry of all fatal traffic crashes on public roads in the US"
+  years:
+    value: "2017"
+    status: confirmed
+    version: jama_im_2024
+    source: Methods
+    quote: "the day of the eclipse (August 21, 2017)"
+  n_events:
+    value: 1
+    status: confirmed
+    version: jama_im_2024
+    source: Methods
+    quote: "We focused on the 3-day exposure interval centered on the day of the eclipse (August 21, 2017)"
+  event_window:
+    value: 2017-08-20 to 2017-08-22, all hours
+    status: confirmed
+    version: jama_im_2024
+    source: Methods
+    quote: "We focused on the 3-day exposure interval centered on the day of the eclipse (August 21, 2017), reasoning that a substantial amount of eclipse-related travel occurred on adjacent days."
+  control_windows:
+    value: 2017-08-13 to 15 and 2017-08-27 to 29
+    status: confirmed
+    version: jama_im_2024
+    source: Methods
+    quote: "we selected 3-day control intervals a week before and a week after the eclipse (August 13, 14, and 15, and August 27, 28, and 29), matching by day of week."
+  estimator:
+    value: negative binomial regression of counts, adjusted for day of week
+    status: confirmed
+    version: jama_im_2024
+    source: Methods
+    quote: "The primary analysis used negative binomial regression with adjustment for day of the week to compare the number of individuals in fatal crashes during the 3-day eclipse exposure interval with the number during the matched control intervals."
+  inference:
+    value: model-based P value and 95% CI from the negative binomial regression on 9 days
+    status: confirmed
+    version: jama_im_2024
+    source: Results
+    quote: "relative risk, 1.31; 95% CI, 1.15-1.49"
+    note: Nine daily counts identify the dispersion parameter and the day-of-week terms at once.
+
+result:
+  estimate:
+    value: "relative risk 1.31 (95% CI 1.15-1.49); 741 vs 1137 individuals, 10.3 vs 7.9 per hour"
+    status: confirmed
+    version: jama_im_2024
+    source: Results
+    quote: "1137 individuals were involved in fatal crashes over the 6 control days (7.9 per hour), corresponding to a significant increase in traffic risks around the time of the eclipse (relative risk, 1.31; 95% CI, 1.15-1.49"
+    note: The figure of 46 extra deaths in press coverage does not appear in the letter text.
+  claim:
+    value: travel to the eclipse, not darkness, raised crash risk
+    status: confirmed
+    version: jama_im_2024
+    source: Discussion
+    quote: "The increased traffic risks are difficult to attribute solely to transient changes in ambient light. Instead, the findings likely derive from increases in traffic."

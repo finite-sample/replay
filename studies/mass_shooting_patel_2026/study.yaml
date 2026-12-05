@@ -1,0 +1,44 @@
+key: mass_shooting_patel_2026
+event: day after the deadliest mass shootings
+citation: >-
+  Patel VR, Worsham CM, Liu M, Jena AB. The Broader Impact of Mass Shootings on Traffic Fatalities. JAMA Psychiatry 2026.
+doi: 10.1001/jamapsychiatry.2026.1912
+versions:
+  - id: jama_psychiatry_2026
+    file: patel_2026_jama_psychiatry.pdf
+    citation: JAMA Psychiatry; PMC13373738
+critiques: []
+
+design:
+  outcome:
+    value: null
+    status: unchecked
+  population:
+    value: null
+    status: unchecked
+  years:
+    value: null
+    status: unchecked
+  n_events:
+    value: null
+    status: unchecked
+  event_window:
+    value: null
+    status: unchecked
+  control_windows:
+    value: null
+    status: unchecked
+  estimator:
+    value: null
+    status: unchecked
+  inference:
+    value: null
+    status: unchecked
+
+result:
+  estimate:
+    value: null
+    status: unchecked
+  claim:
+    value: null
+    status: unchecked

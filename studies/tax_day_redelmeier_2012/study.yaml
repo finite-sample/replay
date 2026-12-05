@@ -1,0 +1,44 @@
+key: tax_day_redelmeier_2012
+event: US income tax deadline day
+citation: >-
+  Redelmeier DA, Yarnell CJ. Road Crash Fatalities on US Income Tax Days. JAMA 2012;307(14):1486-1488.
+doi: 10.1001/jama.2012.450
+versions:
+  - id: jama_2012
+    file: redelmeier_yarnell_2012_jama.pdf
+    citation: JAMA research letter
+critiques: []
+
+design:
+  outcome:
+    value: null
+    status: unchecked
+  population:
+    value: null
+    status: unchecked
+  years:
+    value: null
+    status: unchecked
+  n_events:
+    value: null
+    status: unchecked
+  event_window:
+    value: null
+    status: unchecked
+  control_windows:
+    value: null
+    status: unchecked
+  estimator:
+    value: null
+    status: unchecked
+  inference:
+    value: null
+    status: unchecked
+
+result:
+  estimate:
+    value: null
+    status: unchecked
+  claim:
+    value: null
+    status: unchecked

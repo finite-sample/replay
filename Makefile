@@ -1,4 +1,4 @@
-.PHONY: all extract streaming run run-forecast ms check-prose lint clean
+.PHONY: all extract streaming run run-forecast ms check-prose check-studies lint clean
 
 all: extract run
 
@@ -62,15 +62,19 @@ ms:
 check-prose:
 	python3 -m src.check_prose
 
+# Study frame: structure of studies/ and every quote against lit/papers/
+check-studies:
+	python lit/check_studies.py
+
 # Linting
 lint:
-	black --check src
-	isort --check-only src
-	flake8 src
+	black --check src lit tests
+	isort --check-only src lit tests
+	flake8 src lit tests
 
 format:
-	black src
-	isort src
+	black src lit tests
+	isort src lit tests
 
 # Clean extracted CSVs (keeps raw zips)
 clean:

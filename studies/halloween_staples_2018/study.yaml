@@ -1,0 +1,76 @@
+key: halloween_staples_2018
+event: Halloween evening
+citation: >-
+  Staples JA, Yip C, Redelmeier DA. Pedestrian Fatalities Associated With Halloween in the
+  United States. JAMA Pediatrics 2019;173(1):101-103.
+doi: 10.1001/jamapediatrics.2018.4052
+versions:
+  - id: jama_pediatrics_2018
+    file: staples_yip_redelmeier_2018_jama_pediatrics.html
+    citation: JAMA Pediatrics, research letter, online 30 Oct 2018; PMC6583441 author copy
+critiques:
+  - "Yiannakoulias 2019, Bubble-Wrapping Halloween (JAMA Pediatrics 10.1001/jamapediatrics.2019.0076), with the authors' reply"
+
+design:
+  outcome:
+    value: pedestrian deaths
+    status: confirmed
+    version: jama_pediatrics_2018
+    source: Methods
+    quote: "The primary analysis compared the number of pedestrian fatalities that occurred between 5 pm and 11:59 pm on October 31 each year"
+  population:
+    value: pedestrians, United States
+    status: confirmed
+    version: jama_pediatrics_2018
+    source: Results
+    quote: "The entire study interval included 1 580 608 fatal traffic crashes involving 2 333 302 drivers and 268 468 pedestrians."
+  years:
+    value: 1975-2016
+    status: confirmed
+    version: jama_pediatrics_2018
+    source: Methods
+    quote: "The 42-year study interval extended from the first year that data were collected to the most recent year for which data were available (1975 to 2016)."
+  n_events:
+    value: 42
+    status: confirmed
+    version: jama_pediatrics_2018
+    source: Results
+    quote: "A total of 608 pedestrian fatalities occurred on the 42 Halloween evenings"
+  event_window:
+    value: October 31, 5 pm to 11:59 pm, each year
+    status: confirmed
+    version: jama_pediatrics_2018
+    source: Methods
+    quote: "between 5 pm and 11:59 pm on October 31 each year"
+  control_windows:
+    value: same hours on October 24 and November 7
+    status: confirmed
+    version: jama_pediatrics_2018
+    source: Methods
+    quote: "with the number that occurred during the same hours on control evenings 1 week earlier (October 24) and 1 week later (November 7)"
+  estimator:
+    value: odds ratio of event to control counts against an expected 1:2 split
+    status: confirmed
+    version: jama_pediatrics_2018
+    source: Methods
+    quote: "exact binomial tests were used to examine the significance of deviations from the expected ratio of 1:2"
+  inference:
+    value: exact binomial test, which treats deaths as independent
+    status: confirmed
+    version: jama_pediatrics_2018
+    source: Methods
+    quote: "exact binomial tests were used to examine the significance of deviations from the expected ratio of 1:2"
+
+result:
+  estimate:
+    value: "odds ratio 1.43 (95% CI 1.29-1.59); 608 vs 851 deaths; ages 4-8: OR 10.00 (5.23-19.11)"
+    status: confirmed
+    version: jama_pediatrics_2018
+    source: Results
+    quote: "The relative risk of a pedestrian fatality was 43% higher on Halloween compared with control evenings (odds ratio, 1.43 [95% CI, 1.29-1.59]"
+  claim:
+    value: Halloween raises child pedestrian risk; argues for year-round residential traffic safety
+    status: confirmed
+    version: jama_pediatrics_2018
+    source: Discussion
+    quote: "Event-specific interventions that may prevent Halloween child pedestrian fatalities include traffic calming and automated speed enforcement in residential neighborhoods."

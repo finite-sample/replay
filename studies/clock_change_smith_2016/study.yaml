@@ -1,0 +1,47 @@
+key: clock_change_smith_2016
+event: "spring and fall clock changes (boundary: regression discontinuity in date)"
+citation: >-
+  Smith AC. Spring Forward at Your Own Risk: Daylight Saving Time and Fatal Vehicle Crashes. American Economic Journal: Applied Economics 2016;8(2):65-91.
+doi: 10.1257/app.20140100
+versions:
+  - id: aej_2016
+    file: smith_2016_aej_applied.pdf
+    citation: "AEJ: Applied"
+  - id: aej_2016_appendix
+    file: smith_2016_aej_applied_appendix.pdf
+    citation: online appendix
+critiques: []
+
+design:
+  outcome:
+    value: null
+    status: unchecked
+  population:
+    value: null
+    status: unchecked
+  years:
+    value: null
+    status: unchecked
+  n_events:
+    value: null
+    status: unchecked
+  event_window:
+    value: null
+    status: unchecked
+  control_windows:
+    value: null
+    status: unchecked
+  estimator:
+    value: null
+    status: unchecked
+  inference:
+    value: null
+    status: unchecked
+
+result:
+  estimate:
+    value: null
+    status: unchecked
+  claim:
+    value: null
+    status: unchecked
