@@ -5,8 +5,14 @@ days (an election, a broadcast, a full moon, a release) with nearby control days
 This folder builds that family by a written rule, so the set of studies is not chosen for
 being fragile, and codes each study's design as published, so it can be re-run.
 
-Nothing here touches FARS. In particular, no data from after a study's last analyzed
-year has been opened: those years are the confirmatory test (`search_protocol.md`).
+Screening uses publications only. The album study's later years have already been
+analyzed and cannot enter the confirmatory test (`search_protocol.md`).
+
+The searches returned 919 distinct records. Backward citation tracing added Smith
+(2016), bringing the total screened to 920. Fourteen included reports cover ten
+studies. Two additional studies meet the boundary rule. Eleven records await review.
+The frame remains provisional while full texts and second screening are pending.
+The original unchecked templates for Wood and Saenz remain in `screened_out/`.
 
 ## Files
 
@@ -57,7 +63,7 @@ result:                # estimate, claim
 A field is coded only from the paper: `value` restates what `quote` says, and the quote is
 copied verbatim. A field the paper does not report is `status: not_reported` with
 `value: null` and a `note`. A field nobody has coded yet is `status: unchecked` with
-`value: null`; eight studies are in that state because their papers are not yet in
+`value: null`; six studies are in that state because their papers are not yet in
 `papers/`.
 
 Event dates (`events.csv`, one row per occurrence the paper used) come next, once every

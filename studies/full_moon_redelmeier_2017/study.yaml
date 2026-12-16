@@ -73,7 +73,7 @@ result:
     source: Abstract
     quote: "Comparisons yielded a relative risk of 1.05 associated with the full moon (95% confidence interval 1.02 to 1.09, P=0.005), a conditional odds ratio of 1.26 (95% confidence interval 1.17 to 1.37"
   claim:
-    value: the full moon distracts riders
+    value: The authors suggest taking extra care during a full moon and highlight distraction as a possible risk.
     status: confirmed
     version: bmj_2017
     source: Abstract

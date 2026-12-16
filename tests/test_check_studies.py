@@ -1,5 +1,7 @@
 """The study frame: structure of the coded studies, and the quote check itself."""
 
+import csv
+
 import pytest
 import yaml
 
@@ -70,3 +72,22 @@ def test_every_screened_study_has_a_valid_folder():
     for key in sorted(keys):
         study = yaml.safe_load((cs.STUDIES / key / "study.yaml").read_text())
         assert cs.check_structure(cs.STUDIES / key, study, keys) == [], key
+
+
+def test_all_search_records_have_one_decision():
+    with (cs.LIT / "records.csv").open(encoding="utf-8") as source:
+        records = list(csv.DictReader(source))
+    with (cs.LIT / "screening.csv").open(encoding="utf-8") as source:
+        screened = list(csv.DictReader(source))
+
+    def identity(row):
+        return row["doi"] or row["openalex_id"] or row["pmid"].removesuffix(".0")
+
+    keys = [identity(row) for row in screened]
+    assert all(keys) and len(set(keys)) == len(keys)
+    assert all(row["decision"] for row in screened)
+    assert {identity(row) for row in records} == {
+        identity(row) for row in screened if not row["found_by"].startswith("backward:")
+    }
+    kept = [row for row in screened if row["decision"] in {"included", "boundary"}]
+    assert all(row["study_key"] for row in kept)

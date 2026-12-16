@@ -110,3 +110,9 @@ the analysis plan is written before anyone looks at them. The album study is the
   exclusions whose titles contain an event word (holiday, day, game, moon, eclipse,
   election, release, broadcast, shooting, clock and similar), which is where a missed
   study would be.
+
+- 2026-12-15, screening audit. The original 870 exclusions comprised 861 at title,
+  eight at abstract and one at full text. [Wood et al., pp. 613–615](https://marketing-business.media.uconn.edu/wp-content/uploads/sites/724/2014/08/the-bad-thing-about-good-games.pdf#page=3)
+  compare game days by closeness, which fails criterion 3. Saenz (2025) remains
+  pending until the full text confirms the data source and exposure window.
+  The eligibility criteria are unchanged.

@@ -70,7 +70,7 @@ result:
     source: Abstract
     quote: "Because of road closure, an estimated 46 motor vehicle fatalities were prevented, equivalent to a relative risk reduction of 35% (95% confidence interval 17% to 49%)."
   claim:
-    value: road closures for marathons prevent more crash deaths than the race causes cardiac deaths
+    value: The authors report no increase in sudden deaths overall during organized marathons.
     status: confirmed
     version: bmj_2007
     source: Abstract

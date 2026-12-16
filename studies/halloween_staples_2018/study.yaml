@@ -69,7 +69,7 @@ result:
     source: Results
     quote: "The relative risk of a pedestrian fatality was 43% higher on Halloween compared with control evenings (odds ratio, 1.43 [95% CI, 1.29-1.59]"
   claim:
-    value: Halloween raises child pedestrian risk; argues for year-round residential traffic safety
+    value: The authors propose residential traffic calming and speed enforcement to prevent child pedestrian deaths on Halloween.
     status: confirmed
     version: jama_pediatrics_2018
     source: Discussion

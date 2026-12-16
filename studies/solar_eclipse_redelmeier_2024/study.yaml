@@ -72,7 +72,7 @@ result:
     quote: "1137 individuals were involved in fatal crashes over the 6 control days (7.9 per hour), corresponding to a significant increase in traffic risks around the time of the eclipse (relative risk, 1.31; 95% CI, 1.15-1.49"
     note: The figure of 46 extra deaths in press coverage does not appear in the letter text.
   claim:
-    value: travel to the eclipse, not darkness, raised crash risk
+    value: The authors favor increased traffic as an explanation and question whether light changes alone explain the increase.
     status: confirmed
     version: jama_im_2024
     source: Discussion
