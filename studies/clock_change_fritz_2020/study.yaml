@@ -1,0 +1,47 @@
+key: clock_change_fritz_2020
+event: "week after the spring clock change (boundary: 6-day window)"
+citation: >-
+  Fritz J, VoPham T, Wright KP, Vetter C. A Chronobiological Evaluation of the Acute Effects of Daylight Saving Time on Traffic Accident Risk. Current Biology 2020;30(4):729-735.
+doi: 10.1016/j.cub.2019.12.045
+versions:
+  - id: cb_2020
+    file: fritz_2020_current_biology.pdf
+    citation: Current Biology
+critiques:
+  - "Martín-Olalla 2020 (Current Biology 10.1016/j.cub.2020.03.007), with the authors' reply (10.1016/j.cub.2020.03.009)"
+  - "Martín-Olalla and Mira 2023 (Chronobiology International 10.1080/07420528.2022.2157738)"
+  - "Lei et al. 2026 (Accident Analysis & Prevention 10.1016/j.aap.2026.108719)"
+
+design:
+  outcome:
+    value: null
+    status: unchecked
+  population:
+    value: null
+    status: unchecked
+  years:
+    value: null
+    status: unchecked
+  n_events:
+    value: null
+    status: unchecked
+  event_window:
+    value: null
+    status: unchecked
+  control_windows:
+    value: null
+    status: unchecked
+  estimator:
+    value: null
+    status: unchecked
+  inference:
+    value: null
+    status: unchecked
+
+result:
+  estimate:
+    value: null
+    status: unchecked
+  claim:
+    value: null
+    status: unchecked

@@ -1,0 +1,51 @@
+key: election_day_redelmeier_2008
+event: US presidential election days
+citation: >-
+  Redelmeier DA, Tibshirani RJ. Driving Fatalities on US Presidential Election Days. JAMA 2008;300(13):1518-1520.
+doi: 10.1001/jama.300.13.1518
+versions:
+  - id: jama_2008
+    file: redelmeier_tibshirani_2008_jama.pdf
+    citation: JAMA research letter
+  - id: chance_2010
+    file: redelmeier_tibshirani_2010_chance.pdf
+    citation: CHANCE 23, Election Issues, 20-24
+  - id: das_2011
+    file: redelmeier_2011_driving_assessment.pdf
+    citation: Driving Assessment Conference 2011; adds the 2008 election
+critiques:
+  - "Zhang and Aronow 2016 (BMC Research Notes 10.1186/s13104-016-2148-6): the original procedure rejects on 43% of ordinary Tuesdays"
+
+design:
+  outcome:
+    value: null
+    status: unchecked
+  population:
+    value: null
+    status: unchecked
+  years:
+    value: null
+    status: unchecked
+  n_events:
+    value: null
+    status: unchecked
+  event_window:
+    value: null
+    status: unchecked
+  control_windows:
+    value: null
+    status: unchecked
+  estimator:
+    value: null
+    status: unchecked
+  inference:
+    value: null
+    status: unchecked
+
+result:
+  estimate:
+    value: null
+    status: unchecked
+  claim:
+    value: null
+    status: unchecked

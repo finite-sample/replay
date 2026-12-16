@@ -1,0 +1,234 @@
+{
+ "run_date": "2026-12-04",
+ "request": {
+  "filter": "cites:W4393144061"
+ },
+ "records": [
+  {
+   "id": "https://openalex.org/W4402630541",
+   "doi": "https://doi.org/10.1016/j.trip.2024.101225",
+   "display_name": "Impact of 2024 solar eclipse on national traffic mobility using connected vehicle data and images",
+   "publication_year": 2024,
+   "primary_location": {
+    "id": "doi:10.1016/j.trip.2024.101225",
+    "doi": "https://doi.org/10.1016/j.trip.2024.101225",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1016/j.trip.2024.101225",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4210230100",
+     "display_name": "Transportation Research Interdisciplinary Perspectives",
+     "issn_l": "2590-1982",
+     "issn": [
+      "2590-1982"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "doaj",
+      "dongbi-d",
+      "jufo-1",
+      "ki-jl-1",
+      "norway-1",
+      "poland-20",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Transportation Research Interdisciplinary Perspectives",
+    "raw_type": "journal-article"
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5149149980",
+      "display_name": "Rahul Suryakant Sakhare",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0001-7843-5707",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-7843-5707"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I219193219",
+       "display_name": "Purdue University West Lafayette",
+       "ror": "https://ror.org/02dqehb95",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I219193219"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": true,
+     "contributor_roles": [],
+     "raw_author_name": "Rahul Suryakant Sakhare",
+     "raw_affiliation_strings": [
+      "Lyles School of Civil Engineering, Purdue University, West Lafayette, IN 47906, United States"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0001-7843-5707",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Lyles School of Civil Engineering, Purdue University, West Lafayette, IN 47906, United States",
+       "institution_ids": [
+        "https://openalex.org/I219193219"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5042682368",
+      "display_name": "Jairaj C. Desai",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-2885-203X",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-2885-203X"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I219193219",
+       "display_name": "Purdue University West Lafayette",
+       "ror": "https://ror.org/02dqehb95",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I219193219"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Jairaj C. Desai",
+     "raw_affiliation_strings": [
+      "Lyles School of Civil Engineering, Purdue University, West Lafayette, IN 47906, United States"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0003-2885-203X",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Lyles School of Civil Engineering, Purdue University, West Lafayette, IN 47906, United States",
+       "institution_ids": [
+        "https://openalex.org/I219193219"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5021686161",
+      "display_name": "Jijo Kulathintekizhakethil Mathew",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-0670-6234",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-0670-6234"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I219193219",
+       "display_name": "Purdue University West Lafayette",
+       "ror": "https://ror.org/02dqehb95",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I219193219"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Jijo K. Mathew",
+     "raw_affiliation_strings": [
+      "Lyles School of Civil Engineering, Purdue University, West Lafayette, IN 47906, United States"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0003-0670-6234",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Lyles School of Civil Engineering, Purdue University, West Lafayette, IN 47906, United States",
+       "institution_ids": [
+        "https://openalex.org/I219193219"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5042408460",
+      "display_name": "Darcy Michael Bullock",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-7365-1918",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-7365-1918"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I219193219",
+       "display_name": "Purdue University West Lafayette",
+       "ror": "https://ror.org/02dqehb95",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I219193219"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Darcy M. Bullock",
+     "raw_affiliation_strings": [
+      "Lyles School of Civil Engineering, Purdue University, West Lafayette, IN 47906, United States"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0002-7365-1918",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Lyles School of Civil Engineering, Purdue University, West Lafayette, IN 47906, United States",
+       "institution_ids": [
+        "https://openalex.org/I219193219"
+       ]
+      }
+     ]
+    }
+   ],
+   "type": "article"
+  }
+ ]
+}

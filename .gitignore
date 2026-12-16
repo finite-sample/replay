@@ -51,3 +51,6 @@ ms/*.synctex.gz
 
 # Spotify Charts pull (160 MB raw, rest derived from it)
 data/spotify/*.csv
+
+# Papers behind the literature frame (third-party copyright)
+lit/papers/

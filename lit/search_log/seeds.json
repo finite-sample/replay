@@ -1,0 +1,2465 @@
+{
+ "run_date": "2026-12-04",
+ "request": {
+  "election_day_redelmeier_2008": {
+   "doi": "10.1001/jama.300.13.1518"
+  },
+  "tax_day_redelmeier_2012": {
+   "doi": "10.1001/jama.2012.450"
+  },
+  "super_bowl_redelmeier_2003": {
+   "doi": "10.1056/nejm200301233480423"
+  },
+  "cannabis_420_staples_2018": {
+   "doi": "10.1001/jamainternmed.2017.8298"
+  },
+  "halloween_staples_2018": {
+   "doi": "10.1001/jamapediatrics.2018.4052"
+  },
+  "full_moon_redelmeier_2017": {
+   "doi": "10.1136/bmj.j5367"
+  },
+  "solar_eclipse_redelmeier_2024": {
+   "doi": "10.1001/jamainternmed.2023.5234"
+  },
+  "album_release_patel_2026": {
+   "doi": "10.1001/jamanetworkopen.2026.29282"
+  },
+  "mass_shooting_patel_2026": {
+   "doi": "10.1001/jamapsychiatry.2026.1912"
+  },
+  "clock_change_fritz_2020": {
+   "doi": "10.1016/j.cub.2019.12.045"
+  },
+  "zhang_aronow_2016": {
+   "doi": "10.1186/s13104-016-2148-6"
+  },
+  "harper_palayew_2019": {
+   "doi": "10.1136/injuryprev-2018-043068"
+  }
+ },
+ "records": [
+  {
+   "key": "election_day_redelmeier_2008",
+   "work": {
+    "id": "https://openalex.org/W2034642056",
+    "doi": "https://doi.org/10.1001/jama.300.13.1518",
+    "display_name": "Driving Fatalities on US Presidential Election Days",
+    "publication_year": 2008,
+    "primary_location": {
+     "id": "doi:10.1001/jama.300.13.1518",
+     "doi": "https://doi.org/10.1001/jama.300.13.1518",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1001/jama.300.13.1518",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S172573765",
+      "display_name": "JAMA",
+      "issn_l": "0002-9955",
+      "issn": [
+       "0002-9955",
+       "0098-7484",
+       "1538-3598",
+       "2376-8118"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-scientific",
+       "cwts-core",
+       "dongbi-a",
+       "doyens",
+       "jufo-3",
+       "ki-jl-3",
+       "medline",
+       "norway-2",
+       "poland-200",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310320259",
+      "host_organization_name": "American Medical Association",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320259"
+      ],
+      "host_organization_lineage_names": [
+       "American Medical Association"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "JAMA",
+     "raw_type": "journal-article"
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5053499906",
+       "display_name": "Donald A. Redelmeier",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-4147-3544",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4147-3544"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I1330342723",
+        "display_name": "Mayo Clinic",
+        "ror": "https://ror.org/02qp3tb03",
+        "country_code": "US",
+        "type": "healthcare",
+        "lineage": [
+         "https://openalex.org/I1330342723"
+        ]
+       },
+       {
+        "id": "https://openalex.org/I136199984",
+        "display_name": "Harvard University",
+        "ror": "https://ror.org/03vek6s52",
+        "country_code": "US",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I136199984"
+        ]
+       },
+       {
+        "id": "https://openalex.org/I185261750",
+        "display_name": "University of Toronto",
+        "ror": "https://ror.org/03dbr7087",
+        "country_code": "CA",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I185261750"
+        ]
+       },
+       {
+        "id": "https://openalex.org/I97018004",
+        "display_name": "Stanford University",
+        "ror": "https://ror.org/00f54p054",
+        "country_code": "US",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I97018004"
+        ]
+       }
+      ],
+      "countries": [
+       "CA",
+       "US"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Donald A. Redelmeier",
+      "raw_affiliation_strings": [
+       "Department of Health Research and Policy",
+       "Department of Medicine University of Toronto Toronto, Ontario, Canada",
+       "Division of General Internal Medicine Mayo Clinic Rochester, Minnesota",
+       "Safra Foundation Center for Ethics Harvard University Cambridge, Massachusetts",
+       "Stanford University Stanford, California"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Department of Health Research and Policy",
+        "institution_ids": []
+       },
+       {
+        "raw_affiliation_string": "Department of Medicine University of Toronto Toronto, Ontario, Canada",
+        "institution_ids": [
+         "https://openalex.org/I185261750"
+        ]
+       },
+       {
+        "raw_affiliation_string": "Division of General Internal Medicine Mayo Clinic Rochester, Minnesota",
+        "institution_ids": [
+         "https://openalex.org/I1330342723"
+        ]
+       },
+       {
+        "raw_affiliation_string": "Safra Foundation Center for Ethics Harvard University Cambridge, Massachusetts",
+        "institution_ids": [
+         "https://openalex.org/I136199984"
+        ]
+       },
+       {
+        "raw_affiliation_string": "Stanford University Stanford, California",
+        "institution_ids": [
+         "https://openalex.org/I97018004"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5032346008",
+       "display_name": "Robert Tibshirani",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Robert J Tibshirani",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     }
+    ],
+    "type": "article"
+   }
+  },
+  {
+   "key": "tax_day_redelmeier_2012",
+   "work": {
+    "id": "https://openalex.org/W2034023774",
+    "doi": "https://doi.org/10.1001/jama.2012.450",
+    "display_name": "Road Crash Fatalities on US Income Tax Days",
+    "publication_year": 2012,
+    "primary_location": {
+     "id": "doi:10.1001/jama.2012.450",
+     "doi": "https://doi.org/10.1001/jama.2012.450",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1001/jama.2012.450",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S172573765",
+      "display_name": "JAMA",
+      "issn_l": "0002-9955",
+      "issn": [
+       "0002-9955",
+       "0098-7484",
+       "1538-3598",
+       "2376-8118"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-scientific",
+       "cwts-core",
+       "dongbi-a",
+       "doyens",
+       "jufo-3",
+       "ki-jl-3",
+       "medline",
+       "norway-2",
+       "poland-200",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310320259",
+      "host_organization_name": "American Medical Association",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320259"
+      ],
+      "host_organization_lineage_names": [
+       "American Medical Association"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "JAMA",
+     "raw_type": "journal-article"
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5025118878",
+       "display_name": "Christopher J. Yarnell",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0001-5657-9398",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-5657-9398"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Christopher J. Yarnell",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     }
+    ],
+    "type": "article"
+   }
+  },
+  {
+   "key": "super_bowl_redelmeier_2003",
+   "work": {
+    "id": "https://openalex.org/W1998993836",
+    "doi": "https://doi.org/10.1056/nejm200301233480423",
+    "display_name": "Driving Fatalities on Super Bowl Sunday",
+    "publication_year": 2003,
+    "primary_location": {
+     "id": "doi:10.1056/nejm200301233480423",
+     "doi": "https://doi.org/10.1056/nejm200301233480423",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1056/nejm200301233480423",
+     "pdf_url": "https://www.nejm.org/doi/pdf/10.1056/NEJM200301233480423?articleTools=true",
+     "source": {
+      "id": "https://openalex.org/S62468778",
+      "display_name": "New England Journal of Medicine",
+      "issn_l": "0028-4793",
+      "issn": [
+       "0028-4793",
+       "0096-6762",
+       "1533-4406",
+       "2163-2928",
+       "2163-2952",
+       "2331-4710"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-class-a",
+       "anvur-scientific",
+       "cwts-core",
+       "dongbi-a",
+       "doyens",
+       "jufo-3",
+       "ki-jl-3",
+       "medline",
+       "norway-2",
+       "poland-200",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310320239",
+      "host_organization_name": "Massachusetts Medical Society",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320239"
+      ],
+      "host_organization_lineage_names": [
+       "Massachusetts Medical Society"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "New England Journal of Medicine",
+     "raw_type": "journal-article"
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5053499906",
+       "display_name": "Donald A. Redelmeier",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-4147-3544",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4147-3544"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Donald A. Redelmeier",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": null,
+       "display_name": "Craig L. Stewart",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Craig L. Stewart",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     }
+    ],
+    "type": "article"
+   }
+  },
+  {
+   "key": "cannabis_420_staples_2018",
+   "work": {
+    "id": "https://openalex.org/W2788785511",
+    "doi": "https://doi.org/10.1001/jamainternmed.2017.8298",
+    "display_name": "The April 20 Cannabis Celebration and Fatal Traffic Crashes in the United States",
+    "publication_year": 2018,
+    "primary_location": {
+     "id": "doi:10.1001/jamainternmed.2017.8298",
+     "doi": "https://doi.org/10.1001/jamainternmed.2017.8298",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1001/jamainternmed.2017.8298",
+     "pdf_url": "https://jamanetwork.com/journals/jamainternalmedicine/articlepdf/2672202/jamainternal_staples_2018_ld_170082.pdf",
+     "source": {
+      "id": "https://openalex.org/S65364685",
+      "display_name": "JAMA Internal Medicine",
+      "issn_l": "2168-6106",
+      "issn": [
+       "2168-6106",
+       "2168-6114"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-scientific",
+       "cwts-core",
+       "dongbi-a",
+       "doyens",
+       "jufo-3",
+       "ki-jl-3",
+       "medline",
+       "norway-2",
+       "poland-200",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310320259",
+      "host_organization_name": "American Medical Association",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320259"
+      ],
+      "host_organization_lineage_names": [
+       "American Medical Association"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "JAMA Internal Medicine",
+     "raw_type": "journal-article"
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5033146191",
+       "display_name": "John A. Staples",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-1397-1503",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1397-1503"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I141945490",
+        "display_name": "University of British Columbia",
+        "ror": "https://ror.org/03rmrcq20",
+        "country_code": "CA",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I141945490"
+        ]
+       },
+       {
+        "id": "https://openalex.org/I4210136948",
+        "display_name": "Centre for Advancing Health Outcomes",
+        "ror": "https://ror.org/04g6gva85",
+        "country_code": "CA",
+        "type": "facility",
+        "lineage": [
+         "https://openalex.org/I141945490",
+         "https://openalex.org/I4210133496",
+         "https://openalex.org/I4210136948"
+        ]
+       },
+       {
+        "id": "https://openalex.org/I4405287072",
+        "display_name": "Centre for Clinical Epidemiology & Evaluation",
+        "ror": "https://ror.org/041qehx75",
+        "country_code": "CA",
+        "type": "facility",
+        "lineage": [
+         "https://openalex.org/I141074466",
+         "https://openalex.org/I4210150180",
+         "https://openalex.org/I4405287072"
+        ]
+       }
+      ],
+      "countries": [
+       "CA"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "John A. Staples",
+      "raw_affiliation_strings": [
+       "Centre for Clinical Epidemiology & Evaluation, Vancouver, British Columbia, Canada",
+       "Centre for Health Evaluation & Outcome Sciences (CHÉOS), Vancouver, British Columbia, Canada",
+       "Department of Medicine, University of British Columbia, Vancouver, British Columbia, Canada"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Centre for Clinical Epidemiology & Evaluation, Vancouver, British Columbia, Canada",
+        "institution_ids": [
+         "https://openalex.org/I4405287072"
+        ]
+       },
+       {
+        "raw_affiliation_string": "Centre for Health Evaluation & Outcome Sciences (CHÉOS), Vancouver, British Columbia, Canada",
+        "institution_ids": [
+         "https://openalex.org/I4210136948"
+        ]
+       },
+       {
+        "raw_affiliation_string": "Department of Medicine, University of British Columbia, Vancouver, British Columbia, Canada",
+        "institution_ids": [
+         "https://openalex.org/I141945490"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5053499906",
+       "display_name": "Donald A. Redelmeier",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-4147-3544",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4147-3544"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I1323843004",
+        "display_name": "Sunnybrook Health Science Centre",
+        "ror": "https://ror.org/03wefcv03",
+        "country_code": "CA",
+        "type": "healthcare",
+        "lineage": [
+         "https://openalex.org/I1323843004"
+        ]
+       },
+       {
+        "id": "https://openalex.org/I185261750",
+        "display_name": "University of Toronto",
+        "ror": "https://ror.org/03dbr7087",
+        "country_code": "CA",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I185261750"
+        ]
+       },
+       {
+        "id": "https://openalex.org/I4210147079",
+        "display_name": "Institute for Clinical Evaluative Sciences",
+        "ror": "https://ror.org/05p6rhy72",
+        "country_code": "CA",
+        "type": "nonprofit",
+        "lineage": [
+         "https://openalex.org/I4210147079"
+        ]
+       }
+      ],
+      "countries": [
+       "CA"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Donald A. Redelmeier",
+      "raw_affiliation_strings": [
+       "Department of Medicine, University of Toronto, Toronto, Ontario, Canada",
+       "Division of General Internal Medicine, Sunnybrook Health Sciences Centre, Toronto, Ontario, Canada",
+       "Institute for Clinical Evaluative Sciences, Toronto, Ontario, Canada"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Department of Medicine, University of Toronto, Toronto, Ontario, Canada",
+        "institution_ids": [
+         "https://openalex.org/I185261750"
+        ]
+       },
+       {
+        "raw_affiliation_string": "Division of General Internal Medicine, Sunnybrook Health Sciences Centre, Toronto, Ontario, Canada",
+        "institution_ids": [
+         "https://openalex.org/I1323843004"
+        ]
+       },
+       {
+        "raw_affiliation_string": "Institute for Clinical Evaluative Sciences, Toronto, Ontario, Canada",
+        "institution_ids": [
+         "https://openalex.org/I4210147079"
+        ]
+       }
+      ]
+     }
+    ],
+    "type": "article"
+   }
+  },
+  {
+   "key": "halloween_staples_2018",
+   "work": {
+    "id": "https://openalex.org/W2898827891",
+    "doi": "https://doi.org/10.1001/jamapediatrics.2018.4052",
+    "display_name": "Pedestrian Fatalities Associated With Halloween in the United States",
+    "publication_year": 2018,
+    "primary_location": {
+     "id": "doi:10.1001/jamapediatrics.2018.4052",
+     "doi": "https://doi.org/10.1001/jamapediatrics.2018.4052",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1001/jamapediatrics.2018.4052",
+     "pdf_url": "https://jamanetwork.com/journals/jamapediatrics/articlepdf/2711459/jamapediatrics_staples_2018_ld_180035.pdf",
+     "source": {
+      "id": "https://openalex.org/S4210192535",
+      "display_name": "Archives of Pediatrics and Adolescent Medicine",
+      "issn_l": "1072-4710",
+      "issn": [
+       "1072-4710",
+       "1538-3628",
+       "2168-6203",
+       "2168-6211"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "dongbi-a",
+       "doyens",
+       "jufo-3",
+       "ki-jl-3",
+       "medline",
+       "norway-2",
+       "poland-200",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310320259",
+      "host_organization_name": "American Medical Association",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320259"
+      ],
+      "host_organization_lineage_names": [
+       "American Medical Association"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "JAMA Pediatrics",
+     "raw_type": "journal-article"
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5033146191",
+       "display_name": "John A. Staples",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-1397-1503",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1397-1503"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I141945490",
+        "display_name": "University of British Columbia",
+        "ror": "https://ror.org/03rmrcq20",
+        "country_code": "CA",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I141945490"
+        ]
+       },
+       {
+        "id": "https://openalex.org/I4210136948",
+        "display_name": "Centre for Advancing Health Outcomes",
+        "ror": "https://ror.org/04g6gva85",
+        "country_code": "CA",
+        "type": "facility",
+        "lineage": [
+         "https://openalex.org/I141945490",
+         "https://openalex.org/I4210133496",
+         "https://openalex.org/I4210136948"
+        ]
+       },
+       {
+        "id": "https://openalex.org/I4405287072",
+        "display_name": "Centre for Clinical Epidemiology & Evaluation",
+        "ror": "https://ror.org/041qehx75",
+        "country_code": "CA",
+        "type": "facility",
+        "lineage": [
+         "https://openalex.org/I141074466",
+         "https://openalex.org/I4210150180",
+         "https://openalex.org/I4405287072"
+        ]
+       }
+      ],
+      "countries": [
+       "CA"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "John A. Staples",
+      "raw_affiliation_strings": [
+       "Centre for Clinical Epidemiology & Evaluation, Vancouver, British Columbia, Canada",
+       "Centre for Health Evaluation & Outcome Sciences (CHÉOS), Vancouver, British Columbia, Canada",
+       "Department of Medicine, University of British Columbia, Vancouver, British Columbia, Canada"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Centre for Clinical Epidemiology & Evaluation, Vancouver, British Columbia, Canada",
+        "institution_ids": [
+         "https://openalex.org/I4405287072"
+        ]
+       },
+       {
+        "raw_affiliation_string": "Centre for Health Evaluation & Outcome Sciences (CHÉOS), Vancouver, British Columbia, Canada",
+        "institution_ids": [
+         "https://openalex.org/I4210136948"
+        ]
+       },
+       {
+        "raw_affiliation_string": "Department of Medicine, University of British Columbia, Vancouver, British Columbia, Canada",
+        "institution_ids": [
+         "https://openalex.org/I141945490"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5077888132",
+       "display_name": "Candace Yip",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I141945490",
+        "display_name": "University of British Columbia",
+        "ror": "https://ror.org/03rmrcq20",
+        "country_code": "CA",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I141945490"
+        ]
+       }
+      ],
+      "countries": [
+       "CA"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Candace Yip",
+      "raw_affiliation_strings": [
+       "Faculty of Science, University of British Columbia, Vancouver, British Columbia, Canada"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Faculty of Science, University of British Columbia, Vancouver, British Columbia, Canada",
+        "institution_ids": [
+         "https://openalex.org/I141945490"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5053499906",
+       "display_name": "Donald A. Redelmeier",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-4147-3544",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4147-3544"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I185261750",
+        "display_name": "University of Toronto",
+        "ror": "https://ror.org/03dbr7087",
+        "country_code": "CA",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I185261750"
+        ]
+       },
+       {
+        "id": "https://openalex.org/I4391768120",
+        "display_name": "Sunnybrook Research Institute",
+        "ror": "https://ror.org/05n0tzs53",
+        "country_code": "CA",
+        "type": "facility",
+        "lineage": [
+         "https://openalex.org/I1323843004",
+         "https://openalex.org/I185261750",
+         "https://openalex.org/I4391768120"
+        ]
+       }
+      ],
+      "countries": [
+       "CA"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Donald A. Redelmeier",
+      "raw_affiliation_strings": [
+       "Department of Medicine, University of Toronto, Toronto, Ontario, Canada",
+       "Evaluative Clinical Sciences, Sunnybrook Research Institute, Toronto, Ontario, Canada"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Department of Medicine, University of Toronto, Toronto, Ontario, Canada",
+        "institution_ids": [
+         "https://openalex.org/I185261750"
+        ]
+       },
+       {
+        "raw_affiliation_string": "Evaluative Clinical Sciences, Sunnybrook Research Institute, Toronto, Ontario, Canada",
+        "institution_ids": [
+         "https://openalex.org/I4391768120"
+        ]
+       }
+      ]
+     }
+    ],
+    "type": "article"
+   }
+  },
+  {
+   "key": "full_moon_redelmeier_2017",
+   "work": {
+    "id": "https://openalex.org/W2774592540",
+    "doi": "https://doi.org/10.1136/bmj.j5367",
+    "display_name": "The full moon and motorcycle related mortality: population based double control study",
+    "publication_year": 2017,
+    "primary_location": {
+     "id": "doi:10.1136/bmj.j5367",
+     "doi": "https://doi.org/10.1136/bmj.j5367",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1136/bmj.j5367",
+     "pdf_url": "https://www.bmj.com/content/bmj/359/bmj.j5367.full.pdf",
+     "source": {
+      "id": "https://openalex.org/S4393917726",
+      "display_name": "BMJ",
+      "issn_l": "1756-1833",
+      "issn": [
+       "1756-1833",
+       "0959-8138"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-scientific",
+       "cwts-core",
+       "dongbi-a",
+       "doyens",
+       "jufo-2",
+       "ki-jl-3",
+       "medline",
+       "norway-1",
+       "norway-2",
+       "poland-200",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310319945",
+      "host_organization_name": "BMJ",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319945"
+      ],
+      "host_organization_lineage_names": [
+       "BMJ"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by-nc",
+     "license_id": "https://openalex.org/licenses/cc-by-nc",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "BMJ",
+     "raw_type": "journal-article"
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5053499906",
+       "display_name": "Donald A. Redelmeier",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-4147-3544",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4147-3544"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I1323843004",
+        "display_name": "Sunnybrook Health Science Centre",
+        "ror": "https://ror.org/03wefcv03",
+        "country_code": "CA",
+        "type": "healthcare",
+        "lineage": [
+         "https://openalex.org/I1323843004"
+        ]
+       },
+       {
+        "id": "https://openalex.org/I185261750",
+        "display_name": "University of Toronto",
+        "ror": "https://ror.org/03dbr7087",
+        "country_code": "CA",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I185261750"
+        ]
+       }
+      ],
+      "countries": [
+       "CA"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Donald A Redelmeier",
+      "raw_affiliation_strings": [
+       "Department of Medicine, University of Toronto, Canada; Division of General Internal Medicine, Sunnybrook Health Sciences Centre, Toronto, ON M4N 3M5, Canada dar@ices.on.ca",
+       "Department of Medicine, University of Toronto, Canada",
+       "Division of General Internal Medicine, Sunnybrook Health Sciences Centre, Toronto, ON M4N 3M5, Canada"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Department of Medicine, University of Toronto, Canada; Division of General Internal Medicine, Sunnybrook Health Sciences Centre, Toronto, ON M4N 3M5, Canada dar@ices.on.ca",
+        "institution_ids": [
+         "https://openalex.org/I1323843004",
+         "https://openalex.org/I185261750"
+        ]
+       },
+       {
+        "raw_affiliation_string": "Department of Medicine, University of Toronto, Canada",
+        "institution_ids": [
+         "https://openalex.org/I185261750"
+        ]
+       },
+       {
+        "raw_affiliation_string": "Division of General Internal Medicine, Sunnybrook Health Sciences Centre, Toronto, ON M4N 3M5, Canada",
+        "institution_ids": [
+         "https://openalex.org/I1323843004"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5012496171",
+       "display_name": "Eldar B. Shafir",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0001-8811-4296",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-8811-4296"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I20089843",
+        "display_name": "Princeton University",
+        "ror": "https://ror.org/00hx57361",
+        "country_code": "US",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I20089843"
+        ]
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Eldar Shafir",
+      "raw_affiliation_strings": [
+       "Department of Psychology, Princeton University, NJ, USA; Woodrow Wilson School of Public and International Affairs, Princeton University, NJ, USA",
+       "Department of Psychology, Princeton University, NJ, USA",
+       "Woodrow Wilson School of Public and International Affairs, Princeton University, NJ, USA"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Department of Psychology, Princeton University, NJ, USA; Woodrow Wilson School of Public and International Affairs, Princeton University, NJ, USA",
+        "institution_ids": [
+         "https://openalex.org/I20089843"
+        ]
+       },
+       {
+        "raw_affiliation_string": "Department of Psychology, Princeton University, NJ, USA",
+        "institution_ids": [
+         "https://openalex.org/I20089843"
+        ]
+       },
+       {
+        "raw_affiliation_string": "Woodrow Wilson School of Public and International Affairs, Princeton University, NJ, USA",
+        "institution_ids": [
+         "https://openalex.org/I20089843"
+        ]
+       }
+      ]
+     }
+    ],
+    "type": "article"
+   }
+  },
+  {
+   "key": "solar_eclipse_redelmeier_2024",
+   "work": {
+    "id": "https://openalex.org/W4393144061",
+    "doi": "https://doi.org/10.1001/jamainternmed.2023.5234",
+    "display_name": "Fatal Traffic Risks With a Total Solar Eclipse in the US",
+    "publication_year": 2024,
+    "primary_location": {
+     "id": "doi:10.1001/jamainternmed.2023.5234",
+     "doi": "https://doi.org/10.1001/jamainternmed.2023.5234",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1001/jamainternmed.2023.5234",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S65364685",
+      "display_name": "JAMA Internal Medicine",
+      "issn_l": "2168-6106",
+      "issn": [
+       "2168-6106",
+       "2168-6114"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-scientific",
+       "cwts-core",
+       "dongbi-a",
+       "doyens",
+       "jufo-3",
+       "ki-jl-3",
+       "medline",
+       "norway-2",
+       "poland-200",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310320259",
+      "host_organization_name": "American Medical Association",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320259"
+      ],
+      "host_organization_lineage_names": [
+       "American Medical Association"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "JAMA Internal Medicine",
+     "raw_type": "journal-article"
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5053499906",
+       "display_name": "Donald A. Redelmeier",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-4147-3544",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4147-3544"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I1323843004",
+        "display_name": "Sunnybrook Health Science Centre",
+        "ror": "https://ror.org/03wefcv03",
+        "country_code": "CA",
+        "type": "healthcare",
+        "lineage": [
+         "https://openalex.org/I1323843004"
+        ]
+       },
+       {
+        "id": "https://openalex.org/I185261750",
+        "display_name": "University of Toronto",
+        "ror": "https://ror.org/03dbr7087",
+        "country_code": "CA",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I185261750"
+        ]
+       },
+       {
+        "id": "https://openalex.org/I4210147079",
+        "display_name": "Institute for Clinical Evaluative Sciences",
+        "ror": "https://ror.org/05p6rhy72",
+        "country_code": "CA",
+        "type": "nonprofit",
+        "lineage": [
+         "https://openalex.org/I4210147079"
+        ]
+       },
+       {
+        "id": "https://openalex.org/I4391768120",
+        "display_name": "Sunnybrook Research Institute",
+        "ror": "https://ror.org/05n0tzs53",
+        "country_code": "CA",
+        "type": "facility",
+        "lineage": [
+         "https://openalex.org/I1323843004",
+         "https://openalex.org/I185261750",
+         "https://openalex.org/I4391768120"
+        ]
+       }
+      ],
+      "countries": [
+       "CA"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Donald A. Redelmeier",
+      "raw_affiliation_strings": [
+       "Center for Leading Injury Prevention Practice Education & Research, Toronto, Ontario, Canada",
+       "Department of Medicine, University of Toronto, Toronto, Ontario, Canada",
+       "Division of General Internal Medicine, Sunnybrook Health Sciences Centre, Toronto, Ontario, Canada",
+       "Evaluative Clinical Science Platform, Sunnybrook Research Institute, Toronto, Ontario, Canada",
+       "Institute for Clinical Evaluative Sciences, Toronto, Ontario, Canada"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Center for Leading Injury Prevention Practice Education & Research, Toronto, Ontario, Canada",
+        "institution_ids": []
+       },
+       {
+        "raw_affiliation_string": "Department of Medicine, University of Toronto, Toronto, Ontario, Canada",
+        "institution_ids": [
+         "https://openalex.org/I185261750"
+        ]
+       },
+       {
+        "raw_affiliation_string": "Division of General Internal Medicine, Sunnybrook Health Sciences Centre, Toronto, Ontario, Canada",
+        "institution_ids": [
+         "https://openalex.org/I1323843004"
+        ]
+       },
+       {
+        "raw_affiliation_string": "Evaluative Clinical Science Platform, Sunnybrook Research Institute, Toronto, Ontario, Canada",
+        "institution_ids": [
+         "https://openalex.org/I4391768120"
+        ]
+       },
+       {
+        "raw_affiliation_string": "Institute for Clinical Evaluative Sciences, Toronto, Ontario, Canada",
+        "institution_ids": [
+         "https://openalex.org/I4210147079"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5033146191",
+       "display_name": "John A. Staples",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-1397-1503",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1397-1503"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I141945490",
+        "display_name": "University of British Columbia",
+        "ror": "https://ror.org/03rmrcq20",
+        "country_code": "CA",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I141945490"
+        ]
+       },
+       {
+        "id": "https://openalex.org/I4405287072",
+        "display_name": "Centre for Clinical Epidemiology & Evaluation",
+        "ror": "https://ror.org/041qehx75",
+        "country_code": "CA",
+        "type": "facility",
+        "lineage": [
+         "https://openalex.org/I141074466",
+         "https://openalex.org/I4210150180",
+         "https://openalex.org/I4405287072"
+        ]
+       }
+      ],
+      "countries": [
+       "CA"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "John A. Staples",
+      "raw_affiliation_strings": [
+       "Centre for Clinical Epidemiology & Evaluation, University of British Columbia, Vancouver, British Columbia, Canada",
+       "Department of Medicine, University of British Columbia, Vancouver, British Columbia, Canada"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Centre for Clinical Epidemiology & Evaluation, University of British Columbia, Vancouver, British Columbia, Canada",
+        "institution_ids": [
+         "https://openalex.org/I141945490",
+         "https://openalex.org/I4405287072"
+        ]
+       },
+       {
+        "raw_affiliation_string": "Department of Medicine, University of British Columbia, Vancouver, British Columbia, Canada",
+        "institution_ids": [
+         "https://openalex.org/I141945490"
+        ]
+       }
+      ]
+     }
+    ],
+    "type": "article"
+   }
+  },
+  {
+   "key": "album_release_patel_2026",
+   "work": {
+    "id": "https://openalex.org/W7131182493",
+    "doi": "https://doi.org/10.1001/jamanetworkopen.2026.29282",
+    "display_name": "Smartphones, Online Music Streaming, and Traffic Fatalities",
+    "publication_year": 2026,
+    "primary_location": {
+     "id": "doi:10.1001/jamanetworkopen.2026.29282",
+     "doi": "https://doi.org/10.1001/jamanetworkopen.2026.29282",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1001/jamanetworkopen.2026.29282",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4210217848",
+      "display_name": "JAMA Network Open",
+      "issn_l": "2574-3805",
+      "issn": [
+       "2574-3805"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "doaj",
+       "dongbi-b",
+       "doyens",
+       "jufo-1",
+       "ki-jl-2",
+       "medline",
+       "norway-1",
+       "oarl",
+       "poland-20",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310320259",
+      "host_organization_name": "American Medical Association",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320259"
+      ],
+      "host_organization_lineage_names": [
+       "American Medical Association"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by-nc-nd",
+     "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "JAMA Network Open",
+     "raw_type": "journal-article"
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5048651567",
+       "display_name": "Vishal R. Patel",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0001-6447-7412",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-6447-7412"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I1283280774",
+        "display_name": "Brigham and Women's Hospital",
+        "ror": "https://ror.org/04b6nzv94",
+        "country_code": "US",
+        "type": "healthcare",
+        "lineage": [
+         "https://openalex.org/I121934306",
+         "https://openalex.org/I1283280774",
+         "https://openalex.org/I48633490"
+        ]
+       },
+       {
+        "id": "https://openalex.org/I136199984",
+        "display_name": "Harvard University",
+        "ror": "https://ror.org/03vek6s52",
+        "country_code": "US",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I136199984"
+        ]
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Vishal R. Patel",
+      "raw_affiliation_strings": [
+       "Brigham and Women’s Hospital, Boston, Massachusetts",
+       "Department of Health Care Policy, Harvard Medical School, Boston, Massachusetts"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Brigham and Women’s Hospital, Boston, Massachusetts",
+        "institution_ids": [
+         "https://openalex.org/I1283280774"
+        ]
+       },
+       {
+        "raw_affiliation_string": "Department of Health Care Policy, Harvard Medical School, Boston, Massachusetts",
+        "institution_ids": [
+         "https://openalex.org/I136199984"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5041669786",
+       "display_name": "Christopher M. Worsham",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-1611-6871",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-1611-6871"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I136199984",
+        "display_name": "Harvard University",
+        "ror": "https://ror.org/03vek6s52",
+        "country_code": "US",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I136199984"
+        ]
+       },
+       {
+        "id": "https://openalex.org/I4210087915",
+        "display_name": "Massachusetts General Hospital",
+        "ror": "https://ror.org/002pd6e78",
+        "country_code": "US",
+        "type": "healthcare",
+        "lineage": [
+         "https://openalex.org/I4210087915",
+         "https://openalex.org/I48633490"
+        ]
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Christopher M. Worsham",
+      "raw_affiliation_strings": [
+       "Department of Health Care Policy, Harvard Medical School, Boston, Massachusetts",
+       "Massachusetts General Hospital, Boston"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Department of Health Care Policy, Harvard Medical School, Boston, Massachusetts",
+        "institution_ids": [
+         "https://openalex.org/I136199984"
+        ]
+       },
+       {
+        "raw_affiliation_string": "Massachusetts General Hospital, Boston",
+        "institution_ids": [
+         "https://openalex.org/I4210087915"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5147341961",
+       "display_name": "Michael Liu",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I1283280774",
+        "display_name": "Brigham and Women's Hospital",
+        "ror": "https://ror.org/04b6nzv94",
+        "country_code": "US",
+        "type": "healthcare",
+        "lineage": [
+         "https://openalex.org/I121934306",
+         "https://openalex.org/I1283280774",
+         "https://openalex.org/I48633490"
+        ]
+       },
+       {
+        "id": "https://openalex.org/I136199984",
+        "display_name": "Harvard University",
+        "ror": "https://ror.org/03vek6s52",
+        "country_code": "US",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I136199984"
+        ]
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Michael Liu",
+      "raw_affiliation_strings": [
+       "Brigham and Women’s Hospital, Boston, Massachusetts",
+       "Department of Health Care Policy, Harvard Medical School, Boston, Massachusetts"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Brigham and Women’s Hospital, Boston, Massachusetts",
+        "institution_ids": [
+         "https://openalex.org/I1283280774"
+        ]
+       },
+       {
+        "raw_affiliation_string": "Department of Health Care Policy, Harvard Medical School, Boston, Massachusetts",
+        "institution_ids": [
+         "https://openalex.org/I136199984"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5053124245",
+       "display_name": "Anupam Bapu Jena",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-9734-5122",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9734-5122"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I1321305853",
+        "display_name": "National Bureau of Economic Research",
+        "ror": "https://ror.org/04grmx538",
+        "country_code": "US",
+        "type": "nonprofit",
+        "lineage": [
+         "https://openalex.org/I1321305853"
+        ]
+       },
+       {
+        "id": "https://openalex.org/I136199984",
+        "display_name": "Harvard University",
+        "ror": "https://ror.org/03vek6s52",
+        "country_code": "US",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I136199984"
+        ]
+       },
+       {
+        "id": "https://openalex.org/I4210087915",
+        "display_name": "Massachusetts General Hospital",
+        "ror": "https://ror.org/002pd6e78",
+        "country_code": "US",
+        "type": "healthcare",
+        "lineage": [
+         "https://openalex.org/I4210087915",
+         "https://openalex.org/I48633490"
+        ]
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Anupam B. Jena",
+      "raw_affiliation_strings": [
+       "Department of Health Care Policy, Harvard Medical School, Boston, Massachusetts",
+       "Massachusetts General Hospital, Boston",
+       "National Bureau of Economic Research, Cambridge, Massachusetts"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Department of Health Care Policy, Harvard Medical School, Boston, Massachusetts",
+        "institution_ids": [
+         "https://openalex.org/I136199984"
+        ]
+       },
+       {
+        "raw_affiliation_string": "Massachusetts General Hospital, Boston",
+        "institution_ids": [
+         "https://openalex.org/I4210087915"
+        ]
+       },
+       {
+        "raw_affiliation_string": "National Bureau of Economic Research, Cambridge, Massachusetts",
+        "institution_ids": [
+         "https://openalex.org/I1321305853"
+        ]
+       }
+      ]
+     }
+    ],
+    "type": "article"
+   }
+  },
+  {
+   "key": "mass_shooting_patel_2026",
+   "work": {
+    "id": "https://openalex.org/W7168348242",
+    "doi": "https://doi.org/10.1001/jamapsychiatry.2026.1912",
+    "display_name": "The Broader Impact of Mass Shootings on Traffic Fatalities",
+    "publication_year": 2026,
+    "primary_location": {
+     "id": "doi:10.1001/jamapsychiatry.2026.1912",
+     "doi": "https://doi.org/10.1001/jamapsychiatry.2026.1912",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1001/jamapsychiatry.2026.1912",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S2495708506",
+      "display_name": "JAMA Psychiatry",
+      "issn_l": "2168-622X",
+      "issn": [
+       "2168-622X",
+       "2168-6238"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "dongbi-a",
+       "doyens",
+       "erih-plus",
+       "jufo-3",
+       "ki-jl-3",
+       "medline",
+       "norway-2",
+       "poland-200",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310320259",
+      "host_organization_name": "American Medical Association",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320259"
+      ],
+      "host_organization_lineage_names": [
+       "American Medical Association"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "JAMA Psychiatry",
+     "raw_type": "journal-article"
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5048651567",
+       "display_name": "Vishal R. Patel",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0001-6447-7412",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-6447-7412"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I1283280774",
+        "display_name": "Brigham and Women's Hospital",
+        "ror": "https://ror.org/04b6nzv94",
+        "country_code": "US",
+        "type": "healthcare",
+        "lineage": [
+         "https://openalex.org/I121934306",
+         "https://openalex.org/I1283280774",
+         "https://openalex.org/I48633490"
+        ]
+       },
+       {
+        "id": "https://openalex.org/I136199984",
+        "display_name": "Harvard University",
+        "ror": "https://ror.org/03vek6s52",
+        "country_code": "US",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I136199984"
+        ]
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Vishal R. Patel",
+      "raw_affiliation_strings": [
+       "Brigham and Women’s Hospital, Boston, Massachusetts",
+       "Harvard Medical School, Boston, Massachusetts"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Brigham and Women’s Hospital, Boston, Massachusetts",
+        "institution_ids": [
+         "https://openalex.org/I1283280774"
+        ]
+       },
+       {
+        "raw_affiliation_string": "Harvard Medical School, Boston, Massachusetts",
+        "institution_ids": [
+         "https://openalex.org/I136199984"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5041669786",
+       "display_name": "Christopher M. Worsham",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-1611-6871",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-1611-6871"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I136199984",
+        "display_name": "Harvard University",
+        "ror": "https://ror.org/03vek6s52",
+        "country_code": "US",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I136199984"
+        ]
+       },
+       {
+        "id": "https://openalex.org/I4210087915",
+        "display_name": "Massachusetts General Hospital",
+        "ror": "https://ror.org/002pd6e78",
+        "country_code": "US",
+        "type": "healthcare",
+        "lineage": [
+         "https://openalex.org/I4210087915",
+         "https://openalex.org/I48633490"
+        ]
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Christopher M. Worsham",
+      "raw_affiliation_strings": [
+       "Harvard Medical School, Boston, Massachusetts",
+       "Massachusetts General Hospital, Boston, Massachusetts"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Harvard Medical School, Boston, Massachusetts",
+        "institution_ids": [
+         "https://openalex.org/I136199984"
+        ]
+       },
+       {
+        "raw_affiliation_string": "Massachusetts General Hospital, Boston, Massachusetts",
+        "institution_ids": [
+         "https://openalex.org/I4210087915"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5147341961",
+       "display_name": "Michael Liu",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I1283280774",
+        "display_name": "Brigham and Women's Hospital",
+        "ror": "https://ror.org/04b6nzv94",
+        "country_code": "US",
+        "type": "healthcare",
+        "lineage": [
+         "https://openalex.org/I121934306",
+         "https://openalex.org/I1283280774",
+         "https://openalex.org/I48633490"
+        ]
+       },
+       {
+        "id": "https://openalex.org/I136199984",
+        "display_name": "Harvard University",
+        "ror": "https://ror.org/03vek6s52",
+        "country_code": "US",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I136199984"
+        ]
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Michael Liu",
+      "raw_affiliation_strings": [
+       "Brigham and Women’s Hospital, Boston, Massachusetts",
+       "Harvard Medical School, Boston, Massachusetts"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Brigham and Women’s Hospital, Boston, Massachusetts",
+        "institution_ids": [
+         "https://openalex.org/I1283280774"
+        ]
+       },
+       {
+        "raw_affiliation_string": "Harvard Medical School, Boston, Massachusetts",
+        "institution_ids": [
+         "https://openalex.org/I136199984"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5053124245",
+       "display_name": "Anupam Bapu Jena",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-9734-5122",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9734-5122"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I1321305853",
+        "display_name": "National Bureau of Economic Research",
+        "ror": "https://ror.org/04grmx538",
+        "country_code": "US",
+        "type": "nonprofit",
+        "lineage": [
+         "https://openalex.org/I1321305853"
+        ]
+       },
+       {
+        "id": "https://openalex.org/I4210087915",
+        "display_name": "Massachusetts General Hospital",
+        "ror": "https://ror.org/002pd6e78",
+        "country_code": "US",
+        "type": "healthcare",
+        "lineage": [
+         "https://openalex.org/I4210087915",
+         "https://openalex.org/I48633490"
+        ]
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Anupam B. Jena",
+      "raw_affiliation_strings": [
+       "Massachusetts General Hospital, Boston, Massachusetts",
+       "National Bureau of Economic Research, Cambridge, Massachusetts"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Massachusetts General Hospital, Boston, Massachusetts",
+        "institution_ids": [
+         "https://openalex.org/I4210087915"
+        ]
+       },
+       {
+        "raw_affiliation_string": "National Bureau of Economic Research, Cambridge, Massachusetts",
+        "institution_ids": [
+         "https://openalex.org/I1321305853"
+        ]
+       }
+      ]
+     }
+    ],
+    "type": "article"
+   }
+  },
+  {
+   "key": "clock_change_fritz_2020",
+   "work": {
+    "id": "https://openalex.org/W3003930355",
+    "doi": "https://doi.org/10.1016/j.cub.2019.12.045",
+    "display_name": "A Chronobiological Evaluation of the Acute Effects of Daylight Saving Time on Traffic Accident Risk",
+    "publication_year": 2020,
+    "primary_location": {
+     "id": "doi:10.1016/j.cub.2019.12.045",
+     "doi": "https://doi.org/10.1016/j.cub.2019.12.045",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1016/j.cub.2019.12.045",
+     "pdf_url": "https://www.cell.com/article/S0960982219316781/pdf",
+     "source": {
+      "id": "https://openalex.org/S128425624",
+      "display_name": "Current Biology",
+      "issn_l": "0960-9822",
+      "issn": [
+       "0960-9822",
+       "1879-0445"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-scientific",
+       "cwts-core",
+       "dongbi-a",
+       "doyens",
+       "jufo-3",
+       "ki-jl-3",
+       "medline",
+       "norway-2",
+       "poland-200",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310320990",
+      "host_organization_name": "Elsevier BV",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320990"
+      ],
+      "host_organization_lineage_names": [
+       "Elsevier BV"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Current Biology",
+     "raw_type": "journal-article"
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5037728113",
+       "display_name": "Josef Fritz",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-1342-3435",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1342-3435"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I188538660",
+        "display_name": "University of Colorado Boulder",
+        "ror": "https://ror.org/02ttsq026",
+        "country_code": "US",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I188538660"
+        ]
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Josef Fritz",
+      "raw_affiliation_strings": [
+       "Circadian and Sleep Epidemiology Laboratory, Department of Integrative Physiology, University of Colorado Boulder, Boulder, CO 80309, USA"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0003-1342-3435",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Circadian and Sleep Epidemiology Laboratory, Department of Integrative Physiology, University of Colorado Boulder, Boulder, CO 80309, USA",
+        "institution_ids": [
+         "https://openalex.org/I188538660"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5004283357",
+       "display_name": "Trang VoPham",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-4787-1201",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4787-1201"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I4210089486",
+        "display_name": "Fred Hutch Cancer Center",
+        "ror": "https://ror.org/007ps6h72",
+        "country_code": "US",
+        "type": "nonprofit",
+        "lineage": [
+         "https://openalex.org/I4210089486"
+        ]
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Trang VoPham",
+      "raw_affiliation_strings": [
+       "Epidemiology Program, Division of Public Health Sciences, Fred Hutchinson Cancer Research Center, Seattle, WA 98109, USA"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Epidemiology Program, Division of Public Health Sciences, Fred Hutchinson Cancer Research Center, Seattle, WA 98109, USA",
+        "institution_ids": [
+         "https://openalex.org/I4210089486"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5004701207",
+       "display_name": "Kenneth P. Wright",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-1781-7469",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-1781-7469"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I188538660",
+        "display_name": "University of Colorado Boulder",
+        "ror": "https://ror.org/02ttsq026",
+        "country_code": "US",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I188538660"
+        ]
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Kenneth P. Wright",
+      "raw_affiliation_strings": [
+       "Sleep and Chronobiology Laboratory, Department of Integrative Physiology, University of Colorado Boulder, Boulder, CO 80309, USA"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Sleep and Chronobiology Laboratory, Department of Integrative Physiology, University of Colorado Boulder, Boulder, CO 80309, USA",
+        "institution_ids": [
+         "https://openalex.org/I188538660"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5021994009",
+       "display_name": "Céline Vetter",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-3752-1067",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3752-1067"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I188538660",
+        "display_name": "University of Colorado Boulder",
+        "ror": "https://ror.org/02ttsq026",
+        "country_code": "US",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I188538660"
+        ]
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Céline Vetter",
+      "raw_affiliation_strings": [
+       "Circadian and Sleep Epidemiology Laboratory, Department of Integrative Physiology, University of Colorado Boulder, Boulder, CO 80309, USA. Electronic address: celine.vetter@colorado.edu",
+       "Circadian and Sleep Epidemiology Laboratory, Department of Integrative Physiology, University of Colorado Boulder, Boulder, CO 80309, USA"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Circadian and Sleep Epidemiology Laboratory, Department of Integrative Physiology, University of Colorado Boulder, Boulder, CO 80309, USA. Electronic address: celine.vetter@colorado.edu",
+        "institution_ids": [
+         "https://openalex.org/I188538660"
+        ]
+       },
+       {
+        "raw_affiliation_string": "Circadian and Sleep Epidemiology Laboratory, Department of Integrative Physiology, University of Colorado Boulder, Boulder, CO 80309, USA",
+        "institution_ids": [
+         "https://openalex.org/I188538660"
+        ]
+       }
+      ]
+     }
+    ],
+    "type": "article"
+   }
+  },
+  {
+   "key": "zhang_aronow_2016",
+   "work": {
+    "id": "https://openalex.org/W2470878753",
+    "doi": "https://doi.org/10.1186/s13104-016-2148-6",
+    "display_name": "Driving fatalities on US presidential election days: a reanalysis",
+    "publication_year": 2016,
+    "primary_location": {
+     "id": "doi:10.1186/s13104-016-2148-6",
+     "doi": "https://doi.org/10.1186/s13104-016-2148-6",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1186/s13104-016-2148-6",
+     "pdf_url": "https://bmcresnotes.biomedcentral.com/track/pdf/10.1186/s13104-016-2148-6",
+     "source": {
+      "id": "https://openalex.org/S100014455",
+      "display_name": "BMC Research Notes",
+      "issn_l": "1756-0500",
+      "issn": [
+       "1756-0500"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-scientific",
+       "cwts-core",
+       "doaj",
+       "dongbi-c",
+       "jufo-1",
+       "ki-jl-1",
+       "medline",
+       "norway-1",
+       "oarl",
+       "poland-70",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310320256",
+      "host_organization_name": "BioMed Central",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320256",
+       "https://openalex.org/P4310319965"
+      ],
+      "host_organization_lineage_names": [
+       "BioMed Central",
+       "Springer Nature"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "BMC Research Notes",
+     "raw_type": "journal-article"
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": null,
+       "display_name": "Fan Zhang",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I32971472",
+        "display_name": "Yale University",
+        "ror": "https://ror.org/03v76x132",
+        "country_code": "US",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I32971472"
+        ]
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Fan Zhang",
+      "raw_affiliation_strings": [
+       "Department of Biostatistics, Yale University, 60 College Street, New Haven, CT, 06520-8034, USA"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Department of Biostatistics, Yale University, 60 College Street, New Haven, CT, 06520-8034, USA",
+        "institution_ids": [
+         "https://openalex.org/I32971472"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5029291566",
+       "display_name": "Peter Michael Aronow",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-4449-0756",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-4449-0756"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I32971472",
+        "display_name": "Yale University",
+        "ror": "https://ror.org/03v76x132",
+        "country_code": "US",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I32971472"
+        ]
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Peter M. Aronow",
+      "raw_affiliation_strings": [
+       "Department of Political Science and Biostatistics, Yale University, 87 Trumbull Street, New Haven, CT, 06520-8301, USA. peter.aronow@yale.edu",
+       "Department of Political Science and Biostatistics, Yale University, 87 Trumbull Street, New Haven, CT, 06520-8301, USA"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Department of Political Science and Biostatistics, Yale University, 87 Trumbull Street, New Haven, CT, 06520-8301, USA. peter.aronow@yale.edu",
+        "institution_ids": [
+         "https://openalex.org/I32971472"
+        ]
+       },
+       {
+        "raw_affiliation_string": "Department of Political Science and Biostatistics, Yale University, 87 Trumbull Street, New Haven, CT, 06520-8301, USA",
+        "institution_ids": [
+         "https://openalex.org/I32971472"
+        ]
+       }
+      ]
+     }
+    ],
+    "type": "article"
+   }
+  },
+  {
+   "key": "harper_palayew_2019",
+   "work": {
+    "id": "https://openalex.org/W2911282405",
+    "doi": "https://doi.org/10.1136/injuryprev-2018-043068",
+    "display_name": "The annual cannabis holiday and fatal traffic crashes",
+    "publication_year": 2019,
+    "primary_location": {
+     "id": "doi:10.1136/injuryprev-2018-043068",
+     "doi": "https://doi.org/10.1136/injuryprev-2018-043068",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1136/injuryprev-2018-043068",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S81674035",
+      "display_name": "Injury Prevention",
+      "issn_l": "1353-8047",
+      "issn": [
+       "1353-8047",
+       "1475-5785"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "dongbi-c",
+       "jufo-1",
+       "ki-jl-1",
+       "medline",
+       "norway-1",
+       "poland-100",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310319945",
+      "host_organization_name": "BMJ",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319945"
+      ],
+      "host_organization_lineage_names": [
+       "BMJ"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Injury Prevention",
+     "raw_type": "journal-article"
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5049252472",
+       "display_name": "Sam B. Harper",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-2767-1053",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-2767-1053"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I5023651",
+        "display_name": "McGill University",
+        "ror": "https://ror.org/01pxwe438",
+        "country_code": "CA",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I5023651"
+        ]
+       }
+      ],
+      "countries": [
+       "CA"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Sam Harper",
+      "raw_affiliation_strings": [
+       "Epidemiology, Biostatistics & Occupational Health, McGill University, Montreal, Quebec, Canada",
+       "Epidemiology, Biostatistics & Occupational Health, McGill University, Montreal, QC H3A 1A2, Canada"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0002-2767-1053",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Epidemiology, Biostatistics & Occupational Health, McGill University, Montreal, Quebec, Canada",
+        "institution_ids": [
+         "https://openalex.org/I5023651"
+        ]
+       },
+       {
+        "raw_affiliation_string": "Epidemiology, Biostatistics & Occupational Health, McGill University, Montreal, QC H3A 1A2, Canada",
+        "institution_ids": [
+         "https://openalex.org/I5023651"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5027625836",
+       "display_name": "Adam Palayew",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-1904-5730",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-1904-5730"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I5023651",
+        "display_name": "McGill University",
+        "ror": "https://ror.org/01pxwe438",
+        "country_code": "CA",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I5023651"
+        ]
+       }
+      ],
+      "countries": [
+       "CA"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Adam Palayew",
+      "raw_affiliation_strings": [
+       "Epidemiology, Biostatistics & Occupational Health, McGill University, Montreal, Quebec, Canada"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Epidemiology, Biostatistics & Occupational Health, McGill University, Montreal, Quebec, Canada",
+        "institution_ids": [
+         "https://openalex.org/I5023651"
+        ]
+       }
+      ]
+     }
+    ],
+    "type": "article"
+   }
+  }
+ ]
+}

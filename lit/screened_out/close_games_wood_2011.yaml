@@ -1,0 +1,44 @@
+key: close_games_wood_2011
+event: game days of major sporting events, by closeness of the game
+citation: >-
+  Wood S, McInnes MM, Norton DA. The Bad Thing about Good Games: The Relationship between Close Sporting Events and Game-Day Traffic Fatalities. Journal of Consumer Research 2011;38(4):611-621.
+doi: 10.1086/660164
+versions:
+  - id: jcr_2011
+    file: wood_mcinnes_norton_2011_jcr.pdf
+    citation: Journal of Consumer Research
+critiques: []
+
+design:
+  outcome:
+    value: null
+    status: unchecked
+  population:
+    value: null
+    status: unchecked
+  years:
+    value: null
+    status: unchecked
+  n_events:
+    value: null
+    status: unchecked
+  event_window:
+    value: null
+    status: unchecked
+  control_windows:
+    value: null
+    status: unchecked
+  estimator:
+    value: null
+    status: unchecked
+  inference:
+    value: null
+    status: unchecked
+
+result:
+  estimate:
+    value: null
+    status: unchecked
+  claim:
+    value: null
+    status: unchecked

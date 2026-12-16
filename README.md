@@ -121,6 +121,13 @@ allowed to quote.
 | [t15](tabs/t15_placebo_sp500.md), [t17](tabs/t17_sp500_expanded.md), [t08](tabs/t08_placebo_tests.md), [t16](tabs/t16_holiday_check.md) | S&P 500 and calendar placebos |
 | [t25](tabs/t25_multiple_testing.md), [t31](tabs/t31_synthetic_control.md), [t33](tabs/t33_weather_effects.md) | Multiple testing, synthetic control, weather effects |
 
+## Other single-day studies
+
+The album paper is one of a family of studies that compare US traffic deaths on a few event
+days with nearby control days. [`lit/`](lit/README.md) builds that family by a written
+rule and codes each study's design as published, one folder per study under
+[`studies/`](studies/). The frame touches no FARS data.
+
 ## References
 
 Patel, Worsham, Liu & Jena (2026), NBER Working Paper 34866

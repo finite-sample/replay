@@ -1,0 +1,2735 @@
+{
+ "run_date": "2026-12-04",
+ "request": {
+  "filter": "cites:W2898827891"
+ },
+ "records": [
+  {
+   "id": "https://openalex.org/W4400178201",
+   "doi": "https://doi.org/10.1007/s42421-024-00098-x",
+   "display_name": "A Comparative Study Using Generalized Ordered Probit, Stacking Ensemble, and TabNet: Application to Determinants of Pedestrian Crash Severity",
+   "publication_year": 2024,
+   "primary_location": {
+    "id": "doi:10.1007/s42421-024-00098-x",
+    "doi": "https://doi.org/10.1007/s42421-024-00098-x",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1007/s42421-024-00098-x",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4387287236",
+     "display_name": "Data Science for Transportation",
+     "issn_l": "2948-135X",
+     "issn": [
+      "2948-135X",
+      "2948-1368"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "jufo-1",
+      "norway-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310319900",
+     "host_organization_name": "Springer Science+Business Media",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319900",
+      "https://openalex.org/P4310319965"
+     ],
+     "host_organization_lineage_names": [
+      "Springer Science+Business Media",
+      "Springer Nature"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Data Science for Transportation",
+    "raw_type": "journal-article"
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5058550807",
+      "display_name": "Amir Rafe",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-4089-2088",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-4089-2088"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I121980950",
+       "display_name": "Utah State University",
+       "ror": "https://ror.org/00h6set76",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I121980950"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": true,
+     "contributor_roles": [],
+     "raw_author_name": "Amir Rafe",
+     "raw_affiliation_strings": [
+      "Department of Civil and Environmental Engineering, Utah State University, 4110 Old Main Hill, Logan, UT, 84322-4110, USA",
+      "Graduate Research Assistant, Civil & Environmental Engineering, Utah State University"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Civil and Environmental Engineering, Utah State University, 4110 Old Main Hill, Logan, UT, 84322-4110, USA",
+       "institution_ids": [
+        "https://openalex.org/I121980950"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Graduate Research Assistant, Civil & Environmental Engineering, Utah State University",
+       "institution_ids": [
+        "https://openalex.org/I121980950"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5068188882",
+      "display_name": "Mohammad Ali Arman",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0001-5880-8713",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-5880-8713"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I99464096",
+       "display_name": "KU Leuven",
+       "ror": "https://ror.org/05f950310",
+       "country_code": "BE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I99464096"
+       ]
+      }
+     ],
+     "countries": [
+      "BE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Mohammad Ali Arman",
+     "raw_affiliation_strings": [
+      "Centre for Industrial Management, Traffic and Infrastructure, KU Leuven, Celestijnenlaan 300, 3001, Leuven, Belgium"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Centre for Industrial Management, Traffic and Infrastructure, KU Leuven, Celestijnenlaan 300, 3001, Leuven, Belgium",
+       "institution_ids": [
+        "https://openalex.org/I99464096"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5017109928",
+      "display_name": "Patrick A. Singleton",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-9319-2333",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-9319-2333"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I121980950",
+       "display_name": "Utah State University",
+       "ror": "https://ror.org/00h6set76",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I121980950"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Patrick A. Singleton",
+     "raw_affiliation_strings": [
+      "Department of Civil and Environmental Engineering, Utah State University, 4110 Old Main Hill, Logan, UT, 84322-4110, USA",
+      "Civil & Environmental Engineering, Utah State University"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Civil and Environmental Engineering, Utah State University, 4110 Old Main Hill, Logan, UT, 84322-4110, USA",
+       "institution_ids": [
+        "https://openalex.org/I121980950"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Civil & Environmental Engineering, Utah State University",
+       "institution_ids": [
+        "https://openalex.org/I121980950"
+       ]
+      }
+     ]
+    }
+   ],
+   "type": "article"
+  },
+  {
+   "id": "https://openalex.org/W3118058097",
+   "doi": "https://doi.org/10.3390/ijerph18010280",
+   "display_name": "Evaluating the Effects of Holidays on Road Crash Injuries in the United Kingdom",
+   "publication_year": 2021,
+   "primary_location": {
+    "id": "doi:10.3390/ijerph18010280",
+    "doi": "https://doi.org/10.3390/ijerph18010280",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.3390/ijerph18010280",
+    "pdf_url": "https://www.mdpi.com/1660-4601/18/1/280/pdf?version=1609495775",
+    "source": {
+     "id": "https://openalex.org/S15239247",
+     "display_name": "International Journal of Environmental Research and Public Health",
+     "issn_l": "1660-4601",
+     "issn": [
+      "1660-4601",
+      "1661-7827"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "erih-plus",
+      "medline",
+      "norway-1",
+      "poland-20",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310310987",
+     "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310310987"
+     ],
+     "host_organization_lineage_names": [
+      "Multidisciplinary Digital Publishing Institute"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "International Journal of Environmental Research and Public Health",
+    "raw_type": "journal-article"
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5019015403",
+      "display_name": "Bayu Satria Wiratama",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0001-9965-778X",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-9965-778X"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I165230279",
+       "display_name": "Universitas Gadjah Mada",
+       "ror": "https://ror.org/03ke6d638",
+       "country_code": "ID",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I165230279"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I47519274",
+       "display_name": "Taipei Medical University",
+       "ror": "https://ror.org/05031qk94",
+       "country_code": "TW",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I47519274"
+       ]
+      }
+     ],
+     "countries": [
+      "ID",
+      "TW"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Bayu Satria Wiratama",
+     "raw_affiliation_strings": [
+      "Department of Biostatistics, Epidemiology, and Population Health, Faculty of Medicine, Public Health and Nursing, Universitas Gadjah Mada, Yogyakarta City 55281, Indonesia",
+      "Graduate Institute of Injury Prevention and Control, College of Public Health, Taipei Medical University, Taipei 110, Taiwan"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0001-9965-778X",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Biostatistics, Epidemiology, and Population Health, Faculty of Medicine, Public Health and Nursing, Universitas Gadjah Mada, Yogyakarta City 55281, Indonesia",
+       "institution_ids": [
+        "https://openalex.org/I165230279"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Graduate Institute of Injury Prevention and Control, College of Public Health, Taipei Medical University, Taipei 110, Taiwan",
+       "institution_ids": [
+        "https://openalex.org/I47519274"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5002152884",
+      "display_name": "Ping‐Ling Chen",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-2724-1739",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-2724-1739"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I47519274",
+       "display_name": "Taipei Medical University",
+       "ror": "https://ror.org/05031qk94",
+       "country_code": "TW",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I47519274"
+       ]
+      }
+     ],
+     "countries": [
+      "TW"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Ping-Ling Chen",
+     "raw_affiliation_strings": [
+      "Graduate Institute of Injury Prevention and Control, College of Public Health, Taipei Medical University, Taipei 110, Taiwan"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Graduate Institute of Injury Prevention and Control, College of Public Health, Taipei Medical University, Taipei 110, Taiwan",
+       "institution_ids": [
+        "https://openalex.org/I47519274"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5053192323",
+      "display_name": "Liang-Hao Chen",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-4685-7291",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-4685-7291"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4210142271",
+       "display_name": "Wan Fang Hospital",
+       "ror": "https://ror.org/058y0nn10",
+       "country_code": "TW",
+       "type": "healthcare",
+       "lineage": [
+        "https://openalex.org/I4210142271"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I47519274",
+       "display_name": "Taipei Medical University",
+       "ror": "https://ror.org/05031qk94",
+       "country_code": "TW",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I47519274"
+       ]
+      }
+     ],
+     "countries": [
+      "TW"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Liang-Hao Chen",
+     "raw_affiliation_strings": [
+      "Department of Emergency Medicine, WanFang Hospital, Taipei Medical University, Taipei 116, Taiwan",
+      "Graduate Institute of Injury Prevention and Control, College of Public Health, Taipei Medical University, Taipei 110, Taiwan"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0002-4685-7291",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Emergency Medicine, WanFang Hospital, Taipei Medical University, Taipei 116, Taiwan",
+       "institution_ids": [
+        "https://openalex.org/I4210142271",
+        "https://openalex.org/I47519274"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Graduate Institute of Injury Prevention and Control, College of Public Health, Taipei Medical University, Taipei 110, Taiwan",
+       "institution_ids": [
+        "https://openalex.org/I47519274"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5103203875",
+      "display_name": "Wafaa Shoukry Saleh",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0001-6552-2318",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-6552-2318"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I106778892",
+       "display_name": "Princess Nourah bint Abdulrahman University",
+       "ror": "https://ror.org/05b0cyh02",
+       "country_code": "SA",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I106778892"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I251738",
+       "display_name": "Edinburgh Napier University",
+       "ror": "https://ror.org/03zjvnn91",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I251738"
+       ]
+      }
+     ],
+     "countries": [
+      "GB",
+      "SA"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Wafaa Saleh",
+     "raw_affiliation_strings": [
+      "Department of Engineering, Princess Nora Bint Abdul Rahman University, Riyadh 11564, Saudi Arabia",
+      "Transport Research Institute, Edinburgh Napier University, Scotland EH11 4DY, UK"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Engineering, Princess Nora Bint Abdul Rahman University, Riyadh 11564, Saudi Arabia",
+       "institution_ids": [
+        "https://openalex.org/I106778892"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Transport Research Institute, Edinburgh Napier University, Scotland EH11 4DY, UK",
+       "institution_ids": [
+        "https://openalex.org/I251738"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5035470856",
+      "display_name": "Shang-Ku Chen",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4210158385",
+       "display_name": "Taipei Medical University-Shuang Ho Hospital",
+       "ror": "https://ror.org/04k9dce70",
+       "country_code": "TW",
+       "type": "healthcare",
+       "lineage": [
+        "https://openalex.org/I4210158385"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I47519274",
+       "display_name": "Taipei Medical University",
+       "ror": "https://ror.org/05031qk94",
+       "country_code": "TW",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I47519274"
+       ]
+      }
+     ],
+     "countries": [
+      "TW"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Shang-Ku Chen",
+     "raw_affiliation_strings": [
+      "Department of Emergency Medicine, Shuang Ho Hospital, Taipei Medical University, Taipei 235, Taiwan",
+      "Graduate Institute of Injury Prevention and Control, College of Public Health, Taipei Medical University, Taipei 110, Taiwan"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Emergency Medicine, Shuang Ho Hospital, Taipei Medical University, Taipei 235, Taiwan",
+       "institution_ids": [
+        "https://openalex.org/I4210158385",
+        "https://openalex.org/I47519274"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Graduate Institute of Injury Prevention and Control, College of Public Health, Taipei Medical University, Taipei 110, Taiwan",
+       "institution_ids": [
+        "https://openalex.org/I47519274"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5057255224",
+      "display_name": "Hui-Tsai Chen",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4210121532",
+       "display_name": "Ministry of Health and Welfare",
+       "ror": "https://ror.org/024w0ge69",
+       "country_code": "TW",
+       "type": "government",
+       "lineage": [
+        "https://openalex.org/I4210121532",
+        "https://openalex.org/I4405257903"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I47519274",
+       "display_name": "Taipei Medical University",
+       "ror": "https://ror.org/05031qk94",
+       "country_code": "TW",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I47519274"
+       ]
+      }
+     ],
+     "countries": [
+      "TW"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Hui-Tsai Chen",
+     "raw_affiliation_strings": [
+      "Department of Emergency Medicine, Keelung Hospital, Ministry of Health and Welfare, Keelung 201, Taiwan",
+      "Graduate Institute of Injury Prevention and Control, College of Public Health, Taipei Medical University, Taipei 110, Taiwan"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Emergency Medicine, Keelung Hospital, Ministry of Health and Welfare, Keelung 201, Taiwan",
+       "institution_ids": [
+        "https://openalex.org/I4210121532"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Graduate Institute of Injury Prevention and Control, College of Public Health, Taipei Medical University, Taipei 110, Taiwan",
+       "institution_ids": [
+        "https://openalex.org/I47519274"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5035734409",
+      "display_name": "Hui-An Lin",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-0661-173X",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-0661-173X"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I2802331550",
+       "display_name": "Taipei Medical University Hospital",
+       "ror": "https://ror.org/03k0md330",
+       "country_code": "TW",
+       "type": "healthcare",
+       "lineage": [
+        "https://openalex.org/I2802331550"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I47519274",
+       "display_name": "Taipei Medical University",
+       "ror": "https://ror.org/05031qk94",
+       "country_code": "TW",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I47519274"
+       ]
+      }
+     ],
+     "countries": [
+      "TW"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Hui-An Lin",
+     "raw_affiliation_strings": [
+      "Department of Emergency Medicine, Taipei Medical University Hospital, Taipei 110, Taiwan",
+      "Graduate Institute of Injury Prevention and Control, College of Public Health, Taipei Medical University, Taipei 110, Taiwan"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Emergency Medicine, Taipei Medical University Hospital, Taipei 110, Taiwan",
+       "institution_ids": [
+        "https://openalex.org/I2802331550"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Graduate Institute of Injury Prevention and Control, College of Public Health, Taipei Medical University, Taipei 110, Taiwan",
+       "institution_ids": [
+        "https://openalex.org/I47519274"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5068944473",
+      "display_name": "Chih‐Wei Pai",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-3143-2685",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-3143-2685"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I47519274",
+       "display_name": "Taipei Medical University",
+       "ror": "https://ror.org/05031qk94",
+       "country_code": "TW",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I47519274"
+       ]
+      }
+     ],
+     "countries": [
+      "TW"
+     ],
+     "is_corresponding": true,
+     "contributor_roles": [],
+     "raw_author_name": "Chih-Wei Pai",
+     "raw_affiliation_strings": [
+      "Graduate Institute of Injury Prevention and Control, College of Public Health, Taipei Medical University, Taipei 110, Taiwan"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Graduate Institute of Injury Prevention and Control, College of Public Health, Taipei Medical University, Taipei 110, Taiwan",
+       "institution_ids": [
+        "https://openalex.org/I47519274"
+       ]
+      }
+     ]
+    }
+   ],
+   "type": "article"
+  },
+  {
+   "id": "https://openalex.org/W4412154248",
+   "doi": "https://doi.org/10.21203/rs.3.rs-6737915/v1",
+   "display_name": "Cultural \"Surrogate\": The Playful and Fearful Engagement with Ghosts in Festival Rituals of Contemporary Chinese Youth",
+   "publication_year": 2025,
+   "primary_location": {
+    "id": "doi:10.21203/rs.3.rs-6737915/v1",
+    "doi": "https://doi.org/10.21203/rs.3.rs-6737915/v1",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.21203/rs.3.rs-6737915/v1",
+    "pdf_url": "https://www.researchsquare.com/article/rs-6737915/latest.pdf",
+    "source": {
+     "id": "https://openalex.org/S4306525896",
+     "display_name": "Research Square",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": null,
+     "host_organization_name": null,
+     "host_organization_lineage": [],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": "Research Square",
+    "raw_type": "posted-content"
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": null,
+      "display_name": "Jia Jing",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I105991555",
+       "display_name": "Jingdezhen Ceramic Institute",
+       "ror": "https://ror.org/01d0jcz74",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I105991555"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Jia Jing",
+     "raw_affiliation_strings": [
+      "Jingdezhen Ceramic Institute"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Jingdezhen Ceramic Institute",
+       "institution_ids": [
+        "https://openalex.org/I105991555"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": null,
+      "display_name": "Yang Yuxiang",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I12393601",
+       "display_name": "Huaihua University",
+       "ror": "https://ror.org/04zn6xq74",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I12393601"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": true,
+     "contributor_roles": [],
+     "raw_author_name": "Yang Yuxiang",
+     "raw_affiliation_strings": [
+      "Huaihua University"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Huaihua University",
+       "institution_ids": [
+        "https://openalex.org/I12393601"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5100441008",
+      "display_name": "Beibei Zhang",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-7022-5403",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-7022-5403"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I105991555",
+       "display_name": "Jingdezhen Ceramic Institute",
+       "ror": "https://ror.org/01d0jcz74",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I105991555"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Zhang Beibei",
+     "raw_affiliation_strings": [
+      "Jingdezhen Ceramic Institute"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Jingdezhen Ceramic Institute",
+       "institution_ids": [
+        "https://openalex.org/I105991555"
+       ]
+      }
+     ]
+    }
+   ],
+   "type": "preprint"
+  },
+  {
+   "id": "https://openalex.org/W3146862545",
+   "doi": "https://doi.org/10.1080/23293691.2021.1901519",
+   "display_name": "Does Interest in Sex Peak at Mid-Cycle in Ovulatory Menstrual Cycles of Healthy, Community Dwelling Women? An 11-Month Prospective Observational Study",
+   "publication_year": 2021,
+   "primary_location": {
+    "id": "doi:10.1080/23293691.2021.1901519",
+    "doi": "https://doi.org/10.1080/23293691.2021.1901519",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1080/23293691.2021.1901519",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4210194482",
+     "display_name": "Women s Reproductive Health",
+     "issn_l": "2329-3691",
+     "issn": [
+      "2329-3691",
+      "2329-3713"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "jufo-1",
+      "norway-1",
+      "poland-20",
+      "russia-white-list-4"
+     ],
+     "host_organization": "https://openalex.org/P4310320547",
+     "host_organization_name": "Taylor & Francis",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320547",
+      "https://openalex.org/P4310320449"
+     ],
+     "host_organization_lineage_names": [
+      "Taylor & Francis",
+      "Informa"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Women's Reproductive Health",
+    "raw_type": "journal-article"
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5013629945",
+      "display_name": "Allison B. Macbeth",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I141945490",
+       "display_name": "University of British Columbia",
+       "ror": "https://ror.org/03rmrcq20",
+       "country_code": "CA",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I141945490"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4405266928",
+       "display_name": "Centre for Menstrual Cycle and Ovulation Research",
+       "ror": "https://ror.org/00cb87836",
+       "country_code": "CA",
+       "type": "other",
+       "lineage": [
+        "https://openalex.org/I4405266928"
+       ]
+      }
+     ],
+     "countries": [
+      "CA"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Allison B. Macbeth",
+     "raw_affiliation_strings": [
+      "Centre for Menstrual Cycle and Ovulation Research, University of British Columbia, Vancouver, Canada"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Centre for Menstrual Cycle and Ovulation Research, University of British Columbia, Vancouver, Canada",
+       "institution_ids": [
+        "https://openalex.org/I141945490",
+        "https://openalex.org/I4405266928"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5006215096",
+      "display_name": "Azita Goshtasebi",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I141945490",
+       "display_name": "University of British Columbia",
+       "ror": "https://ror.org/03rmrcq20",
+       "country_code": "CA",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I141945490"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4210142429",
+       "display_name": "Women's Health Research Institute",
+       "ror": "https://ror.org/0455vfz21",
+       "country_code": "CA",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I4210142429"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4405266928",
+       "display_name": "Centre for Menstrual Cycle and Ovulation Research",
+       "ror": "https://ror.org/00cb87836",
+       "country_code": "CA",
+       "type": "other",
+       "lineage": [
+        "https://openalex.org/I4405266928"
+       ]
+      }
+     ],
+     "countries": [
+      "CA"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Azita Goshtasebi",
+     "raw_affiliation_strings": [
+      "BC Women’s Health Research Institute, Vancouver, Canada",
+      "Centre for Menstrual Cycle and Ovulation Research, Department of Medicine, Division of Endocrinology and Metabolism, University of British Columbia, Vancouver, Canada"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "BC Women’s Health Research Institute, Vancouver, Canada",
+       "institution_ids": [
+        "https://openalex.org/I4210142429"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Centre for Menstrual Cycle and Ovulation Research, Department of Medicine, Division of Endocrinology and Metabolism, University of British Columbia, Vancouver, Canada",
+       "institution_ids": [
+        "https://openalex.org/I141945490",
+        "https://openalex.org/I4405266928"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5110040847",
+      "display_name": "G. William Mercer",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0001-6108-7478",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-6108-7478"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I141945490",
+       "display_name": "University of British Columbia",
+       "ror": "https://ror.org/03rmrcq20",
+       "country_code": "CA",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I141945490"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4405266928",
+       "display_name": "Centre for Menstrual Cycle and Ovulation Research",
+       "ror": "https://ror.org/00cb87836",
+       "country_code": "CA",
+       "type": "other",
+       "lineage": [
+        "https://openalex.org/I4405266928"
+       ]
+      }
+     ],
+     "countries": [
+      "CA"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "G. William Mercer",
+     "raw_affiliation_strings": [
+      "Centre for Menstrual Cycle and Ovulation Research, University of British Columbia, Vancouver, Canada"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Centre for Menstrual Cycle and Ovulation Research, University of British Columbia, Vancouver, Canada",
+       "institution_ids": [
+        "https://openalex.org/I141945490",
+        "https://openalex.org/I4405266928"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5027489501",
+      "display_name": "Jerilynn C. Prior",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-3232-0597",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-3232-0597"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I141945490",
+       "display_name": "University of British Columbia",
+       "ror": "https://ror.org/03rmrcq20",
+       "country_code": "CA",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I141945490"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4210142429",
+       "display_name": "Women's Health Research Institute",
+       "ror": "https://ror.org/0455vfz21",
+       "country_code": "CA",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I4210142429"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4405266928",
+       "display_name": "Centre for Menstrual Cycle and Ovulation Research",
+       "ror": "https://ror.org/00cb87836",
+       "country_code": "CA",
+       "type": "other",
+       "lineage": [
+        "https://openalex.org/I4405266928"
+       ]
+      }
+     ],
+     "countries": [
+      "CA"
+     ],
+     "is_corresponding": true,
+     "contributor_roles": [],
+     "raw_author_name": "Jerilynn C. Prior",
+     "raw_affiliation_strings": [
+      "BC Women’s Health Research Institute, Vancouver, Canada",
+      "Centre for Menstrual Cycle and Ovulation Research, University of British Columbia, Vancouver, Canada",
+      "Division of Endocrinology, Department of Medicine, University of British Columbia, Vancouver, Canada",
+      "School of Population and Public Health, University of British Columbia, Vancouver, Canada"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0003-3232-0597",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "BC Women’s Health Research Institute, Vancouver, Canada",
+       "institution_ids": [
+        "https://openalex.org/I4210142429"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Centre for Menstrual Cycle and Ovulation Research, University of British Columbia, Vancouver, Canada",
+       "institution_ids": [
+        "https://openalex.org/I141945490",
+        "https://openalex.org/I4405266928"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Division of Endocrinology, Department of Medicine, University of British Columbia, Vancouver, Canada",
+       "institution_ids": [
+        "https://openalex.org/I141945490"
+       ]
+      },
+      {
+       "raw_affiliation_string": "School of Population and Public Health, University of British Columbia, Vancouver, Canada",
+       "institution_ids": [
+        "https://openalex.org/I141945490"
+       ]
+      }
+     ]
+    }
+   ],
+   "type": "article"
+  },
+  {
+   "id": "https://openalex.org/W3197222598",
+   "doi": "https://doi.org/10.3390/ijerph18179093",
+   "display_name": "Pediatric Traffic Injuries on Halloween in the United Kingdom: Prevalence and Injury Severity",
+   "publication_year": 2021,
+   "primary_location": {
+    "id": "doi:10.3390/ijerph18179093",
+    "doi": "https://doi.org/10.3390/ijerph18179093",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.3390/ijerph18179093",
+    "pdf_url": "https://www.mdpi.com/1660-4601/18/17/9093/pdf?version=1630149351",
+    "source": {
+     "id": "https://openalex.org/S15239247",
+     "display_name": "International Journal of Environmental Research and Public Health",
+     "issn_l": "1660-4601",
+     "issn": [
+      "1660-4601",
+      "1661-7827"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "erih-plus",
+      "medline",
+      "norway-1",
+      "poland-20",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310310987",
+     "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310310987"
+     ],
+     "host_organization_lineage_names": [
+      "Multidisciplinary Digital Publishing Institute"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "International Journal of Environmental Research and Public Health",
+    "raw_type": "journal-article"
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5030380858",
+      "display_name": "Li-Min Hsu",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0001-7499-1108",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-7499-1108"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4210131804",
+       "display_name": "National Taiwan University Hospital",
+       "ror": "https://ror.org/03nteze27",
+       "country_code": "TW",
+       "type": "healthcare",
+       "lineage": [
+        "https://openalex.org/I4210131804"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I47519274",
+       "display_name": "Taipei Medical University",
+       "ror": "https://ror.org/05031qk94",
+       "country_code": "TW",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I47519274"
+       ]
+      }
+     ],
+     "countries": [
+      "TW"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [
+      {
+       "id": "https://openalex.org/contributor-roles/conceptualization",
+       "display_name": "Conceptualization"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/data-curation",
+       "display_name": "Data curation"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/formal-analysis",
+       "display_name": "Formal analysis"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/methodology",
+       "display_name": "Methodology"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/writing-original-draft",
+       "display_name": "Writing – original draft"
+      }
+     ],
+     "raw_author_name": "Li-Min Hsu",
+     "raw_affiliation_strings": [
+      "Department of Surgery and Traumatology, National Taiwan University Hospital, Taipei 100, Taiwan",
+      "Graduate Institute of Injury Prevention and Control, College of Public Health, Taipei Medical University, Taipei 110, Taiwan"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Surgery and Traumatology, National Taiwan University Hospital, Taipei 100, Taiwan",
+       "institution_ids": [
+        "https://openalex.org/I4210131804"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Graduate Institute of Injury Prevention and Control, College of Public Health, Taipei Medical University, Taipei 110, Taiwan",
+       "institution_ids": [
+        "https://openalex.org/I47519274"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5019015403",
+      "display_name": "Bayu Satria Wiratama",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0001-9965-778X",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-9965-778X"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I165230279",
+       "display_name": "Universitas Gadjah Mada",
+       "ror": "https://ror.org/03ke6d638",
+       "country_code": "ID",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I165230279"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I47519274",
+       "display_name": "Taipei Medical University",
+       "ror": "https://ror.org/05031qk94",
+       "country_code": "TW",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I47519274"
+       ]
+      }
+     ],
+     "countries": [
+      "ID",
+      "TW"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [
+      {
+       "id": "https://openalex.org/contributor-roles/conceptualization",
+       "display_name": "Conceptualization"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/data-curation",
+       "display_name": "Data curation"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/formal-analysis",
+       "display_name": "Formal analysis"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/methodology",
+       "display_name": "Methodology"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/writing-original-draft",
+       "display_name": "Writing – original draft"
+      }
+     ],
+     "raw_author_name": "Bayu Satria Wiratama",
+     "raw_affiliation_strings": [
+      "Department of Epidemiology, Biostatistics and Population Health, Faculty of Medicine, Public Health and Nursing, Universitas Gadjah Mada, Yogyakarta City 55281, Indonesia",
+      "Graduate Institute of Injury Prevention and Control, College of Public Health, Taipei Medical University, Taipei 110, Taiwan"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0001-9965-778X",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Epidemiology, Biostatistics and Population Health, Faculty of Medicine, Public Health and Nursing, Universitas Gadjah Mada, Yogyakarta City 55281, Indonesia",
+       "institution_ids": [
+        "https://openalex.org/I165230279"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Graduate Institute of Injury Prevention and Control, College of Public Health, Taipei Medical University, Taipei 110, Taiwan",
+       "institution_ids": [
+        "https://openalex.org/I47519274"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5002152884",
+      "display_name": "Ping‐Ling Chen",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-2724-1739",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-2724-1739"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I47519274",
+       "display_name": "Taipei Medical University",
+       "ror": "https://ror.org/05031qk94",
+       "country_code": "TW",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I47519274"
+       ]
+      }
+     ],
+     "countries": [
+      "TW"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [
+      {
+       "id": "https://openalex.org/contributor-roles/conceptualization",
+       "display_name": "Conceptualization"
+      }
+     ],
+     "raw_author_name": "Ping-Ling Chen",
+     "raw_affiliation_strings": [
+      "Graduate Institute of Injury Prevention and Control, College of Public Health, Taipei Medical University, Taipei 110, Taiwan"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Graduate Institute of Injury Prevention and Control, College of Public Health, Taipei Medical University, Taipei 110, Taiwan",
+       "institution_ids": [
+        "https://openalex.org/I47519274"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5103203875",
+      "display_name": "Wafaa Shoukry Saleh",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0001-6552-2318",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-6552-2318"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I251738",
+       "display_name": "Edinburgh Napier University",
+       "ror": "https://ror.org/03zjvnn91",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I251738"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [
+      {
+       "id": "https://openalex.org/contributor-roles/conceptualization",
+       "display_name": "Conceptualization"
+      }
+     ],
+     "raw_author_name": "Wafaa Saleh",
+     "raw_affiliation_strings": [
+      "Transport Research Institute, Edinburgh Napier University, Scotland EH11 4DY, UK"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Transport Research Institute, Edinburgh Napier University, Scotland EH11 4DY, UK",
+       "institution_ids": [
+        "https://openalex.org/I251738"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5035734409",
+      "display_name": "Hui-An Lin",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-0661-173X",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-0661-173X"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I2802331550",
+       "display_name": "Taipei Medical University Hospital",
+       "ror": "https://ror.org/03k0md330",
+       "country_code": "TW",
+       "type": "healthcare",
+       "lineage": [
+        "https://openalex.org/I2802331550"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I47519274",
+       "display_name": "Taipei Medical University",
+       "ror": "https://ror.org/05031qk94",
+       "country_code": "TW",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I47519274"
+       ]
+      }
+     ],
+     "countries": [
+      "TW"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [
+      {
+       "id": "https://openalex.org/contributor-roles/conceptualization",
+       "display_name": "Conceptualization"
+      }
+     ],
+     "raw_author_name": "Hui-An Lin",
+     "raw_affiliation_strings": [
+      "Department of Emergency Medicine, Taipei Medical University Hospital, Taipei 110, Taiwan",
+      "Graduate Institute of Injury Prevention and Control, College of Public Health, Taipei Medical University, Taipei 110, Taiwan"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Emergency Medicine, Taipei Medical University Hospital, Taipei 110, Taiwan",
+       "institution_ids": [
+        "https://openalex.org/I2802331550"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Graduate Institute of Injury Prevention and Control, College of Public Health, Taipei Medical University, Taipei 110, Taiwan",
+       "institution_ids": [
+        "https://openalex.org/I47519274"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5068944473",
+      "display_name": "Chih‐Wei Pai",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-3143-2685",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-3143-2685"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I47519274",
+       "display_name": "Taipei Medical University",
+       "ror": "https://ror.org/05031qk94",
+       "country_code": "TW",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I47519274"
+       ]
+      }
+     ],
+     "countries": [
+      "TW"
+     ],
+     "is_corresponding": true,
+     "contributor_roles": [
+      {
+       "id": "https://openalex.org/contributor-roles/conceptualization",
+       "display_name": "Conceptualization"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/supervision",
+       "display_name": "Supervision"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/writing-review-editing",
+       "display_name": "Writing – review & editing"
+      }
+     ],
+     "raw_author_name": "Chih-Wei Pai",
+     "raw_affiliation_strings": [
+      "Graduate Institute of Injury Prevention and Control, College of Public Health, Taipei Medical University, Taipei 110, Taiwan"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Graduate Institute of Injury Prevention and Control, College of Public Health, Taipei Medical University, Taipei 110, Taiwan",
+       "institution_ids": [
+        "https://openalex.org/I47519274"
+       ]
+      }
+     ]
+    }
+   ],
+   "type": "article"
+  },
+  {
+   "id": "https://openalex.org/W3097934962",
+   "doi": "https://doi.org/10.1016/j.puhe.2020.10.014",
+   "display_name": "Risk of preventable injuries associated with Halloween",
+   "publication_year": 2020,
+   "primary_location": {
+    "id": "doi:10.1016/j.puhe.2020.10.014",
+    "doi": "https://doi.org/10.1016/j.puhe.2020.10.014",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1016/j.puhe.2020.10.014",
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S003335062030456X/pdf",
+    "source": {
+     "id": "https://openalex.org/S11097115",
+     "display_name": "Public Health",
+     "issn_l": "0033-3506",
+     "issn": [
+      "0033-3506",
+      "1476-5616"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-d",
+      "doyens",
+      "fnege-4",
+      "jufo-1",
+      "ki-jl-1",
+      "medline",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Public Health",
+    "raw_type": "journal-article"
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5031575770",
+      "display_name": "Hanxin Zhang",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0001-5069-634X",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-5069-634X"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I40347166",
+       "display_name": "University of Chicago",
+       "ror": "https://ror.org/024mw5h28",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I40347166"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "H. Zhang",
+     "raw_affiliation_strings": [
+      "Committee on Genetics, Genomics and Systems Biology, The University of Chicago, Chicago, IL, 60637, USA; Department of Medicine, Section of Computational Biomedicine and Biomedical Data Science, The University of Chicago, Chicago, IL, 60637, USA",
+      "Committee on Genetics, Genomics and Systems Biology, The University of Chicago, Chicago, IL, 60637, USA",
+      "Department of Medicine, Section of Computational Biomedicine and Biomedical Data Science, The University of Chicago, Chicago, IL, 60637, USA"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0001-5069-634X",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Committee on Genetics, Genomics and Systems Biology, The University of Chicago, Chicago, IL, 60637, USA; Department of Medicine, Section of Computational Biomedicine and Biomedical Data Science, The University of Chicago, Chicago, IL, 60637, USA",
+       "institution_ids": [
+        "https://openalex.org/I40347166"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Committee on Genetics, Genomics and Systems Biology, The University of Chicago, Chicago, IL, 60637, USA",
+       "institution_ids": [
+        "https://openalex.org/I40347166"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Department of Medicine, Section of Computational Biomedicine and Biomedical Data Science, The University of Chicago, Chicago, IL, 60637, USA",
+       "institution_ids": [
+        "https://openalex.org/I40347166"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5068731764",
+      "display_name": "Atif Ali Khan",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-6006-2620",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-6006-2620"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I40347166",
+       "display_name": "University of Chicago",
+       "ror": "https://ror.org/024mw5h28",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I40347166"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": true,
+     "contributor_roles": [],
+     "raw_author_name": "A. Khan",
+     "raw_affiliation_strings": [
+      "Department of Medicine, Section of Computational Biomedicine and Biomedical Data Science, The University of Chicago, Chicago, IL, 60637, USA. Electronic address: atifkhan@uchicago.edu",
+      "Department of Medicine, Section of Computational Biomedicine and Biomedical Data Science, The University of Chicago, Chicago, IL, 60637, USA"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0002-6006-2620",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Medicine, Section of Computational Biomedicine and Biomedical Data Science, The University of Chicago, Chicago, IL, 60637, USA. Electronic address: atifkhan@uchicago.edu",
+       "institution_ids": [
+        "https://openalex.org/I40347166"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Department of Medicine, Section of Computational Biomedicine and Biomedical Data Science, The University of Chicago, Chicago, IL, 60637, USA",
+       "institution_ids": [
+        "https://openalex.org/I40347166"
+       ]
+      }
+     ]
+    }
+   ],
+   "type": "article"
+  },
+  {
+   "id": "https://openalex.org/W4404262239",
+   "doi": "https://doi.org/10.59273/ajfe.v2i1.8431",
+   "display_name": "Road traffic injuries and fatalities in Dominican Republic, 2017-2021: a neglected epidemic",
+   "publication_year": 2024,
+   "primary_location": {
+    "id": "doi:10.59273/ajfe.v2i1.8431",
+    "doi": "https://doi.org/10.59273/ajfe.v2i1.8431",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.59273/ajfe.v2i1.8431",
+    "pdf_url": "https://fieldepidemiology.org/index.php/ajfe/article/download/8431/8237",
+    "source": {
+     "id": "https://openalex.org/S4387290900",
+     "display_name": "American Journal of Field Epidemiology",
+     "issn_l": "2837-3405",
+     "issn": [
+      "2837-3405"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I4405266605",
+     "host_organization_name": "American Field Epidemiology Association",
+     "host_organization_lineage": [
+      "https://openalex.org/I4405266605"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "journal"
+    },
+    "license": "cc-by-nc-nd",
+    "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "American Journal of Field Epidemiology",
+    "raw_type": "journal-article"
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": null,
+      "display_name": "Pilar Gil",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I182083151",
+       "display_name": "Universidad Rey Juan Carlos",
+       "ror": "https://ror.org/01v5cv687",
+       "country_code": "ES",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I182083151"
+       ]
+      }
+     ],
+     "countries": [
+      "ES"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Pilar Gil",
+     "raw_affiliation_strings": [
+      "Universidad Rey Juan Carlos"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Universidad Rey Juan Carlos",
+       "institution_ids": [
+        "https://openalex.org/I182083151"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5029260342",
+      "display_name": "Manuel Emilio Colome Hidalgo",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-4562-6491",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-4562-6491"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Manuel Colomé-Hidalgo",
+     "raw_affiliation_strings": [
+      "Hospital Pediátrico Dr. Hugo Mendoza"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0002-4562-6491",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Hospital Pediátrico Dr. Hugo Mendoza",
+       "institution_ids": []
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5002523838",
+      "display_name": "Ángel Gil de Miguel",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-1295-7101",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-1295-7101"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I182083151",
+       "display_name": "Universidad Rey Juan Carlos",
+       "ror": "https://ror.org/01v5cv687",
+       "country_code": "ES",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I182083151"
+       ]
+      }
+     ],
+     "countries": [
+      "ES"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Angel Gil",
+     "raw_affiliation_strings": [
+      "Universidad Rey Juan Carlos"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0003-1295-7101",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Universidad Rey Juan Carlos",
+       "institution_ids": [
+        "https://openalex.org/I182083151"
+       ]
+      }
+     ]
+    }
+   ],
+   "type": "article"
+  },
+  {
+   "id": "https://openalex.org/W4405172938",
+   "doi": "https://doi.org/10.3386/w33232",
+   "display_name": "Halloween, ADHD, and Subjectivity in Medical Diagnosis",
+   "publication_year": 2024,
+   "primary_location": {
+    "id": "doi:10.3386/w33232",
+    "doi": "https://doi.org/10.3386/w33232",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.3386/w33232",
+    "pdf_url": "https://doi.org/10.3386/w33232",
+    "source": {
+     "id": "https://openalex.org/S2809516038",
+     "display_name": "National Bureau of Economic Research",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/P4322614461",
+     "host_organization_name": "National Bureau of Economic Research",
+     "host_organization_lineage": [
+      "https://openalex.org/P4322614461"
+     ],
+     "host_organization_lineage_names": [
+      "National Bureau of Economic Research"
+     ],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "National Bureau of Economic Research",
+    "raw_type": "report"
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5041669786",
+      "display_name": "Christopher M. Worsham",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-1611-6871",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-1611-6871"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I136199984",
+       "display_name": "Harvard University",
+       "ror": "https://ror.org/03vek6s52",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I136199984"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": true,
+     "contributor_roles": [],
+     "raw_author_name": "Christopher Worsham",
+     "raw_affiliation_strings": [
+      "Harvard Medical School Department of Health Care Policy 180 Longwood Ave. Boston, MA 02115"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Harvard Medical School Department of Health Care Policy 180 Longwood Ave. Boston, MA 02115",
+       "institution_ids": [
+        "https://openalex.org/I136199984"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5067946852",
+      "display_name": "Charles F. Bray",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-1044-9528",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-1044-9528"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I136199984",
+       "display_name": "Harvard University",
+       "ror": "https://ror.org/03vek6s52",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I136199984"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Charles Bray",
+     "raw_affiliation_strings": [
+      "Harvard Medical School Department of Health Care Policy 180 Longwood Avenue Boston, MA 02115",
+      "Department of Health Care Policy Harvard Medical School 180 Longwood Avenue Boston, MA 02115"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Harvard Medical School Department of Health Care Policy 180 Longwood Avenue Boston, MA 02115",
+       "institution_ids": [
+        "https://openalex.org/I136199984"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Department of Health Care Policy Harvard Medical School 180 Longwood Avenue Boston, MA 02115",
+       "institution_ids": [
+        "https://openalex.org/I136199984"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5053124245",
+      "display_name": "Anupam Bapu Jena",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-9734-5122",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-9734-5122"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I1321305853",
+       "display_name": "National Bureau of Economic Research",
+       "ror": "https://ror.org/04grmx538",
+       "country_code": "US",
+       "type": "nonprofit",
+       "lineage": [
+        "https://openalex.org/I1321305853"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I136199984",
+       "display_name": "Harvard University",
+       "ror": "https://ror.org/03vek6s52",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I136199984"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Anupam Jena",
+     "raw_affiliation_strings": [
+      "Department of Health Care Policy Harvard Medical School 180 Longwood Avenue Boston, MA 02115",
+      "NATIONAL BUREAU OF ECONOMIC RESEARCH 1050 Massachusetts Avenue Cambridge, MA 02138",
+      "Harvard Medical School Department of Health Care Policy 180 Longwood Avenue Boston, MA 02115"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Health Care Policy Harvard Medical School 180 Longwood Avenue Boston, MA 02115",
+       "institution_ids": [
+        "https://openalex.org/I136199984"
+       ]
+      },
+      {
+       "raw_affiliation_string": "NATIONAL BUREAU OF ECONOMIC RESEARCH 1050 Massachusetts Avenue Cambridge, MA 02138",
+       "institution_ids": [
+        "https://openalex.org/I1321305853"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Harvard Medical School Department of Health Care Policy 180 Longwood Avenue Boston, MA 02115",
+       "institution_ids": [
+        "https://openalex.org/I136199984"
+       ]
+      }
+     ]
+    }
+   ],
+   "type": "report"
+  },
+  {
+   "id": "https://openalex.org/W2918235406",
+   "doi": "https://doi.org/10.1001/jamapediatrics.2019.0076",
+   "display_name": "Bubble-Wrapping Halloween",
+   "publication_year": 2019,
+   "primary_location": {
+    "id": "doi:10.1001/jamapediatrics.2019.0076",
+    "doi": "https://doi.org/10.1001/jamapediatrics.2019.0076",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1001/jamapediatrics.2019.0076",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4210192535",
+     "display_name": "Archives of Pediatrics and Adolescent Medicine",
+     "issn_l": "1072-4710",
+     "issn": [
+      "1072-4710",
+      "1538-3628",
+      "2168-6203",
+      "2168-6211"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-a",
+      "doyens",
+      "jufo-3",
+      "ki-jl-3",
+      "medline",
+      "norway-2",
+      "poland-200",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320259",
+     "host_organization_name": "American Medical Association",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320259"
+     ],
+     "host_organization_lineage_names": [
+      "American Medical Association"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "JAMA Pediatrics",
+    "raw_type": "journal-article"
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5051317050",
+      "display_name": "Niko Yiannakoulias",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-3443-1071",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-3443-1071"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I98251732",
+       "display_name": "McMaster University",
+       "ror": "https://ror.org/02fa3aq29",
+       "country_code": "CA",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I98251732"
+       ]
+      }
+     ],
+     "countries": [
+      "CA"
+     ],
+     "is_corresponding": true,
+     "contributor_roles": [],
+     "raw_author_name": "Niko Yiannakoulias",
+     "raw_affiliation_strings": [
+      "School of Geography and Earth Sciences, McMaster University, Hamilton, Ontario, Canada"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Geography and Earth Sciences, McMaster University, Hamilton, Ontario, Canada",
+       "institution_ids": [
+        "https://openalex.org/I98251732"
+       ]
+      }
+     ]
+    }
+   ],
+   "type": "article"
+  },
+  {
+   "id": "https://openalex.org/W2919384501",
+   "doi": "https://doi.org/10.1001/jamapediatrics.2019.0088",
+   "display_name": "Bubble-Wrapping Halloween—Reply",
+   "publication_year": 2019,
+   "primary_location": {
+    "id": "doi:10.1001/jamapediatrics.2019.0088",
+    "doi": "https://doi.org/10.1001/jamapediatrics.2019.0088",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1001/jamapediatrics.2019.0088",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4210192535",
+     "display_name": "Archives of Pediatrics and Adolescent Medicine",
+     "issn_l": "1072-4710",
+     "issn": [
+      "1072-4710",
+      "1538-3628",
+      "2168-6203",
+      "2168-6211"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-a",
+      "doyens",
+      "jufo-3",
+      "ki-jl-3",
+      "medline",
+      "norway-2",
+      "poland-200",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320259",
+     "host_organization_name": "American Medical Association",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320259"
+     ],
+     "host_organization_lineage_names": [
+      "American Medical Association"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "JAMA Pediatrics",
+    "raw_type": "journal-article"
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5033146191",
+      "display_name": "John A. Staples",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-1397-1503",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-1397-1503"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I141945490",
+       "display_name": "University of British Columbia",
+       "ror": "https://ror.org/03rmrcq20",
+       "country_code": "CA",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I141945490"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4210136948",
+       "display_name": "Centre for Advancing Health Outcomes",
+       "ror": "https://ror.org/04g6gva85",
+       "country_code": "CA",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I141945490",
+        "https://openalex.org/I4210133496",
+        "https://openalex.org/I4210136948"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4405287072",
+       "display_name": "Centre for Clinical Epidemiology & Evaluation",
+       "ror": "https://ror.org/041qehx75",
+       "country_code": "CA",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I141074466",
+        "https://openalex.org/I4210150180",
+        "https://openalex.org/I4405287072"
+       ]
+      }
+     ],
+     "countries": [
+      "CA"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "John A. Staples",
+     "raw_affiliation_strings": [
+      "Centre for Clinical Epidemiology & Evaluation, Vancouver, British Columbia, Canada",
+      "Centre for Health Evaluation & Outcome Sciences, Vancouver, British Columbia, Canada",
+      "Department of Medicine, University of British Columbia, Vancouver, British Columbia, Canada"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Centre for Clinical Epidemiology & Evaluation, Vancouver, British Columbia, Canada",
+       "institution_ids": [
+        "https://openalex.org/I4405287072"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Centre for Health Evaluation & Outcome Sciences, Vancouver, British Columbia, Canada",
+       "institution_ids": [
+        "https://openalex.org/I4210136948"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Department of Medicine, University of British Columbia, Vancouver, British Columbia, Canada",
+       "institution_ids": [
+        "https://openalex.org/I141945490"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5077888132",
+      "display_name": "Candace Yip",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I141945490",
+       "display_name": "University of British Columbia",
+       "ror": "https://ror.org/03rmrcq20",
+       "country_code": "CA",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I141945490"
+       ]
+      }
+     ],
+     "countries": [
+      "CA"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Candace Yip",
+     "raw_affiliation_strings": [
+      "Faculty of Science, University of British Columbia, Vancouver, British Columbia, Canada"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Faculty of Science, University of British Columbia, Vancouver, British Columbia, Canada",
+       "institution_ids": [
+        "https://openalex.org/I141945490"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5053499906",
+      "display_name": "Donald A. Redelmeier",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-4147-3544",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-4147-3544"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I185261750",
+       "display_name": "University of Toronto",
+       "ror": "https://ror.org/03dbr7087",
+       "country_code": "CA",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I185261750"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4391768120",
+       "display_name": "Sunnybrook Research Institute",
+       "ror": "https://ror.org/05n0tzs53",
+       "country_code": "CA",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I1323843004",
+        "https://openalex.org/I185261750",
+        "https://openalex.org/I4391768120"
+       ]
+      }
+     ],
+     "countries": [
+      "CA"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Donald A. Redelmeier",
+     "raw_affiliation_strings": [
+      "Department of Medicine, University of Toronto, Toronto, Ontario, Canada",
+      "Evaluative Clinical Sciences, Sunnybrook Research Institute, Toronto, Ontario, Canada"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Medicine, University of Toronto, Toronto, Ontario, Canada",
+       "institution_ids": [
+        "https://openalex.org/I185261750"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Evaluative Clinical Sciences, Sunnybrook Research Institute, Toronto, Ontario, Canada",
+       "institution_ids": [
+        "https://openalex.org/I4391768120"
+       ]
+      }
+     ]
+    }
+   ],
+   "type": "article"
+  },
+  {
+   "id": "https://openalex.org/W4200424980",
+   "doi": "https://doi.org/10.1016/j.acvd.2021.10.011",
+   "display_name": "Halloween and myocardial infarction: A case-crossover study",
+   "publication_year": 2021,
+   "primary_location": {
+    "id": "doi:10.1016/j.acvd.2021.10.011",
+    "doi": "https://doi.org/10.1016/j.acvd.2021.10.011",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1016/j.acvd.2021.10.011",
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S1875213621002187/pdf",
+    "source": {
+     "id": "https://openalex.org/S174489444",
+     "display_name": "Archives of cardiovascular diseases",
+     "issn_l": "1875-2128",
+     "issn": [
+      "1875-2128",
+      "1875-2136"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-d",
+      "doyens",
+      "jufo-1",
+      "ki-jl-1",
+      "medline",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-2"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Archives of Cardiovascular Diseases",
+    "raw_type": "journal-article"
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5062902281",
+      "display_name": "Nathalie Auger",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-2412-0459",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-2412-0459"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4210095493",
+       "display_name": "Institut National de Santé Publique du Québec",
+       "ror": "https://ror.org/00kv63439",
+       "country_code": "CA",
+       "type": "government",
+       "lineage": [
+        "https://openalex.org/I2801902503",
+        "https://openalex.org/I4210095493",
+        "https://openalex.org/I4210139015"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I5023651",
+       "display_name": "McGill University",
+       "ror": "https://ror.org/01pxwe438",
+       "country_code": "CA",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I5023651"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I70931966",
+       "display_name": "Université de Montréal",
+       "ror": "https://ror.org/0161xgx34",
+       "country_code": "CA",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I70931966"
+       ]
+      }
+     ],
+     "countries": [
+      "CA"
+     ],
+     "is_corresponding": true,
+     "contributor_roles": [],
+     "raw_author_name": "Nathalie Auger",
+     "raw_affiliation_strings": [
+      "University of Montreal Hospital Research Centre, H2X 0A9, Montreal, QC, Canada; Institut national de santé publique du Québec, H2P 1E2, Montreal, QC, Canada; Department of Social and Preventive Medicine, School of Public Health, University of Montreal, H3N 1X9, Montreal, QC, Canada; Department of Epidemiology, Biostatistics, and Occupational Health, McGill University, H3A 1A2, Montreal, QC, Canada. Electronic address: nathalie.auger@inspq.qc.ca",
+      "Department of Epidemiology, Biostatistics, and Occupational Health, McGill University, H3A 1A2, Montreal, QC, Canada",
+      "Department of Social and Preventive Medicine, School of Public Health, University of Montreal, H3N 1X9, Montreal, QC, Canada",
+      "Institut national de santé publique du Québec, H2P 1E2, Montreal, QC, Canada",
+      "University of Montreal Hospital Research Centre, H2X 0A9, Montreal, QC, Canada"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "University of Montreal Hospital Research Centre, H2X 0A9, Montreal, QC, Canada; Institut national de santé publique du Québec, H2P 1E2, Montreal, QC, Canada; Department of Social and Preventive Medicine, School of Public Health, University of Montreal, H3N 1X9, Montreal, QC, Canada; Department of Epidemiology, Biostatistics, and Occupational Health, McGill University, H3A 1A2, Montreal, QC, Canada. Electronic address: nathalie.auger@inspq.qc.ca",
+       "institution_ids": [
+        "https://openalex.org/I4210095493",
+        "https://openalex.org/I5023651",
+        "https://openalex.org/I70931966"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Department of Epidemiology, Biostatistics, and Occupational Health, McGill University, H3A 1A2, Montreal, QC, Canada",
+       "institution_ids": [
+        "https://openalex.org/I5023651"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Department of Social and Preventive Medicine, School of Public Health, University of Montreal, H3N 1X9, Montreal, QC, Canada",
+       "institution_ids": [
+        "https://openalex.org/I70931966"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Institut national de santé publique du Québec, H2P 1E2, Montreal, QC, Canada",
+       "institution_ids": [
+        "https://openalex.org/I4210095493"
+       ]
+      },
+      {
+       "raw_affiliation_string": "University of Montreal Hospital Research Centre, H2X 0A9, Montreal, QC, Canada",
+       "institution_ids": []
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5057924790",
+      "display_name": "Marianne Bilodeau‐Bertrand",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-9072-8796",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-9072-8796"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4210095493",
+       "display_name": "Institut National de Santé Publique du Québec",
+       "ror": "https://ror.org/00kv63439",
+       "country_code": "CA",
+       "type": "government",
+       "lineage": [
+        "https://openalex.org/I2801902503",
+        "https://openalex.org/I4210095493",
+        "https://openalex.org/I4210139015"
+       ]
+      }
+     ],
+     "countries": [
+      "CA"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Marianne Bilodeau-Bertrand",
+     "raw_affiliation_strings": [
+      "Institut national de santé publique du Québec, H2P 1E2, Montreal, QC, Canada"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Institut national de santé publique du Québec, H2P 1E2, Montreal, QC, Canada",
+       "institution_ids": [
+        "https://openalex.org/I4210095493"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5036120229",
+      "display_name": "Brian James Potter",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-0316-9026",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-0316-9026"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I70931966",
+       "display_name": "Université de Montréal",
+       "ror": "https://ror.org/0161xgx34",
+       "country_code": "CA",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I70931966"
+       ]
+      }
+     ],
+     "countries": [
+      "CA"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Brian J. Potter",
+     "raw_affiliation_strings": [
+      "University of Montreal Hospital Research Centre, H2X 0A9, Montreal, QC, Canada; Division of Cardiology, Department of Medicine, University of Montreal, H3T 1J4, Montreal, QC, Canada",
+      "Division of Cardiology, Department of Medicine, University of Montreal, H3T 1J4, Montreal, QC, Canada",
+      "University of Montreal Hospital Research Centre, H2X 0A9, Montreal, QC, Canada"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "University of Montreal Hospital Research Centre, H2X 0A9, Montreal, QC, Canada; Division of Cardiology, Department of Medicine, University of Montreal, H3T 1J4, Montreal, QC, Canada",
+       "institution_ids": [
+        "https://openalex.org/I70931966"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Division of Cardiology, Department of Medicine, University of Montreal, H3T 1J4, Montreal, QC, Canada",
+       "institution_ids": [
+        "https://openalex.org/I70931966"
+       ]
+      },
+      {
+       "raw_affiliation_string": "University of Montreal Hospital Research Centre, H2X 0A9, Montreal, QC, Canada",
+       "institution_ids": []
+      }
+     ]
+    }
+   ],
+   "type": "article"
+  }
+ ]
+}
