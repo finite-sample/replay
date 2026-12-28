@@ -16,6 +16,7 @@ import pandas as pd
 
 from src.constants import ALBUMS, RELEASE_DATES
 from src.s04_estimate import local_estimate
+from src.s13_streaming import date_mean_se
 
 
 def plot_results(
@@ -546,12 +547,12 @@ def plot_dose_response(
         .agg(
             dose=("first_day_millions", "median"),
             eff=("effect", "mean"),
-            se=("effect", lambda x: x.std(ddof=1) / np.sqrt(len(x))),
             n=("effect", "size"),
         )
         .reset_index()
     )
 
+    b["se"] = binsrc.groupby("bin").apply(date_mean_se, include_groups=False)
     ax2.axhline(0, color="0.55", lw=1, zorder=1)
     ax2.errorbar(
         b["dose"],
@@ -567,7 +568,7 @@ def plot_dose_response(
     )
     if len(mark):
         _m = mark["effect"].mean()
-        _se = mark["effect"].std(ddof=1) / np.sqrt(len(mark))
+        _se = date_mean_se(mark)
         ax2.errorbar(
             [mark["first_day_millions"].median()],
             [_m],
@@ -596,7 +597,7 @@ def plot_dose_response(
         0.04,
         f"across all {summary['n']} albums, including the paper's: "
         f"r = {summary['pearson']:+.3f}\n"
-        f"(detectable above {summary['r_min_detectable']:.3f}), slope "
+        f"{summary['n_dates']} dates, slope "
         f"{summary['slope_per_million']:+.3f} deaths per million",
         transform=ax2.transAxes,
         fontsize=8.5,

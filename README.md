@@ -20,8 +20,7 @@ they do not establish a zero effect for every release or identify the distractio
 Every album on the US daily Spotify chart with a measurable first day, against its release-day
 excess fatalities. Red is the paper's ten; green is the 17 other albums that were at least as big.
 The lower panel drops the paper's ten and bins the rest: twenty equal-count bins across two orders
-of magnitude of dose, none of them distinguishable from zero, including the bin above the paper's
-own cutoff.
+of magnitude of dose. The intervals account for albums released on the same date.
 
 The [manuscript](ms/ms.pdf) presents the design, estimates and interpretation.
 
@@ -31,7 +30,7 @@ The [manuscript](ms/ms.pdf) presents the design, estimates and interpretation.
 |---|---|---|
 | Replication of the paper's estimate | +17.6 (SE 7.45), 95% CI [0.8, 34.5] | [t12](tabs/t12_paper_replication.md) |
 | Ten random Fridays reaching it | 3 in 10,000 | [t18](tabs/t18_friday_placebo.md) |
-| Release Friday vs its own adjacent Fridays | +14.11, ratio 1.12 | [t37](tabs/t37_adjacent_friday.md) |
+| Release Friday vs its own adjacent Fridays | +14.11, mean ratio 1.12 (+19.19 deaths excluding other release Fridays) | [t37](tabs/t37_adjacent_friday.md) |
 | Same calendar positions, other years | −0.08 (SE 1.48) | [t41](tabs/t41_calendar_position_placebo.md) |
 | Smallest effect ten days can detect | 13.4 deaths | [t23](tabs/t23_power_analysis.md) |
 | The 27 releases that are not the paper's | +6.49, 95% CI [−0.16, +13.13] | [t20](tabs/t20_extended_series.md) |
@@ -39,7 +38,7 @@ The [manuscript](ms/ms.pdf) presents the design, estimates and interpretation.
 | Weather, from NOAA stations in 51 states | moves it 0.51 deaths | [t43](tabs/t43_exogenous_weather.md) |
 | Ambient listening as the shared shock | −0.0074 deaths per million streams (SE 0.0266) | [t44](tabs/t44_shared_shock.md) |
 | Albums as big as the paper's smallest, that are not the paper's | −0.49 (SE 2.54) over 17 albums | [t47](tabs/t47_dose_matched.md) |
-| Dose-response across every charting album | r = +0.068 over 524, detectable above 0.086 | [t46](tabs/t46_dose_response_all.md) |
+| Dose-response across every charting album | r = +0.068 over 524 albums on 331 dates (95% date bootstrap interval −0.013 to 0.148) | [t46](tabs/t46_dose_response_all.md) |
 | A frame anyone can rebuild, top 10 to top 50 | +13.24 falling to +4.31 | [t45](tabs/t45_reproducible_frame.md) |
 
 Four estimators of one quantity appear in `tabs/`, and each table caption names which it used.

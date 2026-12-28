@@ -59,8 +59,7 @@ Fatality Analysis Reporting System extract gives $+\numEffectRegression$ deaths
 ($SE = \numSEClustered$, clustered by album). Weekday comparisons do not account for the estimated association under the tested specifications: ten Fridays
 drawn at random reach the observed effect \numFridayPlaceboDraws{} times in ten thousand, the mean
 Friday residual after the paper's fixed effects is a seventh of a death, and a model-free contrast
-of each release against its own neighboring Fridays gives $+\numEffectAdjacentFriday$, a ratio
-the original authors also report. Applying the estimator to the same calendar positions in other
+of each Friday release against its own neighboring Fridays gives $+\numEffectAdjacentFriday$ deaths. Applying the estimator to the same calendar positions in other
 years returns \numEffectCalendarPlacebo{}.
 
 The magnitude varies with the comparison sample and is imprecisely estimated. Ten treated days cannot detect an effect below
@@ -80,8 +79,8 @@ paper's reached its own smallest release, \numDoseCut{} million measured first-d
 Their release days average \numEffectDoseMatched{} deaths
 ($SE = \numEffectDoseMatchedSE$) against $+\numEffectResidual$ for the ten, and
 \numEffectDoseMatchedWindow{} when restricted to the paper's own years. Across all
-\numNDoseAll{} charting albums with a measurable first day, release size does not predict
-release-day fatalities.
+\numNDoseAll{} charting albums with a measurable first day, the correlation of release size with
+excess fatalities is $\numRDoseAll$.
 
 The mechanism remains untested. Crash comparisons by impaired-driver status cover all ten
 albums using NHTSA's multiply imputed blood alcohol files. Because impairment can itself be
@@ -203,11 +202,13 @@ control windows. The imbalance is as large as it looks. It is also not the expla
 The most direct test uses no model. For each Friday release we compare the release day with the
 same album's own Fridays seven and fourteen days either side, which holds weekday, season and year
 fixed by construction. Pooled across the nine Friday releases that gives
-$+\numEffectAdjacentFriday$ deaths, a ratio of \numRatioAdjacentFriday{}, positive for seven of
-nine. \citet{patel2026smartphones} run the same comparison and report a ratio of 1.10. It is also
-imprecise: 95\% CI [\numCIAdjacentFridayLo, \numCIAdjacentFridayHi], $p = \numPAdjacentFriday$.
-Nine treated units do not buy significance for an effect this size, a point we return to in
-Section~\ref{sec:design}.
+$+\numEffectAdjacentFriday$ deaths, positive for seven of nine. The mean of the nine
+release-to-control ratios is \numRatioAdjacentFriday{}. \citet{patel2026smartphones}
+pool controls seven days either side and report a ratio of 1.10.
+Treating the nine contrasts as independent gives a 95\% interval of
+[\numCIAdjacentFridayLo, \numCIAdjacentFridayHi]. But the 36 comparisons use only
+30 distinct control Fridays, and eight pair one release with another. Dropping those
+eight comparisons and still weighting each release equally gives $+\numEffectCleanFriday$ deaths.
 
 The model-based version is sharper. Drawing ten Fridays that are not release days and running them
 through the same estimator ten thousand times, \numFridayPlaceboDraws{} draws reach the observed
@@ -400,20 +401,19 @@ $\numMeasuredUnVerano$. The larger figures are the widely reported global first-
 totals. A US dose belongs with a US fatality count, and the paper's own streaming series
 is American.
 
-The second is that ten albums cannot support a dose-response test. A correlation on ten
-units has to exceed $\numRDoseMinDetectableTierOne$ to register, which is most of the
-range the statistic can take, so the wrong-signed $\numRDoseTierOne$ the original albums
-produce carries almost no information. Every album on the chart with a measurable first
-day and a fatality residual gives $\numNDoseAll$ of them, where the threshold falls to
-$\numRDoseAllMin$.
+The second is precision. With ten independent observations the usual two-sided
+test at the five percent level requires an observed correlation greater than
+$\numRDoseMinDetectableTierOne$ in absolute value. That cutoff tells us little about
+how often the test would pick up a modest association.
 
-At that resolution there is no dose-response to find. The correlation is
-$\numRDoseAll$ ($p = \numRDoseAllP$) and the slope is $\numDoseSlope$ deaths per million,
-but Figure~\ref{fig:dose} shows that the slope is not describing a trend. Twenty
-equal-count bins of albums the paper did not study, spanning two orders of magnitude of
-dose, all sit within five deaths of zero, and so does the bin above the paper's own
-cutoff. What looks like a dose-response in the pooled decile means is the paper's ten
-albums occupying the top decile. Restricting the comparison albums to the paper's own
+The $\numNDoseAll$ albums with a measurable first day and a fatality residual
+share $\numNDoseDates$ release dates. The correlation is $\numRDoseAll$ and the
+slope is $\numDoseSlope$ deaths per million. Resampling whole dates with their
+albums gives a 95\% percentile interval for the correlation of
+[$\numRDoseAllLo, \numRDoseAllHi$] across 9,999 draws. This treats dates as
+independent and holds the fitted residuals fixed. A modest positive association
+remains plausible. Figure~\ref{fig:dose} shows the comparison albums separately.
+Restricting the comparison albums to the paper's own
 years leaves it where it was, at $\numEffectDoseMatchedWindow$ on
 $\numNDoseMatchedWindow$ albums.
 
@@ -435,8 +435,8 @@ model fitted with release windows excluded. The dashed line marks $\numDoseCut$ 
 streams, the smallest of the ten albums in \citet{patel2026smartphones}; red points are
 those ten and green points are the $\numNDoseMatched$ other albums that reach the same
 dose. The lower panel drops the paper's ten and groups the rest into twenty equal-count
-bins on the same logarithmic axis, with bin means and 95\% intervals from the spread of
-albums within a bin; the red point is the paper's ten pooled, plotted at their median
+bins on the same logarithmic axis, with bin means and approximate 95\% intervals using
+standard errors clustered by release date; the red point is the paper's ten pooled, plotted at their median
 dose. The horizontal line is zero excess.}
 \label{fig:dose}
 \end{figure}
@@ -452,10 +452,8 @@ to $+\numEffectFrameFifty$ on the top fifty.
 
 \input{../tabs/t45_reproducible_frame}
 
-That decline is what selection on the largest releases looks like when it is measured
-rather than argued. The effect is real at every cut, and its magnitude is largest where
-the sample is most extreme, which is the same conclusion the out-of-sample albums reached
-by a different route.
+The samples overlap by construction. The decline describes how the estimate
+depends on the cutoff. It cannot establish why the largest releases differ.
 
 \section{Scope and Limitations}
 \label{sec:limits}
