@@ -209,18 +209,8 @@
     "formatted": "0.068",
     "note": "Correlation of per-album effect with measured first-day US streams, every charting album"
   },
-  "RDoseAllP": {
-    "value": 0.11951063665030592,
-    "formatted": "0.120",
-    "note": ""
-  },
-  "RDoseAllMin": {
-    "value": 0.08566855208990543,
-    "formatted": "0.086",
-    "note": ""
-  },
   "DoseSlope": {
-    "value": 0.09267473109161212,
+    "value": 0.09267473109161214,
     "formatted": "0.0927",
     "note": "Deaths per million first-day streams"
   },
@@ -278,11 +268,6 @@
     "value": 0.7294687326004718,
     "formatted": "0.73",
     "note": "Release-day excess for albums below that dose"
-  },
-  "EffectBelowDoseCutSE": {
-    "value": 0.6828310536472701,
-    "formatted": "0.68",
-    "note": ""
   },
   "NBelowDoseCut": {
     "value": 497.0,
@@ -673,5 +658,30 @@
     "value": 0.5875790784823494,
     "formatted": "0.6",
     "note": "Gap between the paper's 18.2 and our replication"
+  },
+  "NDoseDates": {
+    "value": 331.0,
+    "formatted": "331",
+    "note": ""
+  },
+  "RDoseAllLo": {
+    "value": -0.012585205852725715,
+    "formatted": "-0.013",
+    "note": ""
+  },
+  "RDoseAllHi": {
+    "value": 0.1484075622442586,
+    "formatted": "0.148",
+    "note": ""
+  },
+  "EffectBelowDoseCutSE": {
+    "value": 0.932172394248744,
+    "formatted": "0.93",
+    "note": ""
+  },
+  "EffectCleanFriday": {
+    "value": 19.194444444444443,
+    "formatted": "19.19",
+    "note": ""
   }
 }

@@ -308,7 +308,7 @@ def dose_matched_contrast(per_album, first_day, albums=None, years=(2018, 2022))
     ]
     out = []
     for label, x in rows:
-        st = album_stats(list(x))
+        st = album_stats(x, dates=d.loc[x.index, "date"])
         out.append(
             {
                 "group": label,
@@ -388,10 +388,8 @@ def reproducible_frame(
     rows = []
     for n in sizes:
         sub = frame.head(n)
-        effects = [
-            fatality_residuals[d] for d in sub["date"] if d in fatality_residuals.index
-        ]
-        st = album_stats(effects)
+        effects = fatality_residuals.reindex(sub["date"]).dropna()
+        st = album_stats(effects, dates=effects.index)
         rows.append(
             {
                 "frame_size": n,
@@ -422,16 +420,35 @@ def reproducible_frame(
     return frame, results
 
 
+def date_mean_se(group):
+    """Clustered SE of an album mean, allowing shared outcomes within dates."""
+    return album_stats(group["effect"], dates=group["date"])["se"]
+
+
+def date_correlation_interval(frame):
+    """Resample dates, retaining album weights and the fitted residuals."""
+    groups = list(frame.groupby("date").indices.values())
+    x = frame["first_day_millions"].to_numpy()
+    y = frame["effect"].to_numpy()
+
+    def correlation(draw):
+        idx = np.concatenate([groups[i] for i in draw])
+        return np.corrcoef(x[idx], y[idx])[0, 1]
+
+    result = stats.bootstrap(
+        (np.arange(len(groups)),),
+        correlation,
+        vectorized=False,
+        n_resamples=9999,
+        method="percentile",
+        rng=np.random.default_rng(2026),
+    )
+    return result.confidence_interval
+
+
 def dose_response_all(streaming_rows, fatality_residuals, min_tracks=3, n_bins=10):
     """
     Dose-response across every album on the chart, not just the chosen ten.
-
-    The dose-response test in the original critique used ten albums, then
-    twenty, and reported a negative correlation as though a null were
-    informative. At ten albums a correlation must exceed 0.63 to register, so
-    it could not have found anything. Every album with a measured first-day
-    total and a fatality residual gives several hundred, which is the first
-    version of this test with any power.
 
     The measured dose also differs from the stated one in a way that mattered:
     the paper's figures are global and the outcome is national, and the gap is
@@ -450,10 +467,10 @@ def dose_response_all(streaming_rows, fatality_residuals, min_tracks=3, n_bins=1
     fd = fd.dropna(subset=["effect"]).reset_index(drop=True)
 
     n = len(fd)
-    r, p = stats.pearsonr(fd["first_day_millions"], fd["effect"])
-    rho, rho_p = stats.spearmanr(fd["first_day_millions"], fd["effect"])
-    t_crit = stats.t.ppf(0.975, n - 2)
-    r_min = t_crit / np.sqrt(t_crit**2 + n - 2)
+    r = stats.pearsonr(fd["first_day_millions"], fd["effect"]).statistic
+    rho = stats.spearmanr(fd["first_day_millions"], fd["effect"]).statistic
+    interval = date_correlation_interval(fd)
+    n_dates = fd["date"].nunique()
     slope, intercept = np.polyfit(fd["first_day_millions"], fd["effect"], 1)
 
     fd["dose_bin"] = pd.qcut(fd["first_day_millions"], n_bins, labels=False)
@@ -463,9 +480,12 @@ def dose_response_all(streaming_rows, fatality_residuals, min_tracks=3, n_bins=1
             n=("effect", "size"),
             dose_median=("first_day_millions", "median"),
             effect_mean=("effect", "mean"),
-            effect_se=("effect", lambda s: s.std(ddof=1) / np.sqrt(len(s))),
         )
         .reset_index()
+    )
+
+    binned["effect_se"] = fd.groupby("dose_bin").apply(
+        date_mean_se, include_groups=False
     )
 
     print(f"  {n} albums with a measured dose and a fatality residual")
@@ -474,22 +494,16 @@ def dose_response_all(streaming_rows, fatality_residuals, min_tracks=3, n_bins=1
         f"{fd['first_day_millions'].max():.1f}M, median "
         f"{fd['first_day_millions'].median():.1f}M"
     )
-    print(f"\n  Pearson r = {r:+.3f} (p = {p:.3f}), Spearman = {rho:+.3f}")
-    print(f"  detectable at this n: |r| > {r_min:.3f}")
-    print(f"  slope {slope:+.4f} deaths per million first-day streams,")
-    print(f"  so an 80M release implies {slope * 80:+.1f} deaths")
+    print(f"  Pearson r = {r:+.3f}, Spearman = {rho:+.3f}")
+    print(
+        f"  95% interval resampling {n_dates} dates: [{interval.low:.3f}, {interval.high:.3f}]"
+    )
+    print(f"  slope {slope:+.4f} deaths per million first-day streams")
     print(
         f"\n  top decile (median {binned['dose_median'].iloc[-1]:.1f}M): "
         f"{binned['effect_mean'].iloc[-1]:+.2f} deaths"
     )
     print(f"  deciles 1-9 mean: {binned['effect_mean'].iloc[:-1].mean():+.2f}")
-
-    print("\nINTERPRETATION:")
-    print("  The sign is positive here where the ten-album version was")
-    print("  negative. That earlier result was a null from a test with no")
-    print("  power, paired with a global dose and a national outcome. This one")
-    print("  still does not clear significance, but it is the first version")
-    print("  that could have.")
 
     return (
         fd,
@@ -497,9 +511,9 @@ def dose_response_all(streaming_rows, fatality_residuals, min_tracks=3, n_bins=1
         {
             "n": n,
             "pearson": r,
-            "pearson_p": p,
+            "pearson_ci": interval,
             "spearman": rho,
-            "r_min_detectable": r_min,
+            "n_dates": n_dates,
             "slope_per_million": slope,
             "top_decile_effect": float(binned["effect_mean"].iloc[-1]),
         },

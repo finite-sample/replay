@@ -19,7 +19,7 @@ MIN_ALBUMS_FOR_SE = 5
 EMIT_TEX = True
 
 
-def album_stats(values, alpha=0.05):
+def album_stats(values, alpha=0.05, *, dates=None):
     """
     Summarize a set of per-album effects.
 
@@ -45,16 +45,28 @@ def album_stats(values, alpha=0.05):
         "ci_upper": np.nan,
         "n": n,
     }
-    if n < MIN_ALBUMS_FOR_SE:
+    units = n
+    if dates is not None:
+        if len(dates) != n or pd.isna(dates).any():
+            raise ValueError("Supply one date for each finite effect")
+        # The mean still weights albums equally. Sum their deviations within
+        # each independent date before computing the variance of the mean.
+        totals = pd.Series(v - v.mean()).groupby(np.asarray(dates)).sum()
+        units = len(totals)
+    if units < MIN_ALBUMS_FOR_SE:
         return out
 
-    se = v.std(ddof=1) / sqrt(n)
+    se = (
+        v.std(ddof=1) / sqrt(n)
+        if dates is None
+        else totals.std(ddof=1) * sqrt(units) / n
+    )
     out["se"] = se
     if se > 0:
         t_stat = out["effect"] / se
-        crit = stats.t.ppf(1 - alpha / 2, n - 1)
+        crit = stats.t.ppf(1 - alpha / 2, units - 1)
         out["t_stat"] = t_stat
-        out["p_value"] = 2 * (1 - stats.t.cdf(abs(t_stat), n - 1))
+        out["p_value"] = 2 * (1 - stats.t.cdf(abs(t_stat), units - 1))
         out["ci_lower"] = out["effect"] - crit * se
         out["ci_upper"] = out["effect"] + crit * se
     return out

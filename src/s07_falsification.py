@@ -839,7 +839,9 @@ def weekday_dummy_invariance(daily_df, albums=None, window=10, n_sims=10000, see
     return results_df
 
 
-def adjacent_friday_contrast(daily_df, albums=None, offsets=(-14, -7, 7, 14)):
+def adjacent_friday_contrast(
+    daily_df, albums=None, offsets=(-14, -7, 7, 14), exclude_releases=False
+):
     """
     Compare each Friday release with the Fridays either side of it.
 
@@ -850,10 +852,9 @@ def adjacent_friday_contrast(daily_df, albums=None, offsets=(-14, -7, 7, 14)):
     at the same weekday, the same season and the same year by construction, and
     no dummy has to do any absorbing.
 
-    The price is precision. Nine Friday releases and four control days each is
-    a small design, and the estimate is not significant at conventional levels
-    even though it agrees in magnitude with the fixed-effects estimate. Patel
-    et al. run the same comparison and report an odds ratio of 1.10.
+    Patel et al. pool controls seven days either side. We also include
+    Fridays two weeks away and average release-specific ratios. Optionally
+    drop controls that are themselves releases before averaging per album.
 
     Donda is excluded: it is the one Sunday release, and it has no neighboring
     Fridays to be compared with.
@@ -870,6 +871,7 @@ def adjacent_friday_contrast(daily_df, albums=None, offsets=(-14, -7, 7, 14)):
     albums = albums or ALBUMS_TIER1
     fatalities = daily_df.set_index("date")["fatalities"]
 
+    excluded = {pd.Timestamp(a[2]) for a in albums} if exclude_releases else set()
     rows = []
     for a in albums:
         dt = pd.to_datetime(a[2])
@@ -877,9 +879,9 @@ def adjacent_friday_contrast(daily_df, albums=None, offsets=(-14, -7, 7, 14)):
             print(f"  skipping {a[1]} ({dt.day_name()} release)")
             continue
         controls = [
-            fatalities[dt + pd.Timedelta(days=k)]
-            for k in offsets
-            if (dt + pd.Timedelta(days=k)) in fatalities.index
+            fatalities[day]
+            for day in (dt + pd.Timedelta(days=k) for k in offsets)
+            if day in fatalities.index and day not in excluded
         ]
         if not controls:
             continue
@@ -913,20 +915,16 @@ def adjacent_friday_contrast(daily_df, albums=None, offsets=(-14, -7, 7, 14)):
         f"p = {st['p_value']:.3f}"
     )
     print(f"  positive for {n_pos} of {len(results_df)} Friday releases")
-    print(f"  ratio of means: {results_df['ratio'].mean():.3f}")
-
-    print("\nINTERPRETATION:")
-    print("  Agrees in magnitude with the fixed-effects estimate while assuming")
-    print("  much less. It does not reach conventional significance, which is")
-    print("  what nine treated units buys.")
+    print(f"  mean release ratio: {results_df['ratio'].mean():.3f}")
+    print("  The interval assumes independent release contrasts. Dates may overlap.")
 
     results_df.loc[len(results_df)] = {
         "album": "POOLED",
-        "release_day": np.nan,
-        "adjacent_fridays": np.nan,
+        "release_day": results_df["release_day"].mean(),
+        "adjacent_fridays": results_df["adjacent_fridays"].mean(),
         "delta": st["effect"],
         "ratio": results_df["ratio"].mean(),
-        "n_controls": n_pos,
+        "n_controls": results_df["n_controls"].sum(),
     }
     return results_df
 
